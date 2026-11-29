@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 03:14 UTC",
+  "updated": "2026-11-29 07:50 UTC",
   "total": 12395,
   "categories": {
     "neurooncology": "신경종양",
@@ -225954,10 +225954,29 @@
       "date": "2023 Jan 31",
       "sortdate": "2023-01-31",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36635848/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
+      "abstract": "Interleukin 2 receptor (IL-2R) is released from activated T cell lymphocytes and related to proliferation of B cells and T cells. Beta-2-microglobulin (B2M) is synthesized from all nucleated cells and constitutes a major histocompatibility complex class I antigen. In human medicine, high concentrations of these two factors have been found to be related to prognosis in aggressive non-Hodgkin's lymphoma. In this pilot study, we aimed to assess the correlation between the serum concentration of IL-2R and B2M and the diagnosis and prognosis of canine lymphoma. This study included 8 healthy dogs and 17 dogs with lymphoma. To measure the serum concentration of IL-2R and B2M, a commercial enzyme-linked immunosorbent assay was used. In dogs with lymphoma, IL-2R concentrations were significantly high at the time of diagnosis, but B2M concentrations were not. In relapsed dogs, both IL-2R and B2M concentrations were significantly higher than those in the control and chemotherapy response groups. When the serum concentrations of IL-2R and B2M during chemotherapy were monitored in four relapsed dogs, B2M levels were more closely related with relapse. This study demonstrated that serum IL-2R and B2M concentration can be a diagnostic or prognostic tool for canine lymphoma. Monitoring of serum B2M concentration seems to be useful for predicting relapse.",
+      "affiliations": [
+        "Laboratory of Veterinary Internal Medicine, Department of Veterinary Clinical Science, College of Veterinary Medicine, Seoul National University, Seoul, Republic of Korea.",
+        "Department of Veterinary Emergency and Critical Care Medicine and Institute of Veterinary Science, College of Veterinary Medicine, Kangwon National University, Chuncheon-si, Republic of Korea.",
+        "Department of Veterinary Internal Medicine, College of Veterinary Medicine, Kyungpook National University, Daegu, Republic of Korea."
+      ],
+      "keywords": [
+        "beta-2-microglobulin",
+        "dog",
+        "interleukin 2 receptor",
+        "lymphoma"
+      ],
+      "mesh": [
+        "Humans",
+        "Animals",
+        "Dogs",
+        "Prognosis",
+        "Pilot Projects",
+        "Dog Diseases",
+        "Neoplasm Recurrence, Local",
+        "Receptors, Interleukin-2",
+        "Lymphoma"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -226142,11 +226161,32 @@
       "date": "2023 Jan 29",
       "sortdate": "2023-01-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36635868/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
-      "category": "imaging",
+      "abstract": "It is known that the regional lymph node (RLN) may not correspond to the sentinel lymph node (SLN) (the first lymph node draining the tumour), and many diagnostic techniques have recently been aimed at its detection. Although lymphoscintigraphy is the gold standard in both human and veterinary medicine for SLN mapping, it is relatively unavailable in veterinary medicine due to costs and difficult management of the radiotracer. This prospective study evaluated, as a first aim, the feasibility and sensitivity of the computed tomography lymphography (CTL) in detecting the SLN in 62 mast cell tumours (MCTs). The second aim was to evaluate the accuracy of the CTL in identifying the most representative lymph node of the patient's lymphatic status; the histological status of the SNL was compared with that of the RLN, to see in how many cases the patient's stage would have changed according to the RLN. When the RLN turned out to be also the SLN it was decided to excise, as a control LN, the one localised in the neighbourhood of the MCT (neighbouring lymph node; NLN). The detection rate was 90%, with failure of SLN identification in six cases. In 18 (32%) of 56 MCTs with a diagnostic CTL, the SLN did not correspond to the RLN. Forty-five MCTs were surgically removed, together with their corresponding SLN and RLN/NLN. Since the clinical stage of the patient would have changed in only 7% of cases, CTL is a reliable method of detecting the SLN and, for staging purposes, there is no need to remove other LNs.",
+      "affiliations": [
+        "Department of Veterinary Sciences, University of Torino, Turin, Italy."
+      ],
+      "keywords": [
+        "computed tomographic lymphography",
+        "dog",
+        "lymphadenectomy",
+        "mast cell tumour",
+        "regional lymph node",
+        "sentinel lymph node"
+      ],
+      "mesh": [
+        "Humans",
+        "Animals",
+        "Sentinel Lymph Node",
+        "Lymphography",
+        "Sentinel Lymph Node Biopsy",
+        "Prospective Studies",
+        "Mast Cells",
+        "Lymph Nodes",
+        "Tomography, X-Ray Computed",
+        "Lymphadenopathy",
+        "Neoplasm Staging"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -227117,11 +227157,37 @@
       "date": "2023 Jan 23",
       "sortdate": "2023-01-23",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36635958/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
-      "category": "internal",
+      "abstract": "There is scant literature on primary nonhematopoietic malignant liver tumours (PMLT) in cats. In this retrospective study, medical data of 40 cats diagnosed with PMLT were reviewed over a period of 22&#x2009;years (2000-2021). The most frequent epithelial tumours were hepatocellular (42.5%) and bile duct carcinomas (32.5%), only six (15%) cats had mesenchymal tumours. The median age was 13&#x2009;years and clinical signs commonly included ano-/hyporexia (62.5%), apathy/lethargy (52.5%), weight loss (42.5%) and vomiting (35%). At initial diagnosis, metastases were confirmed in 1 (2.5%) and suspected in three (7.5%) cats. Massive was the most frequent morphology (75%). Most intrahepatic tumours were left-sided (54.2%) with the left medial lobe being primarily affected (25%). Extrahepatic tumours were rare (5%). In 34 (85%) cats, liver lobectomy was performed (surgery group), four (10%) were treated palliatively (non-surgery group), and two (5%) received no treatment. Intraoperative complications occurred in 11.8% with four (15.4%) postoperative deaths. Recurrence was detected in 28.6% at a median of 151&#x2009;days (range, 79-684&#x2009;days), while postoperative metastases were suspected in 21.4% at a median of 186&#x2009;days (range, 79-479&#x2009;days). The median survival time (MST) was significantly longer in cats of the surgery group (375&#x2009;days) than in the non-surgery group (16&#x2009;days) (p&#xa0;=&#xa0;.002). MST was 868&#x2009;days for hepatocellular compared to 270&#x2009;days for bile duct carcinomas (p&#xa0;=&#xa0;.06). In summary, liver lobectomy is associated with prolonged survival times and good prognosis in cats with hepatocellular, and an acceptable prognosis in cats with bile duct carcinoma.",
+      "affiliations": [
+        "Department of Clinical Veterinary Medicine, Vetsuisse Faculty, University of Bern, Bern, Switzerland.",
+        "Department of Oncology, Small Animal Clinic Hofheim, Hofheim, Germany.",
+        "Surgical Department, Fitzpatrick Referrals Oncology and Soft Tissue, Guildford, UK.",
+        "Department of Veterinary Clinical Sciences, The Ohio State University College of Veterinary Medicine, Columbus, Ohio, USA.",
+        "Surgical Department, Dick White Referrals, Cambridgeshire, UK.",
+        "Department of Small Animal Clinical Sciences, University of Florida, Gainesville, Florida, USA.",
+        "Department of Small Animal Surgery, Ophthalmology, Dentistry and Physiotherapy, University of Veterinary Medicine Vienna, Vienna, Austria.",
+        "Department of Soft Tissue Surgery, Southfields Veterinary Specialists, Laindon, UK.",
+        "Department of Biomedical Sciences, Platform Bioinformatics and Biostatistics, University of Veterinary Medicine Vienna, Vienna, Austria."
+      ],
+      "keywords": [
+        "bile duct carcinoma",
+        "cats",
+        "hepatocellular",
+        "liver neoplasia",
+        "prognosis",
+        "surgical treatment"
+      ],
+      "mesh": [
+        "Cats",
+        "Animals",
+        "Retrospective Studies",
+        "Prognosis",
+        "Weight Loss",
+        "Liver Neoplasms",
+        "Carcinoma",
+        "Cat Diseases"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -227157,11 +227223,35 @@
       "date": "2023 Jan 21",
       "sortdate": "2023-01-21",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36633399/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
-      "category": "oncology",
+      "abstract": "Timely delivery of adjuvant chemotherapy has been shown to be advantageous in many human cancers and canine osteosarcoma. Adjuvant chemotherapy has been shown to improve outcome for canine splenic hemangiosarcoma. The aim of this retrospective study was to investigate whether timely adjuvant chemotherapy administration resulted in better outcome in dogs with non-metastatic splenic hemangiosarcoma undergoing splenectomy. Medical records were searched for dogs with non-metastatic, splenic hemangiosarcoma that received splenectomy and adjuvant chemotherapy. The number of days from surgery to the first chemotherapy dose (StoC) was evaluated to identify the cut-off value associated with the best survival advantage. StoC and other possible prognostic factors were tested for influence on time to metastasis (TTM) and overall survival (OS). Seventy dogs were included. Median StoC was 20&#x2009;days (range: 4-70). The time interval associated with the greatest survival benefit was 21&#x2009;days. Median TTM and OS of dogs with StoC&#x2009;&#x2264;&#x2009;21&#x2009;days were significantly longer than those with StoC &gt;21&#x2009;days (TTM: 163 vs. 118&#x2009;days, p&#xa0;=&#x2009;.001; OS: 238 vs. 146&#x2009;days, p&#xa0;&lt;&#x2009;.001). On multivariable analysis, StoC &gt;21&#x2009;days was the only variable significantly associated with increased risk of tumour progression (HR 2.1, p&#xa0;=&#x2009;.010) and death (HR 2.3; p&#xa0;=&#x2009;.008). Starting adjuvant chemotherapy within 21&#x2009;days of surgery may be associated with a survival benefit in dogs with non-metastatic splenic hemangiosarcoma, possibly due to the early targeting of newly recruited metastatic cells after surgery.",
+      "affiliations": [
+        "Department of Veterinary Medical Sciences, Alma Mater Studiorum University of Bologna, Ozzano dell'Emilia, Italy.",
+        "Department of Veterinary Medicine and Animal Sciences, University of Milan, Lodi, Italy.",
+        "North Downs Specialist Referrals, Bletchingley, UK.",
+        "Pronto Soccorso Veterinario Laudense, Lodi, Italy.",
+        "Clinica Veterinaria Ponte Felcino, Perugia, Italy."
+      ],
+      "keywords": [
+        "canine",
+        "doxorubicin",
+        "micrometastasis",
+        "prognosis",
+        "spleen",
+        "surgery"
+      ],
+      "mesh": [
+        "Humans",
+        "Dogs",
+        "Animals",
+        "Splenectomy",
+        "Hemangiosarcoma",
+        "Retrospective Studies",
+        "Treatment Outcome",
+        "Dog Diseases",
+        "Chemotherapy, Adjuvant",
+        "Splenic Neoplasms"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -227527,10 +227617,31 @@
       "date": "2023 Jan 18",
       "sortdate": "2023-01-18",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36633386/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
+      "abstract": "For some cases of canine appendicular osteosarcoma (OSA), limb-sparing treatment options are often desired, one of which is stereotactic body radiation therapy (SBRT). A major complication of SBRT is fracture of the irradiated bone at the site of treatment. The present study evaluated 127 appendicular OSA sites in 122 dogs treated with SBRT to identify the most common pathologic fracture locations and configurations. A total of 50 tumours experienced a pathologic fracture, and 38 had imaging sufficient to identify fracture configuration. The distal tibia was more likely to develop a fracture than other sites. Multiple types of fracture configuration (transverse, oblique, spiral and comminuted) were observed. The distal radius was significantly more likely to develop a transverse fracture than other sites. Documentation of fracture location and configuration leads to the identification of the forces contributing to fracture occurrence, since each configuration is a result of different forces acting on each affected bone. Such knowledge is imperative for the development of new approaches to diminish the occurrence of pathologic fractures.",
+      "affiliations": [
+        "College of Veterinary Medicine and Biomedical Sciences, Colorado State University, Fort Collins, Colorado, USA.",
+        "Flint Animal Cancer Center and Department of Environmental and Radiological Health Science, College of Veterinary Medicine and Biomedical Sciences, Colorado State University, Fort Collins, Colorado, USA.",
+        "Flint Animal Cancer Center and Department of Clinical Sciences, College of Veterinary Medicine and Biomedical Sciences, Colorado State University, Fort Collins, Colorado, USA."
+      ],
+      "keywords": [
+        "cancer",
+        "canine",
+        "osteosarcoma",
+        "radiation",
+        "radiotherapy"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Bone Neoplasms",
+        "Dog Diseases",
+        "Fractures, Bone",
+        "Fractures, Spontaneous",
+        "Osteosarcoma",
+        "Radiosurgery",
+        "Retrospective Studies",
+        "Treatment Outcome"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -227701,11 +227812,33 @@
       "date": "2023 Jan 16",
       "sortdate": "2023-01-16",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36582114/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
-      "category": "oncology",
+      "abstract": "Cushing's syndrome (CS) is a serious endocrine disorder that is relatively common in dogs, but rare in humans. In ~15%-20% of cases, CS is caused by a cortisol-secreting adrenocortical tumour (csACT). To identify differentially expressed genes that can improve prognostic predictions after surgery and represent novel treatment targets, we performed RNA sequencing on csACTs (n&#xa0;=&#x2009;48) and normal adrenal cortices (NACs; n&#xa0;=&#x2009;10) of dogs. A gene was declared differentially expressed when the adjusted p-value was &lt;.05 and the log2 fold change was &gt;2 or&#x2009;&lt;&#x2009;-2. Between NACs and csACTs, 98 genes were differentially expressed. Based on the principal component analysis (PCA) the csACTs were separated in two groups, of which Group 1 had significantly better survival after adrenalectomy (p&#xa0;=&#x2009;.002) than Group 2. Between csACT Group G1 and Group 2, 77 genes were differentially expressed. One of these, cytochrome P450 26B1 (CYP26B1), was significantly associated with survival in both our canine csACTs and in a publicly available data set of 33 human cortisol-secreting adrenocortical carcinomas. In the validation cohort, CYP26B1 was also expressed significantly higher (p&#xa0;=&#x2009;.012) in canine csACTs compared with NACs. In future studies it would be interesting to determine whether CYP26B1 inhibitors could inhibit csACT growth in both dogs and humans.",
+      "affiliations": [
+        "Department of Clinical Sciences, Faculty of Veterinary Medicine, Utrecht University, Utrecht, The Netherlands.",
+        "Princess M&#xe1;xima Center for Pediatric Oncology, Utrecht, The Netherlands.",
+        "Central Diagnostics Laboratory, University Medical Center Utrecht, Utrecht, The Netherlands.",
+        "Laboratory of Experimental Cardiology, Department of Cardiology, University Medical Center Utrecht, Utrecht, The Netherlands.",
+        "Department of Biomolecular Health Sciences, Faculty of Veterinary Medicine, Utrecht University, Utrecht, The Netherlands.",
+        "Department of Cardiology, Division of Heart and Lungs, University Medical Center Utrecht, Utrecht, Netherlands."
+      ],
+      "keywords": [
+        "Cushing's syndrome",
+        "RNA-seq",
+        "adrenocortical carcinoma",
+        "canine diseases"
+      ],
+      "mesh": [
+        "Humans",
+        "Dogs",
+        "Animals",
+        "Hydrocortisone",
+        "Retinoic Acid 4-Hydroxylase",
+        "Transcriptome",
+        "Dog Diseases",
+        "Adrenal Cortex Neoplasms",
+        "Cushing Syndrome"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -228110,11 +228243,29 @@
       "date": "2023 Jan 12",
       "sortdate": "2023-01-12",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36633010/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
-      "category": "neurosurgery",
+      "abstract": "Susceptibility-weighted imaging (SWI) has been found to be more reliable in the detection of vessels and blood products than T2*-weighted gradient echo (GE) in several human brain diseases. In veterinary medicine, published information on the diagnostic usefulness of SWI is lacking. The aim of this retrospective observational study was to investigate the value of SWI compared to T2*-weighted GE images in a population of dogs and cats with presumed, MRI-based diagnoses grouped as neoplastic (27), cerebrovascular (14), inflammatory (14), head trauma (5), other pathologies (4), or that were normal (36). Areas of signal void (ASV) were assessed based on shape, distribution, number, and conspicuity. Presence of ASV was found in 31 T2*-weighted GE and 40 SWI sequences; the conspicuity of lesions increased in 92.5% of cases with SWI. A 44.7% increase in the number of cerebral microbleeds (CMBs) was identified within the population using SWI (110) compared to T2*-weighted GE (76). Linear ASV presumed to be abnormal vascular structures, as are reported in humans, were identified in 12 T2*-weighted GE and 19 SWI sequences. In presumed brain tumors, abnormal vascular structures were detected in 11 of 27 (40.7%) cases on T2*-weighted GE and in 16 of 27 (59.3%) cases on SWI, likely representing tumor neovascularization; amorphous ASV interpreted as presumed hemorrhages on T2*-weighted GE were diagnosed as vessels on SWI in five of 27 (18.5%) cases. Since SWI shows ASV more conspicuously than T2*-weighted GE, the authors advocate the use of SWI in veterinary patients.",
+      "affiliations": [
+        "Anicura Ospedale Veterinario I Portoni Rossi, Zola Predosa, Italy.",
+        "Antech Imaging Service, Fountain Valley, California, USA.",
+        "Department of Animal Medicine, Production and Health, University of Padua, Legnaro, Italy."
+      ],
+      "keywords": [
+        "MRI",
+        "canine",
+        "neoplasia"
+      ],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Dogs",
+        "Artifacts",
+        "Brain",
+        "Brain Neoplasms",
+        "Cat Diseases",
+        "Dog Diseases",
+        "Magnetic Resonance Imaging"
+      ],
+      "category": "neurooncology",
       "summary_ko": ""
     },
     {
@@ -228125,11 +228276,22 @@
       "date": "2023 Jan 12",
       "sortdate": "2023-01-12",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36607774/",
-      "abstract": "",
-      "affiliations": [],
+      "abstract": "OBJECTIVE: To determine if computed tomographic lymphangiography (CTL) after ultrasound-guided percutaneous injection of intrahepatic iopamidol (Isovue 370) in healthy cats would safely and effectively lead to opacification of the hepatic lymphatics, cisterna chyli, and thoracic ducts (TDs). STUDY DESIGN: A prospective pilot study design with randomization of the sides of the liver injected. SAMPLE POPULATION: 6 purpose-bred cats. PROCEDURES: Cats were anesthetized and based on random assignment, and the left or right liver was injected with iodinated contrast material. CTL images were taken at 5, 10, and 15 minutes postinjection to determine the quality of opacification of the cisterna chyli and TDs. RESULTS: Eleven hepatic injections from 6 cats were available for review. One CT file was corrupted and unusable. Seven out of 11 hepatic contrast injections yielded a diagnostic study. Five out of 11 were graded as excellent, 0/11 were graded as good, and 2/11 were graded as fair. Opacification of the cisterna chyli and TDs was absent in 4/11 studies. Three out of 6 cats had mild to moderate increases in hepatocellular enzymes when assayed 3 months postprocedure. The hepatic lymphatics, cisterna chyli, and TDs were opacified in all studies deemed diagnostic. CLINICAL RELEVANCE: Intrahepatic contrast injection offers a novel portal for thoracic duct lymphangiography that documents the hepatic contribution to the mesenteric lymphatics, cisterna chyli, and thoracic duct. The procedure may be helpful in the preoperative diagnostic evaluation of cats with chylothorax.",
+      "affiliations": [
+        "Department of Surgical and Radiological Sciences, School of Veterinary Medicine, University of California-Davis, Davis, CA.",
+        "Guardian Veterinary Specialists, Brewster, NY."
+      ],
       "keywords": [],
-      "mesh": [],
-      "category": "internal",
+      "mesh": [
+        "Cats",
+        "Animals",
+        "Lymphography",
+        "Iopamidol",
+        "Prospective Studies",
+        "Pilot Projects",
+        "Tomography, X-Ray Computed"
+      ],
+      "category": "imaging",
       "summary_ko": ""
     },
     {
@@ -228176,10 +228338,25 @@
       "date": "2023 Jan 11",
       "sortdate": "2023-01-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36630563/",
-      "abstract": "",
-      "affiliations": [],
+      "abstract": "Development of postattenuation neurological signs (PANS) is a potentially severe complication after surgical attenuation of congenital portosystemic shunts in cats. This review summarizes findings of 15 publications that report occurrence of PANS in cats. PANS includes seizures but also milder neurologic signs such as blindness, ataxia, abnormal behavior, tremors, and twitching. Incidence of PANS and specifically postattenuation seizures in studies including a minimum of five cats ranges from 14.3% to 62.0% and 0% to 32.0%, respectively. Etiology of PANS in cats is unknown, however, several hypotheses have been proposed including central nervous system disease/derangement, perioperative hypoglycemia and electrolyte disturbances, and postoperative portal hypertension. A number of possible risk factors have been identified including lower grades of intraoperative postocclusion mesenteric portovenography and osmolality at 24&#x2009;h postoperatively. Evidence for use of prophylactic antiepileptics such as levetiracetam to prevent or reduce incidence of PANS in cats is limited and does not support their use. Because the cause is unknown, treatment is aimed at controlling neurologic signs, preventing progression to more severe signs, and providing general supportive care. Prospective studies comparing the efficacy of different antiepileptics for treatment of PANS in cats are required. Prognosis for recovery is variable and dependent on severity of neurologic signs. For cats surviving to discharge, long-term survival is possible but persistence or recurrence of neurologic signs in the long-term is not uncommon.",
+      "affiliations": [
+        "Department of Small Animal Surgery, Section of Small Animal Clinical Studies, University College Dublin, Dublin, Ireland."
+      ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Cats",
+        "Animals",
+        "Portal System",
+        "Anticonvulsants",
+        "Prospective Studies",
+        "Portasystemic Shunt, Transjugular Intrahepatic",
+        "Treatment Outcome",
+        "Retrospective Studies",
+        "Seizures",
+        "Postoperative Complications",
+        "Vascular Malformations",
+        "Cat Diseases"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -228229,10 +228406,28 @@
       "date": "2023 Jan 11",
       "sortdate": "2023-01-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36629796/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
+      "abstract": "BACKGROUND: Active-ongoing kidney damage is present in animals with stable chronic kidney disease (CKD), as reflected by biomarkers in urine. Interpretation of serial messurements of biomarkers requires knowledge of its intra-individual variation. AIMS: To evaluate the short-term intra-individual variation of urinary neutrophil gelatinase-associated lipocalin and kidney injury molecule-1 (uNGAL, uKIM-1, respectively) in dogs with stable CKD, and to determine whether normalization to urinary creatinine (uCr) decreases variation. ANIMALS: Twenty-five dogs with naturally-occurring stable CKD. METHODS: Prospective, observational study. Dogs were diagnosed with CKD based on the International Renal Interest Society guidelines. Dogs were included only if the variation in serum creatinine concentration was &lt;25% on at least 2 measurements during the 3&#xa0;months preceding inclusion, and only if serum creatinine variation was &lt;20% during the 14-day study period. Urine samples were collected on days 0, 4, 10 and 14. uNGAL and uKIM-1 were measured using ELISA. RESULTS: The median coefficients of variation (CV) of uNGAL and uNGAL/uCr were 42% (range, 7%-127%), and 44% (range, 8%-100%), respectively, and the CV 90th percentiles were 97% and 83%, respectively. The median CV of uKIM-1 and uKIM-1/uCr were 29% (range, 16%-91%), and 23% (range, 6%-76%), respectively, and the CV 90th percentiles were 56% and 52%, respectively. CONCLUSIONS AND CLINICAL IMPORTANCE: Changes of &gt;100% and &gt;60% for uNGAL and uKIM-1, respectively, in serial measurements are higher than the normal expected variation and therefore might indicate need for further investigation for underlying causes of kidney damage.",
+      "affiliations": [
+        "Veterinary Teaching Hospital, Koret School of Veterinary Medicine, The Hebrew University of Jerusalem, Rehovot, Israel."
+      ],
+      "keywords": [
+        "KIM-1",
+        "NGAL",
+        "acute kidney injury",
+        "coefficient of variation",
+        "creatinine"
+      ],
+      "mesh": [
+        "Dogs",
+        "Animals",
+        "Creatinine",
+        "Prospective Studies",
+        "Biomarkers",
+        "Renal Insufficiency, Chronic",
+        "Kidney",
+        "Acute Kidney Injury",
+        "Dog Diseases"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -228270,10 +228465,31 @@
       "date": "2023 Jan 10",
       "sortdate": "2023-01-10",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36625290/",
-      "abstract": "",
-      "affiliations": [],
+      "abstract": "OBJECTIVE: To determine the influence of radiographic examination on the recommendations made at the time of planned re-evaluation of dogs after medial patellar luxation (MPL) surgery. STUDY DESIGN: Retrospective multi-institutional case series. ANIMALS: Client-owned dogs (N&#xa0;=&#xa0;825) that underwent MPL surgery. METHODS: Records of 10 referral institutions were searched for dogs that had been treated surgically for unilateral MPL and underwent a planned follow-up visit, including radiographs. The frequency of, and reasons for, changes in further recovery recommendations were investigated. RESULTS: Follow up was performed at a median of 6 (range, 4-20) weeks postoperatively. Isolated radiographic abnormalities were identified in 3.3% (27/825) of dogs following MPL surgery and led to a change in recommendations in 3% (13/432) of dogs that were presented without owner or clinician concerns. Lameness, administration of analgesia at follow up, and history of unplanned visits prior to routine re-examination were associated with a change in postoperative plan (P&#x2009;&lt;&#x2009;.001). In the absence of owner and clinician concerns, the odds of having a change in convalescence plans were not different, whether or not isolated radiographic abnormalities were present (P&#xa0;=&#xa0;.641). CONCLUSION: Routine radiographs at follow up did not influence postoperative management of most dogs after MPL surgery in the absence of abnormalities on clinical history or orthopedic examination. CLINICAL SIGNIFICANCE: Dogs that were presented for routine follow up after unilateral MPL surgery without owner concerns, lameness, analgesic treatment or a history of unplanned visits, and for which examination by a surgical specialist was unremarkable, were unlikely to benefit from radiographs.",
+      "affiliations": [
+        "Highcroft Veterinary Referrals, Bristol, UK.",
+        "Northwest Veterinary Specialists, Runcorn, UK.",
+        "Anderson Moores Veterinary Specialists, Winchester, UK.",
+        "Willows Referral Service, Solihull, UK.",
+        "Gilabbey Veterinary Referrals, Cork, Ireland.",
+        "Southern Counties Veterinary Specialists, Ringwood, UK.",
+        "The Ralph Veterinary Referral Center, Marlow, UK.",
+        "Manchester Veterinary Specialists, Manchester, UK.",
+        "Lumbry Park Veterinary Specialists, Alton, UK.",
+        "Veterinary Specialists Ireland, Co. Meath, Ireland.",
+        "CVS group plc, Diss, UK."
+      ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Follow-Up Studies",
+        "Lameness, Animal",
+        "Patellar Dislocation",
+        "Retrospective Studies",
+        "Stifle"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -228341,10 +228557,22 @@
       "date": "2023 Jan 09",
       "sortdate": "2023-01-09",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36626287/",
-      "abstract": "",
-      "affiliations": [],
+      "abstract": "OBJECTIVE: To determine the knowledge and use of safe surgical checklists (SSCs) and surgical safety practices (SSPs) in different sectors of veterinary medicine. SAMPLE: 1,235 small animal veterinarians who perform surgery in the United States and Canada. PROCEDURES: An online survey was distributed to veterinarians through social media platforms, specialty listservs, and the Veterinary Information Network. Respondents provided information regarding their role, practice type, as well as knowledge, attitudes, and use of SSCs. Respondents also provided information about performance of SSPs including team introductions; confirmation of antibiotic prophylaxis, patient identity, procedure to be performed; and confirmation of completion of all procedures. RESULTS: A greater proportion of Diplomates of the American College of Veterinary Surgeons (49/77 [64%]) reported using an SSC than other veterinarians (257/1157 [22%]; P &lt; .0001). A greater proportion of veterinarians working in university and multispecialty hospitals reported using a SSC (71/142 [50%]) than in other practice settings (235/1092 [22%]; P &lt; .0001). Use of a SSC correlated with consistent performance of surgical safety practices listed above (P &lt; .0001). Primary care veterinarians commonly reported not using a SSC because they did not know about them (359/590 [61%]). Of the 507 respondents who had ever used a SSC, 333 (66%) believed the checklist had prevented an error or complication. CLINICAL RELEVANCE: Despite widespread knowledge and adoption of SSC use in human medicine, knowledge and use of SSCs is lacking in primary care veterinary practice. Checklist use has previously been shown to decrease post operative complications and in this study was correlated with increased use of SSPs that decreased complications.",
+      "affiliations": [
+        "1Department of Veterinary Clinical Sciences, College of Veterinary Medicine, Washington State University, Pullman, WA.",
+        "2Veterinary Information Network, Davis, CA."
+      ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Humans",
+        "United States",
+        "Animals",
+        "Checklist",
+        "Veterinarians",
+        "Surveys and Questionnaires",
+        "Postoperative Complications",
+        "Health Knowledge, Attitudes, Practice"
+      ],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -228356,10 +228584,41 @@
       "date": "2023 Jan 09",
       "sortdate": "2023-01-09",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36583463/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
+      "abstract": "Organoid cultures could constitute a valuable in vitro model to explore new treatments for canine (c) medullary thyroid carcinoma (MTC). The study's objectives were to establish and characterize 3D organoid cultures of cMTC using histology and immunohistochemistry (IHC) and to evaluate the effect of antitumor drugs on organoids' viability. Five cMTC tissue samples were used to develop organoid cultures of which one organoid line, named cMTC N&#xb0;2, could be passaged for an extended period. This cMTC N&#xb0;2 organoid line was further compared to the primary tumour regarding morphology and IHC expression of thyroid transcription factor-1 (TTF-1), thyroglobulin, calcitonin, synaptophysin, vimentin, Ki-67, cyclooxygenase-2 (COX-2), P-glycoprotein and vascular endothelial growth factor (VEGF). Quality control of the cMTC N&#xb0;2 organoid line was achieved by a single nucleotide polymorphism (SNP) array of the organoids, primary tumour and healthy blood cells of the same dog. The effect of carboplatin, meloxicam and toceranib phosphate (TOC) on cMTC N&#xb0;2 organoids' viability was evaluated. The cMTC N&#xb0;2 organoid line was cultured for 94&#x2009;days and showed similar histological features with the primary tumour. Immunolabelling for TTF-1, thyroglobulin, calcitonin and VEGF was similar between the primary tumour and cMTC N&#xb0;2 organoids. Compared to the primary tumour, organoids showed higher immunolabelling for vimentin and Ki-67, and lower immunolabelling for synaptophysin, COX-2 and P-glycoprotein. The SNP genotype was similar for each chromosome between healthy blood cells, primary tumour and cMTC N&#xb0;2 organoids. Carboplatin, meloxicam and TOC had no effect on cMTC N&#xb0;2 organoid cell viability within achievable in vivo concentration range. In conclusion, the cMTC N&#xb0;2 organoid line is a promising first milestone towards an established in vitro organoid model to explore pathophysiology and new treatment modalities in cMTC.",
+      "affiliations": [
+        "Department of Small Animals, Faculty of Veterinary Medicine, Ghent University, Merelbeke, Belgium.",
+        "Department of Infectious Diseases and Pathobiology, Vetsuisse Faculty, University of Bern, Bern, Switzerland.",
+        "Institute of Genetics, Vetsuisse Faculty, University of Bern, Bern, Switzerland.",
+        "Tierklinik Hofheim, Hofheim am Taunus, Germany.",
+        "Department of Pathobiology, Pharmacology and Zoological Medicine, Faculty of Veterinary Medicine, Ghent University, Merelbeke, Belgium.",
+        "Department of Clinical Veterinary Science, Vetsuisse Faculty, University of Bern, Bern, Switzerland."
+      ],
+      "keywords": [
+        "cell culture techniques",
+        "dogs",
+        "histology",
+        "immunohistochemistry",
+        "neoplasms",
+        "thyroid carcinoma"
+      ],
+      "mesh": [
+        "Synaptophysin",
+        "Vimentin",
+        "Dogs",
+        "Thyroglobulin",
+        "Dog Diseases",
+        "Calcitonin",
+        "ATP Binding Cassette Transporter, Subfamily B",
+        "Cyclooxygenase 2",
+        "Meloxicam",
+        "Ki-67 Antigen",
+        "Thyroid Neoplasms",
+        "Carboplatin",
+        "Animals",
+        "Vascular Endothelial Growth Factor A",
+        "Carcinoma, Neuroendocrine",
+        "Organoids"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -228794,11 +229053,33 @@
       "date": "2023 Jan 03",
       "sortdate": "2023-01-03",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36594223/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
-      "category": "oncology",
+      "abstract": "An improved understanding of the CT characteristics for histologically confirmed primary intestinal tumors would be helpful for guiding prognosis and treatment plans in affected dogs. This retrospective, multi-center, analytical study aimed to evaluate the CT characteristics for the differentiation of adenocarcinoma, lymphoma, and spindle cell sarcoma (SCS) in dogs. Thirty-seven dogs who underwent contrast CT and histopathological examinations were included (adenocarcinomas, n&#xa0;=&#xa0;11; lymphomas, n&#xa0;=&#xa0;12; SCS, n&#xa0;=&#xa0;14). Quantitative and qualitative CT parameters, including tumor morphology, contrast enhancement pattern, Hounsfield unit (HU) value, and presence or absence of intraabdominal lymphadenopathy, were evaluated for each included small intestine tumor CT case. Adenocarcinomas tended to show endophytic growth, intestinal obstruction, and a heterogeneous enhancement pattern. Lymphomas tended to show exophytic growth, contrast enhancement of the intestinal tumor mucosal layer, a homogeneous enhancement pattern, and the presence of lymphadenopathies in the abdominal cavity. SCSs tended to show lobulated growth, a large cystic portion within the tumor, a heterogeneous enhancement pattern, a large size with fat stranding sign, and lower HU values in postcontrast images. Cut-off values of the minimum diameter/fifth lumbar vertebral mid-body height (&#x2265;5.80; area under the curve [AUC]&#xa0;=&#xa0;0.97, P&#xa0;&lt;&#xa0;0.001) and minimum HU value/HU value of the aorta (&#x2264;0.26; AUC&#xa0;=&#xa0;0.96, P&#xa0;&lt;&#xa0;0.001) were derived to discriminate SCS from the two other tumor types. In conclusion, contrast CT characteristics may be useful in differentiating small intestinal adenocarcinomas, lymphomas, and SCSs in dogs.",
+      "affiliations": [
+        "Department of Veterinary Medical Imaging, College of Veterinary Medicine, Konkuk University, Seoul, Republic of Korea.",
+        "Helix Animal Medical Center, Seoul, Republic of Korea.",
+        "Haemaru Referral Animal Hospital, Gyunggi-do, Republic of Korea.",
+        "Western Animal Medical Center, Seoul, Republic of Korea."
+      ],
+      "keywords": [
+        "canine",
+        "gastrointestinal stromal cell tumor",
+        "leiomyosarcoma",
+        "small bowel tumor"
+      ],
+      "mesh": [
+        "Dogs",
+        "Animals",
+        "Retrospective Studies",
+        "Lymphoma",
+        "Tomography, X-Ray Computed",
+        "Adenocarcinoma",
+        "Intestine, Small",
+        "Sarcoma",
+        "Lymphadenopathy",
+        "Contrast Media",
+        "Dog Diseases"
+      ],
+      "category": "imaging",
       "summary_ko": ""
     },
     {
@@ -229134,11 +229415,31 @@
       "date": "2023 Jan 01",
       "sortdate": "2023-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36638145/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
-      "category": "oncology",
+      "abstract": "OBJECTIVES: This retrospective study aimed to determine the incidence of nodal metastatic disease in cats affected by low-grade cutaneous mast cell tumours (MCTs) in our study population. METHODS: The clinical records of two centres were retrospectively searched for cats with cutaneous MCTs that had undergone lymphadenectomy of enlarged and non-enlarged lymph nodes. All primary tumours were histologically reviewed by two experienced pathologists and graded as high- or low-grade based on the grading system for feline cutaneous MCT. We graded the lymph nodes based on the grading scheme used for canine MCTs and considered HN2 and HN3 nodes to be metastatic. The number of patients with nodal metastasis was calculated. RESULTS: We identified 17 cats with cutaneous MCT resection and concurrent lymphadenectomy. All 21 MCTs were graded as low grade and 30 nodes were removed, with 12 being considered early or overtly metastatic (HN2 or HN3, respectively). Based on nodal status, 10/17 (59%) cats were affected by nodal metastasis in our population. CONCLUSIONS AND RELEVANCE: In contrast to previous reports, high percentage of cats with cutaneous MCTs in which lymphadenectomy was performed were presented with metastatic lymph nodes. The clinical relevance of this finding and a potential benefit of lymphadenectomy must be determined in future studies.",
+      "affiliations": [
+        "Clinic for Small Animal Surgery, Department for Small Animals, Vetsuisse Faculty, University of Zurich, Switzerland.",
+        "Institute of Veterinary Pathology, Department for Small Animals, Vetsuisse Faculty, University of Zurich, Switzerland.",
+        "Department of Veterinary Medicine and Animal Science, University of Milan, Lodi, Italy.",
+        "Division of Radiation Oncology, Department for Small Animals, Vetsuisse Faculty, University of Zurich, Switzerland."
+      ],
+      "keywords": [
+        "Feline cutaneous mastocytosis",
+        "nodal grading",
+        "nodal metastasis"
+      ],
+      "mesh": [
+        "Cats",
+        "Animals",
+        "Dogs",
+        "Mast Cells",
+        "Retrospective Studies",
+        "Lymphatic Metastasis",
+        "Lymph Nodes",
+        "Dog Diseases",
+        "Skin Neoplasms",
+        "Cat Diseases"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -229149,11 +229450,26 @@
       "date": "2023 Jan 01",
       "sortdate": "2023-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36611778/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
+      "abstract": "The aims of the study included evaluating the effects of levobupivacaine combined with cisatracurium on akinesia and mydriasis when administered by peribulbar injection, and evaluating if the chosen dose of cisatracurium is enough to avoid the use of systemic neuromuscular blockade in cats. The animals were divided into four groups as follows: group L received 1.25 mg kg-1 levobupivacaine administered by peribulbar injection; group LC received the same dose of levobupivacaine combined with 0.01 mg kg-1 of cisatracurium administered by peribulbar injection; group C received 0.01 mg kg-1 of cisatracurium administered by peribulbar injection; group GC received 0.01 mg kg-1 of cisatracurium intravenously. Physiological variables, intraocular pressure, akinesia, and mydriasis were measured before and up to 30 min after peribulbar injection. The onset of akinesia, duration of akinesia, and train of four (TOF) were evaluated. Physiological variables remained in the physiological range in all groups. Effective akinesia and mydriasis were observed in all groups. The (TOF) was 0.9 in all groups. Throughout the study was observed in group LC a shortened onset of akinesia and a prolonging its duration. The peribulbar injection of cisatracurium and levobupivacaine provided effective akinesia and mydriasis, and shortened the onset of akinesia while prolonging its duration.",
+      "affiliations": [
+        "Department of Veterinary Sciences, University of Messina, Polo Universitario Annunziata, Via Palatucci Annunziata, 98168 Messina, Italy.",
+        "Department of Veterinary Science, University of Parma, Via del Taglio 10, 43126 Parma, Italy.",
+        "Evidensia Veterinarhuset Sundsvall, Regementsvagen 9, 85238 Sundsvall, Sweden.",
+        "&#xc9;cole Nationale V&#xe9;t&#xe9;rinaire d'Alfort Unit&#xe9; d'anesth&#xe9;sie et reanimation, P&#xf4;le anesth&#xe9;sie et r&#xe9;animation, Urgences et Soins Intensives 7, Av Du G&#xe9;n&#xe9;ral de Gaulle, 94700 Maisons-Alfort, France.",
+        "Zooprophylactic Institute, Via Gino Marinuzzi 3, 90100 Palermo, Italy."
+      ],
+      "keywords": [
+        "cats",
+        "cisatracurium besilate",
+        "corneal",
+        "lens",
+        "levobupivacaine",
+        "neuromuscular blockade",
+        "peribulbar anaesthesia",
+        "surgery"
+      ],
       "mesh": [],
-      "category": "anesthesia",
+      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
@@ -229164,11 +229480,27 @@
       "date": "2023 Jan 01",
       "sortdate": "2023-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36584320/",
-      "abstract": "",
-      "affiliations": [],
+      "abstract": "When a solitary liver mass is identified in a dog, a fine-needle aspirate (FNA) is commonly employed to attempt to obtain a diagnosis. Little information is provided in the literature evaluating the sensitivity/specificity of FNA cytology for solitary liver masses. We hypothesized that liver lesion size nor the presence of cavitation would impact the success of cytological diagnosis. Medical records were obtained for 220 client-owned dogs. Inclusion criteria included preoperative abdominal imaging, percutaneous FNA of a solitary hepatic mass with cytologic interpretation by a board-certified pathologist, and a surgical biopsy or mass excision yielding a histopathological diagnosis. Six dogs (2.7%) experienced a complication after FNA, none considered severe. The agreement rate for correct cytologic diagnosis was 22.9% (49/220). Of the neoplastic masses 18.9% (35/185) were correctly diagnosed via cytology. The overall sensitivity was 60%, and the specificity was 68.6%. Neither institution (P = 0.16), lesion size (P = 0.88), cavitation (P = 0.34), or needle gauge (P = 0.20) had an association with correct diagnosis. This study demonstrates that, although there is a low risk of complications following FNA of a hepatic mass, overall success rate for correct cytologic diagnosis based on FNA was low compared to histopathologic diagnosis.",
+      "affiliations": [
+        "From the Department of Surgery, Angell Animal Medical Center, Jamaica Plain, Massachusetts (M.C., D.M., S.A.C.).",
+        "From the Department of Veterinary Biosciences (J.H.), College of Veterinary Medicine, Ohio State University, Ohio.",
+        "From the Department of Veterinary Clinical Sciences (B.A., L.E.S.), College of Veterinary Medicine, Ohio State University, Ohio.",
+        "From the Department of Veterinary Clinical Sciences, College of Veterinary Medicine, University of Minnesota, St. Paul, Minnesota (B.D.H.).",
+        "From the Department of Surgery, College of Veterinary Medicine, University of Georgia, Athens, Georgia (J.A.G.).",
+        "From the Department of Veterinary Clinical Medicine, University of Illinois Urbana Champaign, Urbana, Illinois (H.G.)."
+      ],
       "keywords": [],
-      "mesh": [],
-      "category": "internal",
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Biopsy, Fine-Needle",
+        "Dog Diseases",
+        "Liver",
+        "Retrospective Studies",
+        "Sensitivity and Specificity",
+        "Liver Neoplasms"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -229179,11 +229511,25 @@
       "date": "2023 Jan 01",
       "sortdate": "2023-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36584319/",
-      "abstract": "",
-      "affiliations": [],
+      "abstract": "A 6 yr old male castrated American Staffordshire terrier was referred for a nonhealing wound at the site of a previously incompletely excised, high-grade soft tissue sarcoma. Physical examination revealed right popliteal lymphadenopathy and a fungating mass of the right pelvic limb at the level of the hock. Thoracic and abdominal computed tomography revealed mild lymphadenopathy of multiple iliac and inguinal lymph nodes. Right pelvic limb amputation and inguinal lymphadenectomy were performed. Histopathology was consistent of a high-grade soft tissue sarcoma with diffuse spread through the lymphatic vessels of the right pelvic limb up to the right inguinal lymph node but not affecting the lymph node itself. Doxorubicin chemotherapy was elected postoperatively as adjuvant therapy. Approximately 4 mo following initiation of chemotherapy, the patient developed a firm, tubular subcutaneous mass starting near the previous amputation site with tracking toward the thorax. Fine needle aspiration of the new mass was consistent with atypical spindle cell proliferation. Palliative care was elected, and the patient was euthanized 3 mo later because of progressive disease. In-transit metastasis is a rare behavior for soft tissue sarcomas across all species, and this is the first report of such a presentation for canine soft tissue sarcoma.",
+      "affiliations": [
+        "From the Department of Clinical Sciences, Carlson College of Veterinary Medicine, Oregon State University, Corvallis, Oregon (K.H.).",
+        "From the Department of Biomedical Sciences and Pathobiology (T.L.), Virginia-Maryland College of Veterinary Medicine, Blacksburg, Virginia.",
+        "From the Department of Small Animal Clinical Sciences (B.P.), Virginia-Maryland College of Veterinary Medicine, Blacksburg, Virginia.",
+        "From the Department of Small Animal Clinical Sciences, Virginia Tech, Blacksburg, Virginia (N.D.)."
+      ],
       "keywords": [],
-      "mesh": [],
-      "category": "oncology",
+      "mesh": [
+        "Dogs",
+        "Male",
+        "Animals",
+        "Lymphatic Metastasis",
+        "Dog Diseases",
+        "Sarcoma",
+        "Lymph Nodes",
+        "Lymphadenopathy"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -229274,11 +229620,27 @@
       "date": "2023 Jan 01",
       "sortdate": "2023-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36584313/",
-      "abstract": "",
-      "affiliations": [],
+      "abstract": "The use of human serum albumin (HSA) is described in dogs receiving critical care. However, despite the high degree of homology, anaphylactic and delayed hypersensitivity reactions are reported. Delayed type III hypersensitivity reactions can lead to glomerulonephritis and acute kidney injury (AKI). Undiluted 20% HSA was administered to a 4.8 yr old intact male Labrador Retriever with severe hypoalbuminemia, following surgical management of septic peritonitis of gastrointestinal origin. Nineteen days after HSA administration, the dog developed peracute high magnitude renal proteinuria and AKI. Rapid immunosuppression, using a combination of prednisolone and mycophenolate mofetil, resulted in full resolution of AKI, hypoalbuminemia, and proteinuria. Addition of mycophenolate mofetil may have resulted in the first documented case of full renal recovery from hypersensitivity-induced AKI caused by HSA administration.",
+      "affiliations": [
+        "From Lumbry Park Veterinary Specialists, Alton, United Kingdom (M.A., P.D.).",
+        "Anderson Moores Veterinary Specialists, Linnaeus, Mars Veterinary Health, Winchester, United Kingdom (A.M.)."
+      ],
       "keywords": [],
-      "mesh": [],
-      "category": "internal",
+      "mesh": [
+        "Humans",
+        "Dogs",
+        "Male",
+        "Animals",
+        "Mycophenolic Acid",
+        "Prednisolone",
+        "Serum Albumin, Human",
+        "Hypoalbuminemia",
+        "Dog Diseases",
+        "Acute Kidney Injury",
+        "Proteinuria",
+        "Immunosuppressive Agents"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -229289,11 +229651,24 @@
       "date": "2023 Jan 01",
       "sortdate": "2023-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36584312/",
-      "abstract": "",
-      "affiliations": [],
+      "abstract": "A 10 yr old female spayed domestic shorthair was referred for an 11mo history of persistent total hypercalcemia and elevated ionized calcium with intermittent episodes of lethargy, vomiting, and diarrhea with a history of recurrent urinary tract infections and intermittently elevated kidney values. An abdominal ultrasound, thoracic radiographs, cervical ultrasound, and ionized calcium level, parathyroid hormone (PTH), and PTH-related peptide (PTHrp) levels were assessed. Results were consistent with chronic kidney disease, splenomegaly, diffuse thickening of small intestines, nodular lesions noted in the left thyroid and right parathyroid, and elevated ionized calcium, PTH, and elevated PTHrp levels. A left thyroidectomy and right cranial parathyroidectomy were performed. Hypocalcemia and anemia developed postoperatively, which were managed with calcium carbonate, calcitriol, and calcium gluconate and benign neglect of anemia. Histopathology was consistent with a left thyroid carcinoma and right cranial parathyroid adenoma. Thyroid carcinoma and parathyroid adenomas have not previously been reported to occur concurrently in domestic felines and should be considered when ionized calcium is elevated with both PTH and PTHrp levels increased in addition to ultrasonographic lesions.",
+      "affiliations": [
+        "From BluePearl Specialty: BluePearl Veterinary Partners, LLC, Columbia, South Carolina."
+      ],
       "keywords": [],
-      "mesh": [],
-      "category": "oncology",
+      "mesh": [
+        "Cats",
+        "Animals",
+        "Female",
+        "Parathyroid Hormone-Related Protein",
+        "Parathyroid Neoplasms",
+        "Calcium",
+        "Parathyroid Hormone",
+        "Hypercalcemia",
+        "Thyroid Neoplasms",
+        "Cat Diseases"
+      ],
+      "category": "imaging",
       "summary_ko": ""
     },
     {
