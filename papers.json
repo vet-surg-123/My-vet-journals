@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30 03:41 UTC",
-  "total": 12395,
+  "updated": "2026-11-30 08:51 UTC",
+  "total": 12396,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,24 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43107667",
+      "title": "Usefulness of Ultrasound for Persistent or Recurrent Lameness Exploration Following Tibial Plateau Levelling Osteotomy Surgery.",
+      "authors": "Coquet A, Blond L, Griffeuille E, Gibert S, Baudin-Tréhiou C",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Nov 29",
+      "sortdate": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107667/",
+      "abstract": "OBJECTIVE: The aim of this study was to describe ultrasonographic findings in dogs with persistent or recurrent lameness after tibial plateau levelling osteotomy and evaluate their utility in guiding therapeutic management. STUDY DESIGN: Retrospective case series with 30 dogs with unexplained post-tibial plateau levelling osteotomy lameness and an ultrasonographic evaluation. Thirty-four stifles were included. RESULTS: The most frequent complications were long digital extensor tenosynovitis (14/34) and meniscal lesions (13/34). A significant chronological difference in onset was observed: long digital extensor tenosynovitis occurred significantly earlier (median: 2 months [range: 0.5-15]), primarily due to mechanical conflict with the proximal screw, compared with late-onset meniscal lesions (median: 6 months [range: 1.5-12]; p&#x2009;&lt;&#x2009;0.05). Surgical interventions guided by ultrasonographic findings resulted in clinical improvement or complete resolution of lameness in 19/19 of operated stifles. CONCLUSION: Ultrasonography is a valuable, non-invasive tool for evaluating post-tibial plateau levelling osteotomy lameness. This study identified implant-induced long digital extensor tenosynovitis as a specific early-onset complication. The timing of lameness may be a clinical indicator: early onset suggests extra-articular issues like long digital extensor tenosynovitis, whereas late onset is suggestive of a meniscal tear. Ultrasound should be strongly considered to tailor medical or surgical management in dogs with unexplained post-tibial plateau levelling osteotomy lameness.",
+      "affiliations": [
+        "Centre Hospitalier V&#xe9;t&#xe9;rinaire Languedocia, Department of Diagnostic Imaging, Occitanie, France, Montpellier.",
+        "Centre Hospitalier V&#xe9;t&#xe9;rinaire Languedocia, Department of Surgery, Occitanie, France, Montpellier."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
     {
       "id": "43102283",
       "title": "Risk factors for complications in dogs treated with transpalpebral or transconjunctival enucleation.",
@@ -293368,20 +293386,11 @@
       "date": "2021 Sep 01",
       "sortdate": "2021-09-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33450017/",
-      "abstract": "An 11 mo old domestic shorthair presented with acute lethargy. The cat was hypothermic and bradycardic and had pale pink mucous membranes, poor pulses, and a distended abdomen. Point-of-care ultrasound identified significant abdominal effusion, which was diagnosed to be a hemoabdomen. Bloodwork revealed hyperlactatemia, regenerative anemia, neutrophilia, hypoproteinemia, hypoalbuminemia, and increased alanine aminotransferase. The cat received an allotransfusion and a subsequent canine xenotransfusion and received further supportive therapy. After stabilization, abdominal ultrasonography diagnosed a gallbladder and liver lobe torsion with hemoabdomen. Exploratory laparotomy confirmed the torsion of the right medial and quadrate hepatic lobes together with the gallbladder. Cholecystectomy and lobectomy of the affected lobes were performed using a surgical stapler. The cat was discharged after 4 days. Histopathology confirmed hemorrhagic infarction of the liver lobes and gallbladder, consistent with the described torsion, and the hepatic pseudocyst. It also demonstrated a mucocele in the gallbladder. One month postoperatively, the cat had totally recovered. Hepatic lobe torsion without neoplasia is a rare disease in cats, with variable clinical signs. Gallbladder torsion is a hitherto unreported condition in cats. This is the first report of gallbladder and liver lobe torsion with secondary hemoabdomen in a cat, successfully treated by one-stage surgery.",
+      "abstract": "",
       "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Cat Diseases",
-        "Cats",
-        "Dog Diseases",
-        "Dogs",
-        "Gallbladder",
-        "Liver Diseases",
-        "Torsion Abnormality"
-      ],
-      "category": "surgery",
+      "mesh": [],
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -301755,18 +301764,10 @@
       "date": "2021 Jul 01",
       "sortdate": "2021-07-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33450014/",
-      "abstract": "Human hypothalamic neuronal hamartomas are rare, nonprogressive, congenital malformations of the hypothalamus that do not expand or metastasize to other locations. A 1 yr old female vizsla was presented for progressive intracranial multifocal neurological signs present since adoption at 3 mo of age. MRI of the brain showed an ill-defined, intra-axial, space-occupying, nonenhancing lesion located in the ventral middle cranial fossa. Histopathological examination was consistent with hypothalamic neuronal hamartoma. This is the first report describing clinical, imaging, and histopathological features of a hypothalamic neuronal hamartoma in a dog. These findings are compared with their human counterparts.",
+      "abstract": "",
       "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Female",
-        "Hamartoma",
-        "Hypothalamic Diseases",
-        "Magnetic Resonance Imaging"
-      ],
+      "mesh": [],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -318496,21 +318497,11 @@
       "date": "2021 Mar 01",
       "sortdate": "2021-03-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33450023/",
-      "abstract": "Medical management is currently the most common treatment for pituitary-dependent hyperadrenocorticism and hypersomatotropism/acromegaly in veterinary medicine. Medical management does not provide a cure for either disease process, and rarely is pituitary imaging a part of initial diagnostics. Early pituitary imaging in animals with clinically functional pituitary tumors provides a baseline assessment, allows monitoring of tumor changes, and permits radiation and surgical planning. Surgery is the only treatment for pituitary tumors that has curative intent and allows for a definitive diagnosis. Surgical removal of pituitary tumors via transsphenoidal hypophysectomy is an effective treatment for clinical pituitary tumors in patients exhibiting endocrine abnormalities associated with pituitary-dependent hyperadrenocorticism and hypersomatotropism. Surgery, however, is rarely pursued until patients have failed medical management, and often not until they are showing neurologic signs, making surgical success challenging. It is well documented that dogs surgically treated when the pituitary mass is small have a lower mortality, a lower recurrence rate, and a longer survival than those with larger pituitary masses. Providing owners with the option of early pituitary imaging in addition to medical, surgical, and radiation treatment options should be the standard of care for animals diagnosed with pituitary-dependent hyperadrenocorticism or hypersomatotropism.",
+      "abstract": "",
       "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Adrenocortical Hyperfunction",
-        "Animals",
-        "Cat Diseases",
-        "Cats",
-        "Dog Diseases",
-        "Dogs",
-        "Hypophysectomy",
-        "Neoplasm Recurrence, Local",
-        "Pituitary Neoplasms"
-      ],
-      "category": "neurooncology",
+      "mesh": [],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -320184,39 +320175,11 @@
       "date": "2021 Feb 18",
       "sortdate": "2021-02-18",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33427378/",
-      "abstract": "The updated VCOG-CTCAE v2 guidelines contain several important updates and additions since the last update (v1.1) was released in 2011 and published within Veterinary and Comparative Oncology in 2016. As the Veterinary Cooperative Oncology Group (VCOG) is no longer an active entity, the original authors and contributors to the VCOG-CTCAE v1.0 and v1.1 were consulted for input, and additional co-authors sought for expansion and refinement of the adverse event (AE) categories. VCOG-CTCAE v2 includes expanded neurology, cardiac and immunologic AE sections, and the addition of procedural-specific AEs. It is our intent that, through inclusion of additional authors from ACVIM subspecialties and the American College of Veterinary Surgery, that we can more comprehensively capture AEs that are observed during clinical studies conducted across a variety of disease states, clinical scenarios, and body systems. It is also our intent that these updated veterinary CTCAE guidelines will offer improved application and ease of use within veterinary practice in general, as well as within clinical trials that assess new therapeutic strategies for animals with a variety of diseases. Throughout the revision process, we strived to ensure the grading structure for each AE category was reflective of the decision-making process applied to determination of dose-limiting events. As phase I trial decisions are based on these criteria and ultimately determine the maximally tolerated dose, there is impact on standard dosing recommendations for any new drug registration or application. This document should be updated regularly to reflect ongoing application to clinical studies carried out in veterinary patients.",
-      "affiliations": [
-        "National Cancer Institute, National Institutes of Health, Comparative Oncology Program, Center for Cancer Research, Bethesda, Maryland, USA.",
-        "Department of Biomedical Sciences, School of Veterinary Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, USA.",
-        "Department of Veterinary Clinical Sciences, Purdue University, West Lafayette, Indiana, USA.",
-        "Purdue University Center for Cancer Research, Purdue University, West Lafayette, Indiana, USA.",
-        "Department of Small Animal Clinical Sciences, College of Veterinary Medicine and Biomedical Sciences, Texas A&amp;M University, College Station, Texas, USA.",
-        "Animal Cancer Center, Department of Clinical Sciences, College of Veterinary Medicine and Biomedical Sciences, Colorado State University, Ft. Collins, Colorado, USA.",
-        "Department of Clinical Sciences, Carlson College of Veterinary Medicine, Oregon State University, Corvallis, Oregon, USA.",
-        "Department of Surgical and Radiological Sciences, Davis School of Veterinary Medicine, University of California, Davis, California, USA.",
-        "Department of Medical Sciences, School of Veterinary Medicine, University of Wisconsin, Madison, Wisconsin, USA.",
-        "Department of Clinical Sciences and Advanced Medicine, School of Veterinary Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, USA.",
-        "Department of Pathobiology, School of Veterinary Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, USA.",
-        "Parker Institute for Cancer Immunotherapy, University of Pennsylvania, Philadelphia, Pennsylvania, USA."
-      ],
-      "keywords": [
-        "adverse events",
-        "clinical trials",
-        "comparative oncology",
-        "investigational therapy",
-        "small animal"
-      ],
-      "mesh": [
-        "Animals",
-        "Cat Diseases",
-        "Cats",
-        "Dog Diseases",
-        "Dogs",
-        "Medical Oncology",
-        "Therapies, Investigational",
-        "United States"
-      ],
-      "category": "neurosurgery",
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -320594,33 +320557,10 @@
       "date": "2021 Feb 15",
       "sortdate": "2021-02-15",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33443307/",
-      "abstract": "The role of systemic inflammation in cancer's progression has been widely investigated, especially in melanoma in humans. Pre-treatment leukocyte counts and ratios play a recognized prognostic role in several types of malignancies, but no information is available regarding canine oral malignant melanoma (COMM). The purpose of this explorative retrospective study was to investigate the prognostic impact of pre-treatment neutrophil to lymphocyte (NLR) and lymphocyte to monocyte (LMR) ratios in dogs with oral malignant melanoma that underwent surgical resection and immunotherapy with adjuvant CSPG4-antigen electrovaccination. Thirty-nine dogs with histologically confirmed oral melanoma and with available pre-treatment haematological analyses, performed at maximum 60&#x2009;days before the first treatment, were retrospectively enrolled. Statistical analysis was performed to explore possible correlations among NLR and LMR with age, clinical stage, tumour pigmentation, tumour size, nuclear atypia, mitotic index, Ki67, CSPG4 expression, ulceration, bone invasion and excision margins status. The impact of NLR and LMR on overall survival time (OST) was explored among various ratio cut off and across different time points with Kaplan-Meier method. No significant relationship was identified between leukocytes ratios and histological parameters, CSPG4 expression, excision margin status, age, tumour size and clinical stage. NLR and LMR did not display a prognostic impact on the survival time of the entire population. Pre-treatment leukocyte ratios may not represent a useful prognostic factor in dogs with oral melanoma, especially in absence of distant metastatic disease.",
-      "affiliations": [
-        "Department of Veterinary Sciences, University of Torino, Grugliasco, Italy.",
-        "Department of Molecular Biotechnology and Health Sciences, Molecular Biotechnology Center, 10 University of Torino, Torino, Italy.",
-        "Department of Veterinary Sciences, University of Parma, Parma, Italy."
-      ],
-      "keywords": [
-        "canine oral melanoma",
-        "leukocytes ratio",
-        "prognosis",
-        "survival"
-      ],
-      "mesh": [
-        "Adjuvants, Immunologic",
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Lymphocytes",
-        "Melanoma",
-        "Monocytes",
-        "Mouth Neoplasms",
-        "Neutrophils",
-        "Prognosis",
-        "Retrospective Studies",
-        "Skin Neoplasms",
-        "Cutaneous Malignant Melanoma"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -323495,30 +323435,10 @@
       "date": "2021 Jan 26",
       "sortdate": "2021-01-26",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33438820/",
-      "abstract": "Verdinexor (KPT-335) is a novel orally bioavailable selective inhibitor of nuclear export (SINE) compound that inhibits the function of the nuclear export protein Exportin 1 (XPO1/CRM1). In the present study, we sought to characterize the expression of XPO1 in primary canine osteosarcoma (OS) tumour samples, OS cell lines and normal osteoblasts and evaluate the in vitro activity of verdinexor alone or in combination with doxorubicin. Canine OS cell lines and a subset of primary OS tumours showed increased XPO1 transcript and protein expression as compared with normal canine osteoblast cells. All canine OS cell lines exhibited dose-dependent growth inhibition and increased caspase 3,7 activity in response to low nanomolar concentrations of verdinexor (IC50 concentrations ranging from 21 to 74&#x2009;nM). Notably, growth inhibition of normal canine osteoblast cell lines treated with verdinexor was observed at high micromolar concentrations (IC50 &#xa0;=&#xa0;21&#x2009;&#x3bc;M). The combination of verdinexor and doxorubicin resulted in potent inhibition of cell viability and demonstrated synergetic activity in three canine OS cell lines. Concordantly, OS cell lines showed increased &#x3b3;H2A.X foci following treatment with doxorubicin and recovery in verdinexor compared with cells treated with doxorubicin and recovered in normal media for 24&#x2009;hours. These findings demonstrate that verdinexor has biologic activity against canine OS cell lines at physiologically relevant doses and suggest that XPO1 inhibition in combination with standard doxorubicin treatment offers promising potential for chemotherapeutic intervention in canine OS.",
-      "affiliations": [
-        "Department of Veterinary Biosciences, College of Veterinary Medicine, The Ohio State University, Columbus, Ohio, USA.",
-        "Department of Veterinary Clinical Sciences, College of Veterinary Medicine, The Ohio State University, Columbus, Ohio, USA."
-      ],
-      "keywords": [
-        "XPO1",
-        "comparative oncology",
-        "dog",
-        "doxorubicin"
-      ],
-      "mesh": [
-        "Acrylamides",
-        "Active Transport, Cell Nucleus",
-        "Animals",
-        "Biological Products",
-        "Cell Line, Tumor",
-        "Dog Diseases",
-        "Dogs",
-        "Doxorubicin",
-        "Hydrazines",
-        "Osteosarcoma",
-        "Triazoles"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -324080,29 +324000,10 @@
       "date": "2021 Jan 22",
       "sortdate": "2021-01-22",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33480061/",
-      "abstract": "OBJECTIVE: To describe the technique and outcomes after placement of sutures around the sacrotuberous ligament during perineal hernia (PH) repair in dogs. STUDY DESIGN: Retrospective single-center study. ANIMALS: Dogs (n&#xa0;=&#xa0;47) with PH. METHODS: Medical records of dogs treated for PH between 2002 and 2020 were reviewed. Dogs were included when sutures had been placed around the sacrotuberous ligament. Short-term outcomes and intraoperative and postoperative complications were recorded. Long-term outcome was assessed with a questionnaire completed by owners. RESULTS: Twenty-eight of 47 dogs were medium or large breeds. The primary clinical sign was tenesmus in 43 dogs and dysuria-stranguria in four dogs. Bilateral hernias were detected in 17 dogs. No intraoperative complications occurred. Median surgical time was 50&#x2009;minutes for unilateral PH and 120&#x2009;minutes for bilateral PH. Minor postoperative complications consisting of surgical wound swelling (9), wound dehiscence (4), and temporary tenesmus (2) occurred in 10 dogs. No major complications or recurrence were reported. The only factors associated with an increased risk of complications included increasing age (P&#xa0;=&#xa0;.019) and surgical treatment of a recurrent PH (P&#xa0;=&#xa0;.043). Owners consistently reported good long-term outcomes. CONCLUSION: The PH repair described in this study resulted in good long-term outcomes without major complications. CLINICAL SIGNIFICANCE: Placement of sutures around the sacrotuberous ligament represents an alternative during PH, but anatomical knowledge of the sciatic nerve and caudal gluteal vessels is required.",
-      "affiliations": [
-        "Eastcott Veterinary Hospital, Swindon, United Kingdom.",
-        "Centro Veterinario Luni Mare, Luni, La Spezia, Italy.",
-        "Royal Veterinary College, Hatfield, United Kingdom."
-      ],
+      "abstract": "",
+      "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Hernia",
-        "Herniorrhaphy",
-        "Intraoperative Complications",
-        "Ligaments, Articular",
-        "Male",
-        "Perineum",
-        "Postoperative Complications",
-        "Rectum",
-        "Retrospective Studies",
-        "Sciatic Nerve",
-        "Suture Techniques"
-      ],
+      "mesh": [],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -324129,30 +324030,10 @@
       "date": "2021 Jan 21",
       "sortdate": "2021-01-21",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33478461/",
-      "abstract": "BACKGROUND: Transanal colonoscopy using the single-incision laparoscopic surgical port is routinely used in human patients but has not been described in veterinary literature. The purpose of this study was to describe a novel access technique elucidating its endoscopic clinical potential and benefits. Additionally, its challenges, limitations, and clinical usability will be discussed and critiqued. The aim of this study was to describe the feasibility of the single-incision laparoscopic surgical port (SILS) as a transanal access technique in canine cadavers and compare its technical capabilities and economic value when compared to the traditional approaches of digital pressure and purse string. RESULTS: The overall time to reach an intraluminal pressure of 10&#x2009;mmHg was faster for digital pressure versus purse string (p&#xa0;=&#x2009;0.05) and faster for single-incision laparoscopic surgical port versus purse string (p&#xa0;&lt;&#x2009;0.02). Maximum luminal pressure was significantly higher between single-incision laparoscopic surgical port and purse string (p&#xa0;=&#x2009;0.001). Mean pressure for both the complete 60&#x2009;s trial and during the last 45&#x2009;s of insufflation were highest with the SILS port and were significantly different between the single-incision laparoscopic surgical port versus purse string (p&#xa0;=&#x2009;0.0001, p&#xa0;&lt;&#x2009;0.0001) and digital pressure versus purse string (p&#xa0;&lt;&#x2009;0.005, p&#xa0;&lt;&#x2009;0.01) respectively. Complete luminal distention and visualization was observed in all trials. CONCLUSIONS: The SILS port in a cadaveric canine model allowed good visualization of the rectal and colonic mucosa, provided constant insufflation of the colon and was feasible and subjectively easy to perform. Technical differences between techniques were observed with the use of the SILS port allowing for potentially lower personnel requirements, less procedural associated cost, less variability versus the digital pressure technique between assistants, and the ability of additional instruments to be used for procedures.",
-      "affiliations": [
-        "The Department of Veterinary Clinical Sciences, College of Veterinary Medicine, The Ohio State University, 601 Vernon L. Tharp St, Columbus, OH, 43210, USA. howard.832@osu.edu.",
-        "Comparative Hepatobiliary and Intestinal Research Program (CHIRP), College of Veterinary Medicine, The Ohio State University, 601 Vernon L. Tharp St, Columbus, OH, 43210, USA. howard.832@osu.edu.",
-        "The Department of Small Animal Clinical Sciences, College of Veterinary Medicine, The University of Florida, 2015 SW 16th Ave, PO Box 100126, Gainesville, FL, 32610-0126, USA.",
-        "The Department of Veterinary Clinical Sciences, College of Veterinary Medicine, The Ohio State University, 601 Vernon L. Tharp St, Columbus, OH, 43210, USA.",
-        "Comparative Hepatobiliary and Intestinal Research Program (CHIRP), College of Veterinary Medicine, The Ohio State University, 601 Vernon L. Tharp St, Columbus, OH, 43210, USA."
-      ],
-      "keywords": [
-        "Colonoscopy",
-        "Endoscopy",
-        "Minimally-invasive",
-        "SILS",
-        "Single-incision laparoscopic surgical port"
-      ],
-      "mesh": [
-        "Anal Canal",
-        "Animals",
-        "Colonoscopy",
-        "Cross-Over Studies",
-        "Dogs",
-        "Laparoscopy",
-        "Minimally Invasive Surgical Procedures"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -324164,24 +324045,10 @@
       "date": "2021 Jan 21",
       "sortdate": "2021-01-21",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33476413/",
-      "abstract": "OBJECTIVE: To provide qualitative fascial categories and classify the intersections of various fascial planes of the trunk of the dog to facilitate preoperative planning for superficial cancers. STUDY DESIGN: Qualitative anatomical study. SAMPLE POPULATION: Two male and three female mixed breed canine cadavers weighing approximately 15 to 35&#x2009;kg. METHODS: The skin and subcutaneous fat were excised. Fascial planes were incised and elevated to allow exploration of their quality and borders. Fascia was categorized as type I (discrete sheets), type II (tightly adhered to thin muscles), type III (tightly adhered to thick muscles), or type IV (associated with periosteum). Photographs of specimens were digitally modified with overlays to map tissue types. RESULTS: Differences between cadavers were largely associated with muscle mass or sex, with only minor anatomical differences and enough subjective similarity among specimens to allow mapping. The fasciae of the neck and trunk were predominantly type I or type II, with type III fascia at the shoulder and type IV fascia at the scapular spine, 13th rib, dorsal spinous processes, and the wing of the ilium. CONCLUSION: The superficial fasciae of the canine trunk were consistent among the dogs evaluated and can be classified as four broad fascial types. The population used was small, and individual variation should be considered when using these images in a clinical setting. CLINICAL SIGNIFICANCE: The images and categorization of fascia and transitions between fascial layers detailed here provide a visual and written reference for surgeons to facilitate preoperative planning and excision of superficial cancers.",
-      "affiliations": [
-        "University of Missouri Veterinary Medical Center, Columbia, Missouri."
-      ],
+      "abstract": "",
+      "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Cadaver",
-        "Dog Diseases",
-        "Dogs",
-        "Fascia",
-        "Female",
-        "Male",
-        "Muscles",
-        "Neck",
-        "Neoplasms",
-        "Torso"
-      ],
+      "mesh": [],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -324193,30 +324060,10 @@
       "date": "2021 Jan 21",
       "sortdate": "2021-01-21",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33476091/",
-      "abstract": "Sono-urethrography is a technique used to evaluate the integrity of the urethra utilizing fluid dilation of the urethral lumen. The purpose of this prospective, method comparison, pilot study was to investigate the feasibility of sono-urethrography in male dogs and to compare the quality of the images obtained using three different contrast solutions. The prostatic, membranous, and penile urethra was evaluated using saline, agitated saline, and ultrasound contrast agent (Sonovue) in 10 adult, male Beagles. Visibility of the urethral wall was better with sono-urethrography than with conventional ultrasonography, and the conspicuity of urethra could be assessed using all solutions. Hyperechoic lines created by agitated saline and Sonovue were more useful than anechoic saline in allowing identification of the urethra. Visibility scores for the internal margin of the urethral wall using sono-urethrography were significantly higher with saline and one-minute post agitated saline injection. However, the individual layers of the urethral wall could not be observed, regardless of the contrast solution used. Shadowing created by the pelvic bone deteriorated the window through which the urethra could be visualized, and this could not be overcome using sono-urethrography. The results of this study indicated that sono-urethrography is a feasible option for the visualization of the male urethra in dogs. The authors recommend sono-urethrography using saline or agitated saline infusion to evaluate the urethral wall and lumen. Sono-urethrography using ultrasound contrast agent can be applied to assess the integrity of the urethra by improving its conspicuity.",
-      "affiliations": [
-        "College of Veterinary Medicine and BK 21 Plus Project Team, Chonnam National University, Gwangju, South Korea."
-      ],
-      "keywords": [
-        "Sonovue",
-        "canine",
-        "fluid",
-        "ultrasonography",
-        "urethra"
-      ],
-      "mesh": [
-        "Animals",
-        "Contrast Media",
-        "Dogs",
-        "Male",
-        "Phospholipids",
-        "Pilot Projects",
-        "Prospective Studies",
-        "Radiography",
-        "Sulfur Hexafluoride",
-        "Ultrasonography",
-        "Urethra"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -324228,35 +324075,10 @@
       "date": "2021 Jan 21",
       "sortdate": "2021-01-21",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33476083/",
-      "abstract": "Carcinomatosis and sarcomatosis describe the widespread dissemination of metastatic neoplastic cells throughout the body. Studies describing their clinical and imaging features in veterinary patients are limited. The objective of this retrospective, multicenter, cross-sectional study is to describe the clinical, ultrasonographic, and CT features of pleural and peritoneal carcinomatosis and sarcomatosis in dogs and cats to aid detection and differentiation of these lesions. Medical records and CT and ultrasonographic images were reviewed. Although a large degree of overlap was observed between the imaging features and clinical signs of canine and feline carcinomatosis and sarcomatosis, some distinguishing features were observed. Dogs were significantly more likely to present with abdominal pain compared to cats (P&#xa0;=&#xa0;.022), whereas cats more commonly presented with inappetence (P&#xa0;=&#xa0;.019). Dogs with sarcomatosis had a significantly heavier bodyweight than dogs with carcinomatosis (P&#xa0;=&#xa0;.005), largely due to a higher prevalence of splenic hemangiosarcoma in this patient cohort. Peritoneal effusion was more frequently observed in dogs with carcinomatosis compared to dogs with sarcomatosis (P&#xa0;=&#xa0;.021). Imaging and clinical features observed in this study may help to distinguish sarcomatosis and carcinomatosis lesions. Due to the large degree of overlap observed, cytological or histopathological analysis is recommended for definitive diagnosis.",
-      "affiliations": [
-        "Willows Referral Centre, Solihull, UK.",
-        "Department of Small Animal Clinical Science, Institute of Infection, Veterinary and Ecological Science, University of Liverpool, Neston, UK."
-      ],
-      "keywords": [
-        "carcinoma",
-        "cat",
-        "computed tomography",
-        "dog",
-        "sarcoma",
-        "ultrasound"
-      ],
-      "mesh": [
-        "Animals",
-        "Carcinoma",
-        "Cat Diseases",
-        "Cats",
-        "Cross-Sectional Studies",
-        "Dog Diseases",
-        "Dogs",
-        "Male",
-        "Peritoneal Neoplasms",
-        "Pleural Neoplasms",
-        "Retrospective Studies",
-        "Soft Tissue Neoplasms",
-        "Tomography, X-Ray Computed",
-        "Ultrasonography"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -324469,30 +324291,10 @@
       "date": "2021 Jan 20",
       "sortdate": "2021-01-20",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33471936/",
-      "abstract": "BACKGROUND: Current tests for diagnosis and differentiation of lymphoplasmacytic enteritis (LPE) and small cell lymphoma (SCL) in cats are expensive, invasive, and lack specificity. The identification of less invasive, more reliable biomarkers would facilitate diagnosis. OBJECTIVES: To characterize the mucosal proteome in endoscopically obtained, small intestinal tissue biopsy specimens. We hypothesized that differentially expressed proteins could be identified and serve as biomarker candidates for the differentiation of LPE and SCL in cats. ANIMALS: Six healthy control cats, 6 cats with LPE, and 8 cats with SCL. METHODS: The mucosal proteome was analyzed using 2-dimensional fluorescence difference gel electrophoresis (2D DIGE) and nanoflow liquid chromatography tandem mass spectrometry. For 5 proteins, results were verified by Western blot analysis. RESULTS: A total of 2349 spots were identified, of which 9 were differentially expressed with a &#x2265;2-fold change between healthy cats and cats with LPE and SCL (.01&#x2009;&lt; P &lt;&#x2009;.001). Eight of these 9 spots were also differentially expressed between cats with LPE and cats with SCL (P .001&#x2009;&lt; P &lt;&#x2009;.04). However, Western blot analysis for malate dehydrogenase-1, malate dehydrogenase-2, apolipoprotein, annexin IV, and annexin V did not confirm significant differential protein expression for any of the 5 proteins assessed. CONCLUSIONS AND CLINICAL IMPORTANCE: Two-D DIGE did not identify potential biomarker candidates in the intestinal mucosa of cats with LPE and SCL. Future studies should focus on different techniques to identify biomarker candidates for cats with chronic enteropathies (CE).",
-      "affiliations": [
-        "Department of Medicine and Epidemiology, School of Veterinary Medicine, University of California, Davis, CA, USA.",
-        "Gastrointestinal Laboratory, Department of Small Animal Clinical Sciences, Texas A&amp;M College of Veterinary Medicine &amp; Biomedical Sciences, Texas A&amp;M University, College Station, Texas, USA.",
-        "Protein Chemistry Laboratory, Department of Biochemistry &amp; Biophysics, Texas A&amp;M University, College Station, Texas, USA.",
-        "Veterinary Specialty Hospital, San Diego, California, USA.",
-        "VCA Animal Specialty &amp; Emergency Center, Los Angeles, California, USA.",
-        "Flagstaff Veterinary Internal Medicine Consulting, Flagstaff, Arizona, USA.",
-        "Oregon Veterinary Diagnostic Laboratory, Carlson College of Veterinary Medicine, Oregon State University, Corvallis, Oregon, USA.",
-        "Texas Veterinary Pathology, LLC, San Antonio, Texas, USA."
-      ],
-      "keywords": [
-        "EATL",
-        "enteropathy-associated T-cell lymphoma",
-        "feline chronic enteropathy"
-      ],
-      "mesh": [
-        "Animals",
-        "Inflammatory Bowel Diseases",
-        "Intestinal Mucosa",
-        "Leukemia, Lymphocytic, Chronic, B-Cell",
-        "Lymphoma, Non-Hodgkin",
-        "Proteome"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -324504,30 +324306,10 @@
       "date": "2021 Jan 20",
       "sortdate": "2021-01-20",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33473067/",
-      "abstract": "Nasal lymphoma (NL) is the most common nasal tumor in cats, and radiotherapy, chemotherapy, or a combination of these treatments have been described as the treatment for this disease. However, the previous studies included various machines and protocols of radiotherapy. Therefore, we aimed to retrospectively compare the prognosis among cases treated with palliative hypofractionated radiotherapy, chemotherapy, and a combination of them with united machine and protocol of radiotherapy. When compared overall survival and progression free survival, there was no significant difference among these three groups. The data of this study suggested that similar efficacy could be achieved by palliative hypofractionated radiotherapy, chemotherapy, or a combination of them.",
-      "affiliations": [
-        "Department of Veterinary Clinical Pathobiology, Graduate School of Agricultural and Life Sciences, The University of Tokyo, Bunkyo-ku, Tokyo 113-8657, Japan.",
-        "Department of Veterinary Internal Medicine, Graduate School of Agricultural and Life Sciences, The University of Tokyo, Bunkyo-ku, Tokyo 113-8657, Japan.",
-        "Veterinary Medical Center, Graduate School of Agricultural and Life Sciences, The University of Tokyo, Bunkyo-ku, Tokyo 113-8657, Japan.",
-        "Laboratory of Veterinary Radiology, School of Veterinary Medicine, Nippon Veterinary and Life Science University, Musashino, Tokyo 180-0023, Japan."
-      ],
-      "keywords": [
-        "cat",
-        "chemotherapy",
-        "nasal lymphoma",
-        "prognosis",
-        "radiotherapy"
-      ],
-      "mesh": [
-        "Animals",
-        "Cat Diseases",
-        "Cats",
-        "Lymphoma",
-        "Nose Neoplasms",
-        "Prognosis",
-        "Retrospective Studies",
-        "Treatment Outcome"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -324645,31 +324427,11 @@
       "date": "2021 Jan 19",
       "sortdate": "2021-01-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33464143/",
-      "abstract": "OBJECTIVES: Lymphoma is the most common feline hematopoietic malignancy. Incidence of renal lymphoma has not been reported as a subset of a large population of feline lymphoma cases. Previous studies have reported renal lymphoma as both a singular entity as well as a component of multicentric disease. The clinical presentation, diagnostic evaluation, therapy and outcomes related to renal lymphoma have not been reported since Mooney et al in 1987. This retrospective study aimed to describe the incidence of renal lymphoma, clinical signs, treatment and survival. METHODS: Using a database of cats diagnosed with lymphoma between January 2008 and October 2017, cats with renal lymphoma were selected for further analysis. Cases were retrospectively staged according to Mooney et al (1987) and Gabor et al (1998). Data collected included age, clinical signs, clinicopathologic data, diagnostic imaging findings, lymphoma diagnostic method(s), treatment protocol(s) and survival time. Analyses comparing median survival based on therapy administered, renal lymphoma vs multicentric lymphoma, central nervous system involvement, presence of azotemia, anemia and International Renal Interest Society (IRIS) stage at diagnosis were performed. RESULTS: From a population of 740 cats with lymphoma, 27 cats had renal lymphoma (incidence, 3.6%), and 14 of those cats had multicentric lymphoma. Fewer stage IV and V cases were identified in this data set compared with Mooney et al; however, not all cats were completely staged. Median survival (range) for cats receiving corticosteroids alone compared with those receiving an L-CHOP (L-asparaginase, vincristine, cyclophosphamide, doxorubicin, prednisolone)-based protocol was 50 days (20-1027 days) in the corticosteroid group and 203 days (44-2364 days) for the L-CHOP group (P&#x2009;=&#x2009;0.753) for cats that died secondary to lymphoma. CONCLUSIONS AND RELEVANCE: Neither clinical stage nor other factors were predictive of survival. Prospective studies are required to determine the optimal chemotherapy protocol.",
-      "affiliations": [
-        "The Cancer Institute, Animal Medical Center, New York, NY, USA.",
-        "Lamb Statistical Consulting, West St Paul, MN, USA."
-      ],
-      "keywords": [
-        "Lymphoma",
-        "azotemia",
-        "incidence",
-        "renal",
-        "reverse stage migration"
-      ],
-      "mesh": [
-        "Animals",
-        "Antineoplastic Combined Chemotherapy Protocols",
-        "Cat Diseases",
-        "Cats",
-        "Cyclophosphamide",
-        "Incidence",
-        "Lymphoma",
-        "Prednisone",
-        "Retrospective Studies",
-        "Vincristine"
-      ],
-      "category": "imaging",
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -324680,30 +324442,10 @@
       "date": "2021 Jan 19",
       "sortdate": "2021-01-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33473058/",
-      "abstract": "Copy number gain (CNG) and/or protein overexpression of ErbB2 have been observed in human breast cancer patients and are associated with poor prognosis. Similarly, ErbB2 overexpression has also been observed in canine mammary carcinoma; however, data on ErbB2 copy number is limited. The purposes of this study were to evaluate ErbB2 copy number in dogs with mammary carcinoma and to investigate associations of ErbB2 CNG with ErbB2 expression, histological and clinical characteristics, and survival. DNA samples were isolated from 59 formalin-fixed paraffin-embedded canine mammary gland tissues (34 carcinoma, 14 adenoma, and 11 normal). Using a digital PCR assay, the ErbB2 copy number in these samples was determined as compared to a reference gene on canine chromosome 8. ErbB2 CNG was detected in 14/34 (41%) carcinomas and 2/14 (14%) adenomas. ErbB2 overexpression was observed in 3/34 (9%) carcinomas but not in adenomas. Neither ErbB2 CNG nor ErbB2 overexpression were detected in the normal controls. There was no significant association of the ErbB2 CNG with histological and clinical characteristics such as age, neutered status, histological grade, tumor size, lymph node involvement, distant metastasis, and clinical stage in the dogs with mammary carcinoma. The presence of ErbB2 CNG, but not ErbB2 overexpression, was significantly related to the shorter overall survival. These findings suggest that ErbB2 CNG is a prognostic factor in dogs with mammary carcinoma.",
-      "affiliations": [
-        "Department of Veterinary Clinical Pathobiology, Graduate School of Agricultural and Life Sciences, The University of Tokyo, 1-1-1 Yayoi, Bunkyo-ku, Tokyo 113-8657, Japan.",
-        "Department of Veterinary Pathology, Graduate School of Agricultural and Life Sciences, The University of Tokyo, 1-1-1 Yayoi, Bunkyo-ku, Tokyo 113-8657, Japan.",
-        "Department of Veterinary Surgery, Graduate School of Agricultural and Life Sciences, The University of Tokyo, 1-1-1 Yayoi, Bunkyo-ku, Tokyo 113-8657, Japan."
-      ],
-      "keywords": [
-        "ErbB2",
-        "copy number aberration",
-        "dog",
-        "mammary carcinoma",
-        "prognosis"
-      ],
-      "mesh": [
-        "Adenoma",
-        "Animals",
-        "Carcinoma",
-        "DNA Copy Number Variations",
-        "Dog Diseases",
-        "Dogs",
-        "Humans",
-        "Polymerase Chain Reaction",
-        "Erb-b2 Receptor Tyrosine Kinases"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -324715,27 +324457,10 @@
       "date": "2021 Jan 19",
       "sortdate": "2021-01-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33473057/",
-      "abstract": "Unlike echocardiography, cardiac magnetic resonance imaging (cardiac MRI) results in a near-exact assessment of cardiac structures and function. However, most veterinary studies have focused on dogs with normal cardiac function. We hypothesized that there would be significant differences in cardiac measurements between cardiac MRI and echocardiography when left ventricular (LV) function was abnormal. This study was undertaken to compare measurements of LV function produced by cardiac MRI and echocardiography in dogs whose LV function was altered by pharmacological agents. This study was conducted with six healthy beagle dogs. We increased left ventricular contractility by administration of dobutamine; we decreased cardiac contractility with esmolol. Stroke volume measurements were made by using both cardiac MRI and echocardiography under seven different conditions with general anesthesia: control, three doses of esmolol (100, 200, and 500 &#xb5;g/kg/min), and three doses of dobutamine (10, 20, and 50 &#xb5;g/kg/min). Experiments involving each condition were conducted at least 1 week apart. When LV contractility was normal, ejection fraction (EF) and stroke volume (SV), as measured by echocardiography and cardiac MRI, were not significantly different. However, when contractility was changed by pharmacological agents, EF and SV were overestimated by echocardiography, compared to MRI. Evaluation of cardiac function in patients treated with pharmacological agents should be conducted carefully because EF and SV measured by echocardiography can be overestimated, compared with EF and SV obtained by cardiac MRI.",
-      "affiliations": [
-        "Section of Medical Imaging, Veterinary Medical Center, Chungbuk National University, Cheongju 28644, Korea."
-      ],
-      "keywords": [
-        "dobutamine",
-        "echocardiography",
-        "esmolol",
-        "left ventricular function",
-        "magnetic resonance imaging"
-      ],
-      "mesh": [
-        "Animals",
-        "Dobutamine",
-        "Dogs",
-        "Echocardiography",
-        "Magnetic Resonance Imaging",
-        "Propanolamines",
-        "Stroke Volume",
-        "Ventricular Function, Left"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -324747,36 +324472,11 @@
       "date": "2021 Jan 18",
       "sortdate": "2021-01-18",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33461553/",
-      "abstract": "BACKGROUND: The present study aimed to collect pharmacokinetic data of a methadone continuous rate infusion (CRI) and to investigate its effect on mechanical and thermal nociceptive thresholds. Seven, 47 to 54&#x2009;months old beagle dogs, weighing 9.8 to 21.2&#x2009;kg, were used in this experimental, randomized, blinded, placebo-controlled crossover study. Each dog was treated twice with either a methadone bolus of 0.2&#x2009;mg&#x2009;kg-&#x2009;1 followed by a 0.1&#x2009;mg&#x2009;kg-&#x2009;1&#x2009;h-&#x2009;1 methadone CRI (group M) or an equivalent volume of isotonic saline solution (group P) for 72&#x2009;h. Mechanical and thermal thresholds, as well as vital parameters and sedation were measured during CRI and for further 24&#x2009;h. Blood samples for methadone plasma concentrations were collected during this 96&#x2009;h period. RESULTS: Percentage thermal excursion (%TE) increased significantly from baseline (BL) until 3&#x2009;h after discontinuation of CRI in M. Within P and between treatment groups differences were not significant. Mechanical threshold (MT) increased in M until 2&#x2009;h after CRI discontinuation. Bradycardia and hypothermia occurred in M during drug administration and dogs were mildly sedated for the first 47&#x2009;h. Decreased food intake and regurgitation were observed in M in five and four dogs, respectively. For methadone a volume of distribution of 10.26&#x2009;l&#x2009;kg-&#x2009;1 and a terminal half-life of 2.4&#x2009;h were detected and a clearance of 51.44&#x2009;ml&#x2009;kg-&#x2009;1&#x2009;min-&#x2009;1 was calculated. Effective methadone plasma concentrations for thermal and mechanical antinociception were above 17&#x2009;ng&#x2009;ml-&#x2009;1. CONCLUSION: A methadone CRI of 0.1&#x2009;mg&#x2009;kg-&#x2009;1&#x2009;h-&#x2009;1 for 3&#x2009;days after a loading dose results in steady anti-nociceptive effects in an acute pain model in healthy dogs. Main side effects were related to gastrointestinal tract, hypothermia, bradycardia and sedation.",
-      "affiliations": [
-        "Small Animal Clinic, University of Veterinary Medicine Hannover, Foundation, B&#xfc;nteweg 9, 30559, Hannover, Germany. thomas.amon@tiho-hannover.de.",
-        "Small Animal Clinic, University of Veterinary Medicine Hannover, Foundation, B&#xfc;nteweg 9, 30559, Hannover, Germany.",
-        "Department of Pharmacology, Toxicology and Pharmacy, University of Veterinary Medicine Hannover, Foundation, B&#xfc;nteweg 17, 30559, Hannover, Germany."
-      ],
-      "keywords": [
-        "CRI",
-        "Dog",
-        "Methadone",
-        "Pharmacokinetic",
-        "Threshold"
-      ],
-      "mesh": [
-        "Administration, Intravenous",
-        "Analgesics, Opioid",
-        "Animals",
-        "Bradycardia",
-        "Cross-Over Studies",
-        "Dogs",
-        "Female",
-        "Hot Temperature",
-        "Hypothermia",
-        "Male",
-        "Methadone",
-        "Nociception",
-        "Pain",
-        "Random Allocation"
-      ],
-      "category": "cardiac",
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "anesthesia",
       "summary_ko": ""
     },
     {
@@ -324816,18 +324516,11 @@
       "date": "2021 Jan 18",
       "sortdate": "2021-01-18",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33477639/",
-      "abstract": "Evaluation of sperm morphometry is an important criterion in the diagnosis of a male animal's suitability for breeding. The aim of the study was to evaluate the morphometry of sperm from the epididymides of dogs subjected to routine castration using various staining methods. The study was carried out on semen collected from ten healthy dogs. Gonads were obtained from each dog during routine castration at a veterinary surgery. Then, the epididymides (caput, corpus, cauda) were isolated from the gonads, semen was collected from them and microscope slides were prepared. The slides for evaluation of sperm morphometry were prepared by four methods: DiffQuik, SpermBlue, eosin-nigrosin and eosin-gentian. A total of 2400 sperm were analyzed (240 sperm from the dog). The sperm collected from the caput and corpus of the epididymis were found to have larger heads and tails than those collected from the cauda of the epididymis. The staining method was shown to affect the morphometry of sperm taken from the epididymides of dogs. The staining methods differentiate the dimensions of the head of sperm in different parts of the epididymis but do not affect the length of the sperm tail. The occurrence of differences in the head dimensions of sperm may be linked to the use of different fixatives and chemical reagents in the staining procedure. Sperm stained by the EN method had the smallest head and tail dimensions. The greatest head area was noted in the sperm stained by the EG method. In the slides stained by the SB method, the sperm heads were relatively long but narrow. The methods used are suitable for the evaluation of sperm structure, and the possibility of using all four methods enables a full characterization of sperm collected from the caput, corpus and cauda of the epididymides of dogs.",
-      "affiliations": [
-        "Faculty of Agrobioengineering and Animal Husbandry, Siedlce University of Natural Sciences and Humanities, 08110 Siedlce, Poland."
-      ],
-      "keywords": [
-        "canine spermatozoa",
-        "epididymis",
-        "sperm morphometry",
-        "staining methods"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
       "mesh": [],
-      "category": "surgery",
+      "category": "anatomy",
       "summary_ko": ""
     },
     {
@@ -324838,39 +324531,10 @@
       "date": "2021 Jan 18",
       "sortdate": "2021-01-18",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33461558/",
-      "abstract": "BACKGROUND: Doxorubicin (DOX) is widely used in both human and veterinary oncology although the onset of multidrug resistance (MDR) in neoplastic cells often leads to chemotherapy failure. Better understanding of the cellular mechanisms that circumvent chemotherapy efficacy is paramount. The aim of this study was to investigate the response of two canine mammary tumour cell lines, CIPp from a primary tumour and CIPm, from its lymph node metastasis, to exposure to EC50(20h) DOX at 12, 24 and 48&#x2009;h of treatment. We assessed the uptake and subcellular distribution of DOX, the expression and function of P-glycoprotein (P-gp) and Breast Cancer Resistance Protein (BCRP), two important MDR mediators. To better understand this phenomenon the effects of DOX on the cell cycle and Ki67 cell proliferation index and the expression of p53 and telomerase reverse transcriptase (TERT) were also evaluated by immunocytochemistry (ICC). RESULTS: Both cell lines were able to uptake DOX within the nucleus at 3&#x2009;h treatment while at 48&#x2009;h DOX was absent from the intracellular compartment (assessed by fluorescence microscope) in all the surviving cells. CIPm, originated from the metastatic tumour, were more efficient in extruding P-gp substrates. By ICC and qRT-PCR an overall increase in both P-gp and BCRP were observed at 48&#x2009;h of EC50(20h) DOX treatment in both cell lines and were associated with a striking increase in the percentage of p53 and TERT expressing cells by ICC. The cell proliferation fraction was decreased at 48&#x2009;h in both cell lines and cell cycle analysis showed a DOX-induced arrest in the S phase for CIPp, while CIPm had an increase in cellular death without arrest. Both cells lines were therefore composed by a fraction of cells sensible to DOX that underwent apoptosis/necrosis. CONCLUSIONS: DOX administration results in interlinked modifications in the cellular population including a substantial effect on the cell cycle, in particular arrest in the S phase for CIPp and the selection of a subpopulation of neoplastic cells bearing MDR phenotype characterized by P-gp and BCRP expression, TERT activation, p53 accumulation and decrease in the proliferating fraction. Important information is given for understanding the dynamic and mechanisms of the onset of drug resistance in a neoplastic cell population.",
-      "affiliations": [
-        "Department of Veterinary Medical Sciences, University of Bologna, Ozzano dell'Emilia, Italy.",
-        "Department of Veterinary Sciences, University of Turin, Grugliasco, Italy.",
-        "Department of Veterinary Medical Sciences, University of Bologna, Ozzano dell'Emilia, Italy. giuseppe.sarli@unibo.it."
-      ],
-      "keywords": [
-        "BCRP",
-        "Canine mammary tumour",
-        "Cell cycle",
-        "Cell line",
-        "Chemoresistance",
-        "Doxorubicin",
-        "P-glycoprotein",
-        "Proliferation index",
-        "Telomerases",
-        "p53"
-      ],
-      "mesh": [
-        "ATP Binding Cassette Transporter, Subfamily B, Member 1",
-        "ATP Binding Cassette Transporter, Subfamily G, Member 2",
-        "Animals",
-        "Cell Cycle",
-        "Cell Line, Tumor",
-        "Cell Proliferation",
-        "Dogs",
-        "Doxorubicin",
-        "Drug Resistance, Neoplasm",
-        "Gene Expression Regulation, Neoplastic",
-        "Mammary Neoplasms, Animal",
-        "ATP-Binding Cassette, Sub-Family C Proteins",
-        "Neoplasm Proteins"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -324921,34 +324585,10 @@
       "date": "2021 Jan 18",
       "sortdate": "2021-01-18",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33461531/",
-      "abstract": "BACKGROUND: The prevalence of gastrointestinal (GI) neoplastic polyps in Jack Russell terriers (JRTs) has increased in Japan since the late 2000s. Recently, we demonstrated that JRTs with GI polyps harbor identical germline variant in the APC gene (c.[462_463delinsTT]) in the heterozygous state. Thus, this disease is an autosomal dominant hereditary disorder. Although the affected JRTs have distinct features, such as the development of multiple GI polyps and an early age of disease onset, genetic testing is indispensable for a definitive diagnosis. Here, polymerase chain reaction (PCR)-based assays capable of detecting germline APC variant were designed and validated using synthetic wild-type and mutant DNAs and genomic DNAs from carrier and non-carrier dogs. RESULT: First, the PCR-restriction fragment length polymorphism (PCR-RFLP) assay was developed by taking advantage of the germline APC variant creating a new restriction site for MseI. In the PCR-RFLP assay, the 156-bp region containing the variant site was amplified by PCR and subsequently digested with MseI, yielding diagnostic 51 and 58&#x2009;bp fragments from the mutant allele and allowing determination of the APC genotypes. It was possible to determine the genotypes using genomic DNA extracted from the peripheral blood, buccal swab, or formalin-fixed paraffin-embedded tissue. Next, a TaqMan duplex real-time PCR assay was developed, where a 78-bp region flanking the variant was amplified in the presence of wild-type allele- and mutant allele-specific fluorescent probes. Using blood-derived DNA, altogether 40&#x2009;cycles of PCR amplification determined the APC genotypes of all examined samples by measuring the fluorescence intensities. Importantly, false-positive and false-negative errors were never detected in both assays. CONCLUSION: In this study, we developed highly reliable genetic tests for hereditary GI polyposis in JRTs, providing accurate assessment of the presence of the causative germline APC variant. The genotyping assays could contribute to the diagnosis and prevention of hereditary GI polyposis in dogs.",
-      "affiliations": [
-        "Laboratory of Veterinary Pathology, Joint Department of Veterinary Medicine, Faculty of Applied Biological Sciences, Gifu University, 1-1 Yanagido, Gifu, 501-1193, Japan.",
-        "Laboratory of Veterinary Pathology, Joint Department of Veterinary Medicine, Faculty of Applied Biological Sciences, Gifu University, 1-1 Yanagido, Gifu, 501-1193, Japan. akatsuki@gifu-u.ac.jp.",
-        "Laboratory of Veterinary Internal Medicine, Joint Department of Veterinary Medicine, Faculty of Applied Biological Sciences, Gifu University, 1-1 Yanagido, Gifu, 501-1193, Japan.",
-        "Laboratory of Veterinary Clinical Radiology, Joint Department of Veterinary Medicine, Faculty of Applied Biological Sciences, Gifu University, 1-1 Yanagido, Gifu, 501-1193, Japan.",
-        "Laboratory of Veterinary Clinical Oncology, Joint Department of Veterinary Medicine, Faculty of Applied Biological Sciences, Gifu University, 1-1 Yanagido, Gifu, 501-1193, Japan.",
-        "Center for Highly Advanced Integration of Nano and Life Sciences, Gifu University (G-CHAIN), 1-1 Yanagido, Gifu, 501-1193, Japan."
-      ],
-      "keywords": [
-        "Diagnosis",
-        "Genetic testing",
-        "Hereditary gastrointestinal polyposis",
-        "Jack Russell terrier"
-      ],
-      "mesh": [
-        "Adenomatous Polyposis Coli",
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Genes, APC",
-        "Genetic Predisposition to Disease",
-        "Genetic Testing",
-        "Genotype",
-        "Germ-Line Mutation",
-        "Japan",
-        "Polymerase Chain Reaction"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "internal",
       "summary_ko": ""
     },
@@ -325039,33 +324679,10 @@
       "date": "2021 Jan 18",
       "sortdate": "2021-01-18",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33455577/",
-      "abstract": "BACKGROUND: Aquaporin-4 (AQP4) is in growing recognition as potential marker for cancer progression, differentiation and therapeutic intervention. No information is available about AQP4 expression in the normal canine brain. The aim of this histopathological study is to confirm the presence of AQP4 by immunohistochemistry technique in a group of non-pathological canine brains and to describe its expression and distribution across the brain. RESULTS: Twelve non-pathological canine brains of various ages (ranging from 21&#x2009;days to 17&#x2009;years) and breeds were included in the study. Immunohistochemical expression of AQP4 was analyzed using formalin-fixed paraffin-embedded brain tissue sections. The findings were correlated between AQP4 expressing cells and astrocytes using glial fibrillary acidic protein (GFAP). AQP4 expression was more marked in the astrocyte foot processes of subpial, perivascular and periventricular surfaces in all specimens. The majority of the canine brain sections (9/12) presented with an AQP4 predilection for white matter tracts. Interestingly, the two youngest dogs (21&#x2009;days and 3&#x2009;months old) were characterized by diffuse AQP4 labelling in both grey and white matter tracts. This result may suggest that brain development and ageing may play a role in the AQP4 distribution throughout the canine brain. CONCLUSIONS: This is the first study to describe immunohistochemical distribution of AQP4 in normal canine brains. The AQP4 expression and distribution in non-pathological canine brains was comparable to other species. Larger studies are needed to substantiate the influence of breed and ageing on AQP4 expression in the normal canine brain.",
-      "affiliations": [
-        "Neurology and Neurosurgery Service, Pride Veterinary Centre, Derby, UK.",
-        "Unit of Murine and Comparative Pathology (UPMiC), Department of Animal Medicine and Surgery, Veterinary Faculty, Autonomous University of Barcelona, Barcelona, Spain.",
-        "Center on Bioengineering, Biomaterials and Nanomedicine (CIBER-BBN) Networking Research, Universitat Aut&#xf2;noma de Barcelona, Bellaterra, Barcelona, Spain.",
-        "Neurology and Neurosurgery Service, Pride Veterinary Centre, Derby, UK. annette.wessmann@scarsdalevets.com."
-      ],
-      "keywords": [
-        "Aquaporin-4",
-        "Brain",
-        "Brain development",
-        "Dog",
-        "Grey matter",
-        "Immunohistochemistry",
-        "Non&#x2010;pathological",
-        "White matter"
-      ],
-      "mesh": [
-        "Aging",
-        "Animals",
-        "Aquaporin 4",
-        "Astrocytes",
-        "Brain",
-        "Dogs",
-        "Glial Fibrillary Acidic Protein",
-        "Immunohistochemistry"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -325077,34 +324694,11 @@
       "date": "2021 Jan 18",
       "sortdate": "2021-01-18",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33423367/",
-      "abstract": "Studies regarding the neoplastic infiltration of the skin overlying canine subcutaneous soft tissue sarcoma (sSTS) are lacking. In case of the absence of tumor infiltration, there would be the possibility of leaving this unaffected skin in place, thus simplifying surgery. The aim of the study was to investigate whether the skin overlying sSTSs is infiltrated by neoplastic cells. Dogs with sSTSs treated surgically were prospectively enrolled. After excision, the skin was dissected from the tumor along the natural surgical plane of cleavage and histologically evaluated. Twenty-nine dogs with an sSTS were included (22 grade I, 6 grade II, and 1 grade III). The sSTS-overlying skin was not tumor-infiltrated in 14/29 cases (48.3%). A higher frequency of infiltration was observed in higher grade sSTSs (grades II and III, 100%; P&#xa0;=&#xa0;.006); nevertheless, 8/22 grade I sSTSs (36%) also showed cutaneous infiltration. This infiltration involved the dermis of the skin directly in contact with the tumor (multifocal in 11 and diffuse in four cases). Although the cutaneous tumor infiltration is less frequent in grade I sSTSs and a wide excision may still be the safest treatment for any sSTS for a greater possibility of local control, this study opens the possibility to a less aggressive cutaneous excision, but still with a local curative intent, as only the skin directly in contact with the sSTS has been proven to be tumor-infiltrated. Additional studies are warranted to confirm that excision of only this skin may guarantee a complete local control, especially in lower-grade sSTSs.",
-      "affiliations": [
-        "Department of Veterinary Medical Sciences, University of Bologna, Ozzano dell'Emilia, Italy.",
-        "Department of Veterinary Science, University of Turin, Grugliasco, Italy.",
-        "Clinica Veterinaria dell'Orologio, Sasso Marconi, Bologna, Italy.",
-        "Clinica Veterinaria Tibaldi, Milan, Italy.",
-        "Department of Veterinary-Medical Sciences, University of Parma, Parma, Italy.",
-        "Docvet Clinica Veterinaria Nervianese, Nerviano, Italy.",
-        "Department of Veterinary Medicine, University of Milan, Milan, Italy."
-      ],
-      "keywords": [
-        "histologic margin",
-        "histology",
-        "skin infiltration",
-        "soft tissue sarcoma",
-        "subcutaneous sarcoma",
-        "tumor recurrence"
-      ],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Neoplasm Recurrence, Local",
-        "Sarcoma",
-        "Skin Neoplasms",
-        "Soft Tissue Neoplasms"
-      ],
-      "category": "surgery",
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -325115,30 +324709,10 @@
       "date": "2021 Jan 16",
       "sortdate": "2021-01-16",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33403753/",
-      "abstract": "Lymphatic drainage from the head and neck is variable with significant crossover, therefore sentinel lymph node (SLN) mapping can help ensure the appropriate lymph node(s) are sampled. To improve sensitivity, SLN mapping utilizing multiple modalities and a combination of preoperative computed tomography lymphography (CTL) and intraoperative near infrared fluorescence imaging (NIRF) with indocyanine green (ICG)&#x2009;+/-&#x2009;methylene blue (MB) dye has been suggested. The aim of this study was to describe a method for intraoperative ICG lymphography and determine agreement for SLN detection using preoperative CTL and intraoperative ICG NIRF&#x2009;+&#x2009;MB lymphography (IOL) in dogs with oral tumours. Fourteen client-owned dogs were included. All dogs had preoperative CTL with iodinated contrast and intraoperative IOL with an exoscope. Lymph nodes with CTL contrast-enhancement, blue staining or fluorescence were considered sentinel. The overall SLN identification rate was 100% when CTL and IOL were combined. A total of 57 SLNs were identified. Indocyanine green NIRF identified a greater proportion of SLNs (91%; 52/57) compared with MB (50.8%; 29/57) and CTL (42.1%; 24/57). Eighteen SLNs were identified by all three modalities with a fair level of agreement using Fleiss kappa. These findings suggest a combination of preoperative CTL with intraoperative SLN mapping techniques may greatly improve the ability to accurately detect the SLN in dogs with oral tumours.",
-      "affiliations": [
-        "Department of Clinical Studies, Ontario Veterinary College, University of Guelph, Guelph, Ontario, Canada."
-      ],
-      "keywords": [
-        "computed tomography",
-        "near infrared fluorescence",
-        "sentinel lymph node"
-      ],
-      "mesh": [
-        "Animals",
-        "Coloring Agents",
-        "Contrast Media",
-        "Dog Diseases",
-        "Dogs",
-        "Indocyanine Green",
-        "Lymphatic Metastasis",
-        "Lymphography",
-        "Methylene Blue",
-        "Mouth Neoplasms",
-        "Sentinel Lymph Node",
-        "Sentinel Lymph Node Biopsy",
-        "Tomography, X-Ray Computed"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -325150,27 +324724,11 @@
       "date": "2021 Jan 16",
       "sortdate": "2021-01-16",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33372715/",
-      "abstract": "Merkel cell carcinoma (MCC) is in humans and cats a malignant cutaneous neuroendocrine carcinoma, whereas in dogs it possibly has a more benign behaviour. It may be cytologically confused with round cell tumours such as lymphoma because of its striking cytomorphologic similarity. Although MCC is considered to arise from Merkel cells, recent findings indicated that primitive (epi-)dermal stem cells, early B-cells or dermal fibroblasts were the origin of human MCC. The aim of our study was to evaluate a possible lymphoid origin in feline and canine MCCs. Specific analysis of CD3, PAX-5, KIT and PARR assay were performed in 3 feline and 3 canine MCCs. All MCCs (6/6) were negative for CD3 and PAX-5. KIT was expressed in all MCCs (6/6). Assessment of clonality by PARR assay exhibited a polyclonal B- and T-cell receptor rearrangement in all five cases tested. In conclusion, a lymphoid origin of feline and canine MCCs could not be demonstrated. This is in contrast with human MCCs, that often express early B-cell lineage markers.",
-      "affiliations": [
-        "Department of Clinical Sciences, Faculty of Veterinary Medicine, Utrecht University, Utrecht, The Netherlands.",
-        "Department Biomedical Sciences, Division Pathology, Faculty of Veterinary Medicine, Utrecht University, Utrecht, The Netherlands."
-      ],
-      "keywords": [
-        "Merkel cell carcinoma",
-        "comparative",
-        "origin"
-      ],
-      "mesh": [
-        "Animals",
-        "B-Lymphocytes",
-        "Carcinoma, Merkel Cell",
-        "Cat Diseases",
-        "Cats",
-        "Dog Diseases",
-        "Dogs",
-        "Skin Neoplasms"
-      ],
-      "category": "neurosurgery",
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -325316,20 +324874,11 @@
       "date": "2021 Jan 15",
       "sortdate": "2021-01-15",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33405989/",
-      "abstract": "OBJECTIVE: To investigate the prevalence of pulmonary nodules suggestive of metastasis at the time of initial presentation in dogs with cutaneous or subcutaneous soft tissue sarcomas (STSs) and no previous related thoracic diagnostic imaging. ANIMALS: 146 client-owned dogs with a cutaneous or subcutaneous STS. PROCEDURES: Medical records were retrospectively searched to identify dogs with STSs that underwent initial thoracic diagnostic imaging when presented for referral examination between September 2014 and March 2018. Data collected included patient and tumor characteristics. Results were evaluated for dogs grouped on the basis of variables of interest (eg, STS grade, duration, or history). RESULTS: Initial thoracic imaging was performed with CT (131/146 [89.7%]) or radiography (15 [10.3%]). Although the presence or absence of pulmonary nodules suggestive of metastasis on thoracic imaging was uncertain in 9 dogs, it was certain in the remaining 137 dogs, with nodules present in 16 (11.7%) dogs (5/77 [6%] with grade 1 STSs, 2/36 [6%] with grade 2 STSs, and 9/24 [38%] with grade 3 STSs). The odds of such pulmonary nodules being present on initial examination were higher (OR, 10.8 and 3.14, respectively) for dogs with grade 3 STSs (vs grade 1 or 2 STSs) and for dogs with an STS duration &gt; 3 months (versus &#x2264; 3 months). CONCLUSIONS AND CLINICAL RELEVANCE: Results indicated that pulmonary staging was a low-yield diagnostic procedure for dogs with grade 1 or 2 cutaneous or subcutaneous STSs, especially when tumors had been present for &#x2264; 3 months.",
+      "abstract": "",
       "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Administration, Cutaneous",
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Prevalence",
-        "Retrospective Studies",
-        "Sarcoma",
-        "Soft Tissue Neoplasms"
-      ],
-      "category": "imaging",
+      "mesh": [],
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -325340,27 +324889,10 @@
       "date": "2021 Jan 15",
       "sortdate": "2021-01-15",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33455958/",
-      "abstract": "Few studies have examined platelet alterations in dogs with chronic enteropathy. Our aim was to investigate platelet count (PLT), mean platelet volume (MPV), and platelet-to-lymphocyte ratio (PLR) in dogs diagnosed with immunosuppressant-responsive enteropathy (IRE). In this retrospective study of 41 dogs, data regarding signalment, canine chronic enteropathy clinical activity index (CCECAI), endoscopic and histopathological scores, PLT, MPV, PLR, total serum protein concentrations, albumin, and iron were collected. Clinical response and relapse were assessed with the evaluation of CCECAI over time. One month after starting therapy, dogs with &gt;25% CCECAI reduction were considered responders. During a three-month CCECAI evaluation as part of a twelve-month follow-up, a CCECAI &gt;3 together with a &#x2265;2 unit increase in responder dogs was considered a relapse. PLT and PLR displayed significant negative correlation with MPV. MPV was positively correlated with total protein and albumin levels and negatively correlated with CCECAI. Three dogs were classified as non-responders, and 14 relapsed within 12 months. No differences were observed in PLT, MPV, or PLR between responding/non-responding and relapsing/non-relapsing groups. PLT, MPV, and PLR correlated with total protein, albumin, and CCECAI, confirming PLT as a potential marker, and suggesting MPV as a new marker of clinical efficacy against canine IRE.",
-      "affiliations": [
-        "Department of Veterinary Science, University of Pisa, Via Livornese Lato Monte, 56122 Pisa, Italy.",
-        "Private Professional Association Endovet, Via Antonio Oroboni, 8-00149 Roma, Italy."
-      ],
-      "keywords": [
-        "canine",
-        "chronic",
-        "complete blood count",
-        "lymphopenia",
-        "thrombocytosis"
-      ],
-      "mesh": [
-        "Animals",
-        "Blood Platelets",
-        "Dog Diseases",
-        "Dogs",
-        "Immunosuppressive Agents",
-        "Lymphocytes",
-        "Retrospective Studies"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "internal",
       "summary_ko": ""
     },
@@ -325538,27 +325070,10 @@
       "date": "2021 Jan 13",
       "sortdate": "2021-01-13",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33442907/",
-      "abstract": "BACKGROUND: The effective arterial elastance (Ea) to left ventricular (LV) end-systolic elastance (Ees) ratio (Ea/Ees) is an index of the interaction between LV and systemic arterial systems, left ventricular-arterial coupling (VAC). The Ea is an index of total arterial load of the LV, whereas Ees is an index of LV systolic function. In humans, inappropriate VAC based on increased Ea/Ees estimated using echocardiography is associated with more advanced heart disease severity. HYPOTHESIS: Left ventricular-arterial coupling assessed by echocardiographic estimation of Ea/Ees is associated with disease severity in dogs with myxomatous mitral valve disease (MMVD). ANIMALS: Ninety MMVD dogs and 61 healthy dogs. METHODS: Prospective cross-sectional study. The MMVD dogs were classified into stages B1, B2, or C according to American College of Veterinary Internal Medicine guidelines. Effective arterial elastance was echocardiographically estimated using the formula: mean blood pressure/(forward stroke volume/body weight). End-systolic elastance was echocardiographically estimated using the formula: mean blood pressure/(LV end-systolic volume/body weight). The ratio Ea/Ees was calculated. RESULTS: The ratio Ea/Ees was higher in stage B2 dogs than in healthy dogs and dogs stage B1 (both P&#x2009;&lt;&#x2009;.0001), and higher in stage C dogs than in healthy dogs and dogs in the other 2 stages (healthy vs C and B1 vs C, P&#x2009;&lt;&#x2009;.0001; B2 vs C, P = .0005). Multivariable logistic regression analysis showed that Ea/Ees and the peak velocity of early diastolic transmitral flow to isovolumic relaxation time ratio were independent predictors of stage C among echocardiographic indices in MMVD dogs. CONCLUSIONS AND CLINICAL IMPORTANCE: Inappropriate VAC assessed by echocardiographically estimated Ea/Ees is associated with advanced disease severity in dogs with MMVD.",
-      "affiliations": [
-        "Veterinary Teaching Hospital, Graduate School of Veterinary Medicine, Hokkaido University, Sapporo, Hokkaido, Japan.",
-        "Laboratory of Veterinary Internal Medicine, Department of Veterinary Clinical Sciences, Graduate School of Veterinary Medicine, Hokkaido University, Sapporo, Hokkaido, Japan."
-      ],
-      "keywords": [
-        "Ea/Ees",
-        "dogs",
-        "elastance",
-        "heart failure",
-        "mitral regurgitation"
-      ],
-      "mesh": [
-        "Animals",
-        "Cross-Sectional Studies",
-        "Dogs",
-        "Echocardiography",
-        "Heart Ventricles",
-        "Mitral Valve",
-        "Prospective Studies"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -325570,28 +325085,10 @@
       "date": "2021 Jan 13",
       "sortdate": "2021-01-13",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33439529/",
-      "abstract": "Radiographic assessment of heart size is important for clinical management of dogs with cardiovascular disease (CVDz). We sought to compare the ability of vertebral heart size (VHS), vertebral left atrial size (VLAS), and radiologists' assessment of left atrial size (RadLAE) to predict echocardiographic left atrial size (EchoLAE), an important marker of left heart disease severity. We also compared the ability of VHS and VLAS to predict echocardiographic criteria for ACVIM stage B2 (EchoB2) in dogs with myxomatous mitral valve disease (MMVD). This prospective observational study enrolled 183 dogs with known or suspected CVDz that had an echocardiographic examination and thoracic radiographs obtained within 24 h. Compared to increased VHS, VLAS&#xa0;&gt;2.3 was a more accurate predictor of EchoLAE (P&#xa0;=&#xa0;.002). VLAS&#xa0;&gt;2.3 and RadLAE (both P&#xa0;&lt;.0001) were independently associated with EchoLAE but VHS was not (P&#xa0;=&#xa0;.45). Optimal cutoffs for VLAS and VHS to predict EchoLAE were&#xa0;&gt;2.3 vertebrae (sensitivity [Sn]&#xa0;=&#xa0;90.3%, specificity [Sp]&#xa0;=&#xa0;73.6%) and&#xa0;&gt;11.1 vertebrae (Sn&#xa0;=&#xa0;75.8%, Sp&#xa0;=&#xa0;76.0%), respectively. Diagnostic accuracy of VLAS (AUC 0.84, 95% CI 0.73-0.92) and VHS (AUC 0.78, 95% CI 0.66-0.88) to predict EchoB2 in dogs with subclinical MMVD (n&#xa0;=&#xa0;64) were not significantly different (P&#xa0;=&#xa0;.17). Results demonstrate that VLAS and RadLAE were superior indicators of EchoLAE compared to VHS in dogs with known or suspected CVDz. Both VLAS and VHS are useful predictors of EchoB2 in dogs with subclinical MMVD. When echocardiography is unavailable, VLAS represents a useful radiographic measurement to aid clinical management of dogs with known or suspected CVDz.",
-      "affiliations": [
-        "William R. Pritchard Veterinary Medical Teaching Hospital, School of Veterinary Medicine, University of California, Davis, California, USA.",
-        "Department of Medicine and Epidemiology, School of Veterinary Medicine, University of California, Davis, California, USA.",
-        "Department of Surgical and Radiological Sciences, School of Veterinary Medicine, University of California, Davis, California, USA."
-      ],
-      "keywords": [
-        "cardiac silhouette",
-        "echocardiography",
-        "left atrium",
-        "mitral valve disease"
-      ],
-      "mesh": [
-        "Animals",
-        "Cardiomegaly",
-        "Dog Diseases",
-        "Dogs",
-        "Echocardiography",
-        "Heart Valve Diseases",
-        "Male",
-        "Prospective Studies"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -325661,27 +325158,10 @@
       "date": "2021 Jan 13",
       "sortdate": "2021-01-13",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33438505/",
-      "abstract": "OBJECTIVES: The study hypotheses were as follows: (1) owing to the unique anatomy of the feline middle ear, the hypotympanum would be entered in less than 100% of cats during total ear canal ablation and lateral bulla osteotomies (TECA-LBOs); and (2) incomplete penetration of the septum and subsequent failure to enter the hypotympanum is more likely to occur in surgeries performed by a novice surgeon when compared with an experienced surgeon and may be under-recognized. METHODS: Head CT was performed in 12 feline cadavers to confirm absence of gross ear disease. A novice surgeon and an experienced surgeon were randomly assigned to perform TECA-LBO on the left or right ear. Surgeons were blinded to each other's surgical technique. CT of cadavers was performed after the procedure. Successful penetration of the septum, entry into the hypotympanic cavity and amount of bone removed in bulla osteotomy, quantified via CT, were compared between the novice surgeon and experienced surgeon. RESULTS: The novice surgeon entered the hypotympanum in 3/12 (25%) procedures, compared with 9/12 (75%) procedures performed by the experienced surgeon. The experienced surgeon performed a larger osteotomy than the novice surgeon (3301&#x2009;mm vs 1376&#x2009;mm, P &lt;0.0023). Regardless of surgeon experience, more bone was removed in surgeries in which the hypotympanum was entered. CONCLUSIONS AND RELEVANCE: Our results underscore the need for familiarity with feline middle ear anatomy when performing TECA-LBOs. Postoperative CT is recommended for novice surgeons to confirm entry into the hypotympanum.",
-      "affiliations": [
-        "Department of Clinical Sciences, Oregon State University, Corvallis, OR, USA."
-      ],
-      "keywords": [
-        "TECA",
-        "bulla",
-        "ear",
-        "otitis"
-      ],
-      "mesh": [
-        "Animals",
-        "Blister",
-        "Cat Diseases",
-        "Cats",
-        "Ear Canal",
-        "Ear, Middle",
-        "Osteotomy",
-        "Otitis Externa",
-        "Otitis Media"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -325728,34 +325208,11 @@
       "date": "2021 Jan 13",
       "sortdate": "2021-01-13",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33403752/",
-      "abstract": "Canine appendicular osteosarcoma is commonly treated with limb amputation; however, limb-sparing options are frequently desired or necessary for a subset of patients. We evaluated 123 patients and 130 sites treated with stereotactic body radiation therapy (SBRT). Eighty-two out of 98 dogs (84%) had maximum lameness improvement at a median of 3&#x2009;weeks for a median of 6&#x2009;months duration. Histopathologic evaluation of available samples from amputation or necropsy revealed &gt;80% tumor necrosis in 50% of limbs consistent with local disease control. Of evaluable patients, 41% fractured and 21% pursued an amputation after treatment. Fine needle aspirate (n&#xa0;=&#xa0;52) and needle core biopsy (n&#xa0;=&#xa0;28) did not result in increased fracture risk compared to those without tumor sampling (n&#xa0;=&#xa0;50). Median survival time (MST) was 233&#x2009;days and time to first event was 143&#x2009;days. Gross tumor volume and planned target volume were significantly inversely associated with survival and tumor location was significantly associated with survival. Dogs with salvage amputation had a significantly longer MST compared to those without (346 vs 202&#x2009;days; P&#xa0;=&#xa0;.04). The presence of metastatic disease at the time of treatment in 15 dogs did not significantly impact survival time (200 vs 237&#x2009;days without metastasis; P&#xa0;=&#xa0;.58). Skin side effects correlated significantly with dose with 33% of patients with acute grade 3 effects developing consequential late grade 3 effects. While SBRT improves lameness in most patients, further investigation is needed to identify candidates with minimal early fracture risk prior to initiating therapy.",
-      "affiliations": [
-        "Department of Environment and Radiological Health Sciences, College of Veterinary Medicine and Biomedical Sciences, Colorado State University, Fort Collins, Colorado, USA.",
-        "Department of Radiation Oncology, VCA Animal Diagnostic Clinic, Dallas, Texas, USA.",
-        "Veterinary Clinical Sciences, The University of Melbourne, Victoria, Australia.",
-        "Department of Clinical Science, College of Veterinary Medicine and Biomedical Sciences, Colorado State University, Fort Collins, Colorado, USA.",
-        "Department of Microbiology, Immunology, and Pathology College of Veterinary Medicine and Biomedical Sciences, Colorado State University, Fort Collins, Colorado, USA."
-      ],
-      "keywords": [
-        "bone",
-        "lameness",
-        "limb-spare",
-        "radiotherapy",
-        "stereotactic"
-      ],
-      "mesh": [
-        "Animals",
-        "Bone Neoplasms",
-        "Dog Diseases",
-        "Dogs",
-        "Lameness, Animal",
-        "Osteosarcoma",
-        "Prognosis",
-        "Radiosurgery",
-        "Retrospective Studies",
-        "Treatment Outcome"
-      ],
-      "category": "orthopedics",
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -325766,26 +325223,10 @@
       "date": "2021 Jan 13",
       "sortdate": "2021-01-13",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33441500/",
-      "abstract": "The preparation of modified Mohs paste, commonly used for malignant wounds, requires time and effort. Moreover, metal-containing liquid waste is generated when malignant wounds are scrubbed. Therefore, we previously changed the base material of the modified Mohs paste from zinc oxide starch powder to carboxymethyl cellulose (CMC). The novel modified Mohs paste based on CMC (moM-CMC sol) may reduce these disadvantages. In the present study, the moM-CMC sol was applied to malignant tumors in three dogs to manage bleeding and malodor. The moM-CMC sol transitioned into a gel on the tumors within an hour of application and could be easily removed. The symptoms resolved in all cases. The moM-CMC sol could be beneficial for dogs with malignant wounds.",
-      "affiliations": [
-        "Veterinary Teaching Hospital, Azabu University, 1-17-71 Fuchinobe, Chuo, Sagamihara, Kanagawa 252-5201, Japan.",
-        "Laboratory of Veterinary Radiology, School of Veterinary Medicine, Azabu University, 1-17-71 Fuchinobe, Chuo, Sagamihara, Kanagawa 252-5201, Japan."
-      ],
-      "keywords": [
-        "Mohs paste",
-        "carboxymethyl cellulose",
-        "dog",
-        "malignant wound",
-        "zinc chloride"
-      ],
-      "mesh": [
-        "Animals",
-        "Carboxymethylcellulose Sodium",
-        "Dog Diseases",
-        "Dogs",
-        "Neoplasms",
-        "Starch"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -325831,28 +325272,10 @@
       "date": "2021 Jan 12",
       "sortdate": "2021-01-12",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33432666/",
-      "abstract": "BACKGROUND: Liver function tests do not always normalize despite successful attenuation of extrahepatic portosystemic shunts (EHPSS). OBJECTIVES: Assess the lidocaine/monoethylglycylxylidide (MEGX) test to determine liver perfusion after EHPSS closure. ANIMALS: Twenty dogs with EHPSS. METHODS: A prospective cohort study was performed and all dogs were tested at diagnosis, 1, 3, and 6 months postoperatively. After collecting a baseline blood sample (T0), 1 mg/kg body weight of lidocaine was injected intravenously. Fifteen (T15) and 30 minutes (T30) later, blood was collected. Plasma concentrations of lidocaine and its metabolites MEGX and glycylxylidide (GX) were determined, using a high-performance liquid chromatography with electrospray ionization tandem mass spectrometry method. Three months postoperatively, transsplenic portal scintigraphy was performed to determine EHPSS closure. RESULTS: At T15, median MEGX concentrations were higher in dogs with closed EHPSS compared to diagnosis (33.73&#x2009;ng/mL [21.11-66.44&#x2009;ng/mL] vs 13.74&#x2009;ng/mL [7.25-21.93&#x2009;ng/mL]; P &lt;&#x2009;.001), but were not different (12.28&#x2009;ng/mL [10.62-23.17&#x2009;ng/mL] vs 13.74&#x2009;ng/mL [7.25-21.93&#x2009;ng/mL]) in dogs with persistent shunting. Sensitivity to determine shunt closure for MEGX at T15 was 96.2% (95% confidence interval [CI]: 78.4-99.8) and specificity 82.8% (95% CI: 63.5-93.5). CONCLUSIONS AND CLINICAL IMPORTANCE: The lidocaine/MEGX test is a promising, rapid, and noninvasive blood test that seems helpful to differentiate dogs with closed EHPSS and dogs with persistent shunting after gradual attenuation.",
-      "affiliations": [
-        "Small Animal Department, Faculty of Veterinary Medicine, Ghent University, Merelbeke, Belgium.",
-        "Laboratory of Pharmacology and Toxicology, Department of Pharmacology, Toxicology and Biochemistry, Faculty of Veterinary Medicine, Ghent University, Merelbeke, Belgium.",
-        "Department of Medical Imaging of Domestic Animals and Small Animal Orthopaedics, Faculty of Veterinary Medicine, Ghent University, Merelbeke, Belgium.",
-        "Tier&#xe4;rztliche Klinik f&#xfc;r Kleintiere Norderstedt, Norderstedt, Germany."
-      ],
-      "keywords": [
-        "blood test",
-        "canine",
-        "liver dysfunction",
-        "vascular anomaly"
-      ],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Lidocaine",
-        "Liver",
-        "Portasystemic Shunt, Transjugular Intrahepatic",
-        "Prospective Studies"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "anesthesia",
       "summary_ko": ""
     },
@@ -325930,29 +325353,10 @@
       "date": "2021 Jan 12",
       "sortdate": "2021-01-12",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33438258/",
-      "abstract": "BACKGROUND: Tigilanol tiglate (TT) is a novel small molecule for intratumoral treatment of nonmetastatic mast cell tumors (MCTs) in dogs. In a randomized controlled clinical study, 75% of dogs that received a single TT treatment achieved complete resolution of the MCT by 28&#x2009;days, with no recurrence in 93% of dogs at 84&#x2009;days. Critical to TT's efficacy was the area of the wound (tissue deficit) after slough of the necrotic tumor relative to pretreatment tumor volume. OBJECTIVES: To analyze data collected during the previous study to (a) describe wounds after slough of treated MCTs and (b) identify determinants of wound area and speed of wound healing. METHODS: Wound presence, condition, and area were determined from clinical records of 117 dogs over 84&#x2009;days after a single intratumoral TT treatment. RESULTS: Tumor slough occurred 3 to 14&#x2009;days after treatment, exposing granulation tissue in the wound bed. Wound area after tumor slough in general was related to pretreatment tumor volume, with maximal recorded wound area fully evident in 89% of dogs by day&#x2009;7. In dogs achieving complete tumor resolution, all wounds were left to heal by secondary intention. Bandaging and other wound management interventions only were required in 5 dogs. Time to healing (ie, full re-epithelialization of treatment site) depended on wound area and location on the body, with most wounds being fully healed between 28 and 42&#x2009;days after treatment. CONCLUSIONS: Wound area and healing after slough of TT-treated tumors follow a consistent clinical pattern for most dogs.",
-      "affiliations": [
-        "QBiotics Group Limited, Yungaburra, Queensland, Australia.",
-        "Jemora Consulting, Geelong, Victoria, Australia.",
-        "Iowa State University, College of Veterinary Medicine, Ames, Iowa, USA."
-      ],
-      "keywords": [
-        "EBC-46",
-        "MCT",
-        "diterpene ester",
-        "dog",
-        "intratumoral",
-        "wound healing"
-      ],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Mast Cells",
-        "Neoplasm Recurrence, Local",
-        "Surgical Wound Infection",
-        "Wound Healing"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -325991,29 +325395,11 @@
       "date": "2021 Jan 12",
       "sortdate": "2021-01-12",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33431757/",
-      "abstract": "To date, little is known about the prognostic significance of ultrasonographic findings in dogs with protein-losing enteropathy (PLE). The aim of this retrospective study was to examine the prognostic value of ultrasonographic findings in dogs with PLE. A total of 26 dogs with PLE were included: 20 dogs with chronic enteropathy and 6 dogs with gastrointestinal lymphoma. The presence of small intestinal dilatation was associated with shorter survival time in dogs with PLE (P=0.003). The presence of hyperechoic intestinal mucosal striations was associated with longer survival time in dogs with PLE (P=0.0085). The results of the current study indicate that the presence of small intestinal dilatation might be associated with poor prognosis in dogs with PLE.",
-      "affiliations": [
-        "Laboratory of Veterinary Internal Medicine, Graduate School of Veterinary Medicine, Hokkaido University, N18 W9, Sapporo, Hokkaido 060-0818, Japan.",
-        "Present address: Laboratory of Veterinary Internal Medicine, Department of Small Animal Clinical Sciences, School of Veterinary Medicine, Rakuno Gakuen University, 582 Bunkyodai-Midorimachi, Ebetsu, Hokkaido 069-8501, Japan.",
-        "Veterinary Teaching Hospital, Graduate School of Veterinary Medicine, Hokkaido University, N18 W9, Sapporo, Hokkaido 060-0818, Japan."
-      ],
-      "keywords": [
-        "canine",
-        "intestinal dilatation",
-        "prognosis",
-        "protein-losing enteropathy",
-        "ultrasound"
-      ],
-      "mesh": [
-        "Animals",
-        "Dilatation",
-        "Dog Diseases",
-        "Dogs",
-        "Prognosis",
-        "Protein-Losing Enteropathies",
-        "Retrospective Studies"
-      ],
-      "category": "imaging",
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -326077,19 +325463,9 @@
       "date": "2021 Jan 11",
       "sortdate": "2021-01-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33440672/",
-      "abstract": "A two-year-old, Irish Wolfhound dog presented with a history of progressive neurological signs. Neurological exam revealed disorientation, absence of menace response, reduction of right nasal sensation, hypermetria and ataxia with reduction of proprioception in all four limbs. MRI findings were compatible with laminar neuronal necrosis and possible bilateral cortical cerebral atrophy. Grossly, a severe bilateral reduction of the gray matter with flattening of gyri, mainly in frontal and parietal cerebral areas, was observed. Histologically, multiple, segmental, bilateral, and symmetric areas of neuronal loss, necrosis and degeneration, in a laminar pattern, associated with a reactive gliosis were observed. Immunohistochemical studies showed severe reduction of neuronal bodies, proliferation and hypertrophy of astrocytes and microglia. Few perivascular B and T cells were demonstrated. Based on these data, we show some of the neuroinflammatory events that occur during CNS repair in a chronic phase of this condition.",
-      "affiliations": [
-        "Laborat&#xf3;rio de Diagn&#xf3;stico Patol&#xf3;gico Veterin&#xe1;rio, Universidade de Bras&#xed;lia, Bras&#xed;lia 70636-020, Brazil.",
-        "Hospital Veterinario Canis/MRIVETS, 07101 Palma de Mallorca, Spain.",
-        "Unit of Murine and Compared Pathology, Faculty of Veterinary, Universitat Aut&#xf2;noma de Barcelona, 08193 Bellaterra, Spain.",
-        "Biomaterials and Nanomedicine (CIBER-BBN), Networking Research Center on Bioengineering, Universitat Aut&#xf2;noma de Barcelona, 08193 Bellaterra, Spain."
-      ],
-      "keywords": [
-        "cerebral cortical atrophy",
-        "immunohistochemistry",
-        "neuronal necrosis",
-        "neuropathology"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
       "mesh": [],
       "category": "neurosurgery",
       "summary_ko": ""
@@ -326102,23 +325478,10 @@
       "date": "2021 Jan 11",
       "sortdate": "2021-01-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33432617/",
-      "abstract": "OBJECTIVES: To describe the CT characteristics of uterine and vaginal mesenchymal tumours in dogs and to discuss imaging findings of the tumour types encountered. MATERIALS AND METHODS: Retrospective study on female dogs with confirmed histological diagnosis of uterine and vaginal mesenchymal tumours and available CT images. RESULTS: 120 records obtained through a medical record search were manually evaluated for eligibility, and 11 dogs presenting masses associated with the genital tract were identified. Of these 11 dogs, 7 dogs met the inclusion criteria and were included in the study. A clear degree of overlap was present between measurements of maximal diameter of benign and malignant tumours; however, malignant neoplasms tended to occupy a larger portion of the pelvic canal. Objective measurements of length suggest that malignant tumours were longer than benign forms. Bone involvement was only observed with malignancy. CLINICAL SIGNIFICANCE: Although CT is likely to play a limited role in the advanced workup of uterine and vaginal mesenchymal neoplasms, CT may represent a more accessible diagnostic tool than MRI and results of this study may help imagers familiarise themselves with their appearances.",
-      "affiliations": [
-        "Department of Veterinary Biosciences and Diagnostic Imaging, College of Veterinary Medicine, University of Georgia, Athens, Georgia, 30602, USA.",
-        "Department of Small Animal Medicine and Surgery, College of Veterinary Medicine, University of Georgia, Athens, Georgia, 30602, USA."
-      ],
+      "abstract": "",
+      "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Female",
-        "Magnetic Resonance Imaging",
-        "Neoplasms",
-        "Retrospective Studies",
-        "Tomography, X-Ray Computed",
-        "Vaginal Neoplasms"
-      ],
+      "mesh": [],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -326199,26 +325562,10 @@
       "date": "2021 Jan 09",
       "sortdate": "2021-01-09",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33421218/",
-      "abstract": "BACKGROUND: Neutropenia is an adverse effect of vincristine when used in multidrug chemotherapy protocols. OBJECTIVE: To determine the incidence of neutropenia, identify potential risk factors for neutropenia, and determine the effect of neutropenia on outcome, in dogs receiving vincristine for treatment of immune-mediated thrombocytopenia (ITP). ANIMALS: One hundred twenty-seven client-owned dogs presumptively diagnosed with ITP. METHODS: In this retrospective cohort study, medical records were reviewed to identify dogs presumptively diagnosed with ITP, and treated with vincristine, over a 15-year period. Logistic regression was used to identify risk factors for the development of neutropenia in dogs receiving vincristine. Time to platelet count &#x2265;40&#x2009;000 platelets/&#x3bc;L, survival, and duration of hospitalization were compared between neutropenic and non-neutropenic dogs. RESULTS: Vincristine was administered to 127 dogs with presumptive ITP; 19 became neutropenic. Administration of cyclosporine was significantly (P&#x2009;&lt;&#x2009;.001) associated with the development of neutropenia (odds ratio: 12.97, 95% confidence interval: 4.17, 40.35). There was no difference in median time to &#x2265;40&#x2009;000 platelets/&#x3bc;L between neutropenic dogs (4&#x2009;days; range, 1-14&#x2009;days) and non-neutropenic dogs (3&#x2009;days; range, 0-48&#x2009;days). Percentage survival to discharge was 95% in both groups, but median duration of hospitalization was significantly longer in neutropenic dogs (6&#x2009;days; range, 3-22&#x2009;days) compared to non-neutropenic dogs (4&#x2009;days; range, 2-15&#x2009;days). CONCLUSIONS AND CLINICAL IMPORTANCE: Cyclosporine administration was associated with the development of neutropenia in dogs receiving vincristine, which might be related to effects on metabolism of vincristine. Neutrophil counts should be monitored in dogs receiving vincristine treatment for ITP, particularly if administered in conjunction with cyclosporine.",
-      "affiliations": [
-        "Department of Clinical Sciences, North Carolina State University, Raleigh, North Carolina, USA.",
-        "College of Veterinary Medicine, North Carolina State University College of Veterinary Medicine, Raleigh, North Carolina, USA."
-      ],
-      "keywords": [
-        "cyclosporine",
-        "myelosuppression",
-        "neutrophil",
-        "platelet"
-      ],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Neutropenia",
-        "Retrospective Studies",
-        "Thrombocytopenia",
-        "Vincristine"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "internal",
       "summary_ko": ""
     },
@@ -326230,29 +325577,10 @@
       "date": "2021 Jan 09",
       "sortdate": "2021-01-09",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33421205/",
-      "abstract": "A 3-month-old male cross-breed dog presented with signs of progressive diffuse brain disease. Noncommunicating congenital hydrocephalus concurrent with cervical syringomyelia was diagnosed on magnetic resonance images. On time-spatial labeling inversion pulse (Time-SLIP) images CSF flow through the mesencephalic aqueduct was poorly defined and there was flow into the syrinx across the craniocervical junction. After percutaneous ventricular drainage and ventriculoperitoneal shunting, CSF flow through the aqueduct was clearly detected and flow into the syrinx disappeared. In addition, CSF flow in the subarachnoid space at the pons and ventral aspect of the cervical subarachnoid space was restored. Signs of neurological dysfunction improved after ventriculoperitoneal shunting and the cerebral parenchyma was increased in thickness on 2-year follow-up computed tomography images. Patterns of CSF flow on Time-SLIP images before and after CSF drainage or ventriculoperitoneal shunting aid in clarifying disease pathogenesis and confirm effects of CSF drainage.",
-      "affiliations": [
-        "Laboratory of Veterinary Neurology, Department of Veterinary Medicine, College of Bioresource, Nihon University, Kanagawa, Japan.",
-        "Veterinary Medicine and Biomedical Science, Department of Small Animal Clinical Sciences, Texas A&amp;M University, Texas, USA."
-      ],
-      "keywords": [
-        "CSF",
-        "Time-SLIP",
-        "hydromyelia",
-        "magnetic resonance imaging",
-        "syringomyelia"
-      ],
-      "mesh": [
-        "Animals",
-        "Cerebrospinal Fluid",
-        "Dog Diseases",
-        "Dogs",
-        "Hydrocephalus",
-        "Magnetic Resonance Imaging",
-        "Male",
-        "Subarachnoid Space",
-        "Syringomyelia"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -326264,22 +325592,11 @@
       "date": "2021 Jan 08",
       "sortdate": "2021-01-08",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33417739/",
-      "abstract": "OBJECTIVE: To compare short- and long-term outcomes of dogs with adrenal tumors treated by adrenalectomy with laparoscopy or laparotomy. STUDY DESIGN: Retrospective study of dogs that underwent adrenalectomy with laparoscopy or laparotomy. SAMPLE POPULATION: Fourteen dogs treated with laparoscopic adrenalectomy (LA) and twenty-six dogs treated with open midline adrenalectomy (OA). METHODS: Dogs treated with LA were matched with 1 or 2 dogs treated with OA on the basis of histological nature, size, and side of the tumor. Intraoperative complications, postoperative complications, and long-term survival were compared between LA and OA. RESULTS: Intraoperative hypotension occurred in 2 of 14 (14.3%) dogs in the LA group and in 16 of 26 (61.5%) dogs in the OA group (P&#xa0;=&#xa0;.007). The surgical time was 69.8&#x2009;&#xb1;&#x2009;21.8&#x2009;minutes for the LA group and 108.6&#x2009;&#xb1;&#x2009;42&#x2009;minutes for the OA group (P&#xa0;=&#xa0;.0003). The hospitalization time was 39.3&#x2009;&#xb1;&#x2009;14.9&#x2009;hours for the LA group and 46.3&#x2009;&#xb1;&#x2009;25.1&#x2009;hours for the OA group (P&#xa0;=&#xa0;.1453). The 1- and 2-year survival rates were 77% and 77%, respectively, for the LA group and 77% and 66%, respectively, for the OA group (P&#xa0;=&#xa0;.6144). CONCLUSION: Laparoscopic adrenalectomy was associated with a shorter surgical time and a reduced incidence of hypotension compared with open adrenalectomy in this case-matched study. Short- and long-term outcomes were not affected by the surgical technique used to complete the adrenalectomy. CLINICAL SIGNIFICANCE: Laparoscopy can be recommended for adrenalectomy in dogs; however, appropriate case selection is required.",
-      "affiliations": [
-        "Department of Clinical Sciences, College of Veterinary Medicine and Biomedical Science, Colorado State University, Fort Collins, Colorado."
-      ],
+      "abstract": "",
+      "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Adrenal Gland Neoplasms",
-        "Adrenalectomy",
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Intraoperative Complications",
-        "Laparoscopy",
-        "Retrospective Studies"
-      ],
-      "category": "surgery",
+      "mesh": [],
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -326290,34 +325607,11 @@
       "date": "2021 Jan 08",
       "sortdate": "2021-01-08",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33386693/",
-      "abstract": "Identification of prognostic factors for perivascular wall tumours (PWTs) is desirable to accurately predict prognosis and guide treatment. 100 and two dogs with surgically excised PWTs without distant metastasis were retrospectively enrolled in this multi-institutional study, and the impact of pre-treatment leukocyte parameters, clinical and histopathological variables on local recurrence (LR) and overall-survival time (OST) were evaluated. Increasing values of white blood cell count (WBCC), neutrophil count (NC) and neutrophil-to-lymphocyte ratio (NLR) were significantly correlated with the hazard of LR in univariate analysis. WBCC and NC remained prognostic when adjusted for margins, grade, tumour size, location and skin ulceration, but lost their significance when adjusted for mitotic index and necrosis, whilst NLR remained prognostic only when close margins where categorised as infiltrated. Castrated males had a higher hazard of LR than intact males in univariate analysis, but significance was lost in multivariate models. Ulcerated PWTs and those located on the distal extremities had a higher hazard of LR both in univariate and multivariate analysis. Histological grade, necrosis, mitotic count, and infiltrated margins were all associated with LR both in univariate and multivariate analysis. Boxer breed, older age, ulceration, grade III, necrosis &gt;50% and higher mitotic count were correlated with shorter OST, although breed and age lost their significance in multivariate analysis. Prognostication of surgically excised PWTs should be based on both clinical and histopathological variables. If validated in further studies, leukocyte counts and NLR may aid the clinician in identifying dogs at higher risk of LR before treatment.",
-      "affiliations": [
-        "Dipartimento di Medicina Veterinaria, Universit&#xe0; degli Studi di Milano, Milan, Italy.",
-        "Dipartimento di Scienze Cliniche e di Comunit&#xe0;, Laboratorio di Statistica Medica, Biometria ed Epidemiologia \"G.A. Maccacaro\", Universit&#xe0; degli Studi di Milano, Milan, Italy.",
-        "Dipartimento di Scienze Veterinarie, Universit&#xe0; degli Studi di Torino, Turin, Italy.",
-        "Dipartimento di Scienze Mediche Veterinarie (DIMEVET), Universit&#xe0; degli Studi di Bologna, Ozzano dell'Emilia, Italy."
-      ],
-      "keywords": [
-        "dog",
-        "neutrophil-to-lymphocyte ratio",
-        "oncology",
-        "soft tissue sarcoma",
-        "surgery"
-      ],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Male",
-        "Margins of Excision",
-        "Necrosis",
-        "Neoplasm Recurrence, Local",
-        "Neutrophils",
-        "Prognosis",
-        "Retrospective Studies",
-        "Sarcoma"
-      ],
-      "category": "surgery",
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -326328,27 +325622,11 @@
       "date": "2021 Jan 08",
       "sortdate": "2021-01-08",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33431725/",
-      "abstract": "To compare the anesthetic effects after intravenous administration of alfaxalone or propofol without premedication, either alfaxalone (5 mg/kg) or propofol (10 mg/kg) was administered intravenously over 120 sec in 6 cats. Each cat received the alternate treatment at least a 7-day interval. Anesthetic effects (tolerance of intubation, behavior changes and neurodepressive score) and physiological parameters were evaluated. Both treatments produced a rapid loss of consciousness, no apnea, and physiological parameters were maintained within clinically acceptable ranges apart from transient hypoxemia. The degree of hypoxemia was greater after the propofol treatment compared with the alfaxalone treatment. During the recovery period, more adverse events (ataxia, muscular tremors) were observed after the alfaxalone treatment compared with the propofol treatment.",
-      "affiliations": [
-        "Departments of Small Animal Clinical Sciences, Rakuno Gakuen University, Ebetsu, Hokkaido 069-8501, Japan.",
-        "Veterinary Teaching Hospital, Graduate School of Veterinary Medicine, Hokkaido University, Sapporo, Hokkaido 060-0018, Japan."
-      ],
-      "keywords": [
-        "alfaxalone",
-        "anesthetic induction",
-        "feline",
-        "propofol"
-      ],
-      "mesh": [
-        "Anesthetics",
-        "Animals",
-        "Apnea",
-        "Cat Diseases",
-        "Cats",
-        "Pregnanediones",
-        "Propofol"
-      ],
-      "category": "neurosurgery",
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "anesthesia",
       "summary_ko": ""
     },
     {
@@ -326359,34 +325637,10 @@
       "date": "2021 Jan 07",
       "sortdate": "2021-01-07",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33413406/",
-      "abstract": "BACKGROUND: Chronic renin-angiotensin-aldosterone system (RAAS) activation in course of heart diseases contributes to cardiac remodeling and heart failure. Myxomatous mitral valve disease (MMVD) is characterized by different stages of severity and trend of RAAS activity during the course of the disease is still uncertain. The urinary aldosterone-to-creatinine ratio (UAldo:C) has been proven to reflect RAAS activation in dogs and might be a useful marker in monitoring therapy and disease progression, but data about this parameter need to be expanded. The objective of this study was to evaluate the UAldo:C in healthy dogs and dogs with naturally occurring MMVD, and to investigate the relationships between this parameter and clinical, echocardiographic and laboratory variables. RESULTS: The study population consisted of 149 dogs: 49 healthy and 100 MMVD dogs (45 stage B1, 13 stage B2 and 42 stage C). Urinary aldosterone-to-creatinine ratio was not significantly different among healthy and MMVD dogs of any stages. Breed, sex and age showed a significant impact on UAldo:C. In particular, Chihuahua and Cavalier King Charles spaniel showed significantly higher UAldo:C than other breeds, as well as intact females than other genders. In stage C dogs, UAldo:C appeared to be increased by spironolactone and was positively associated with furosemide dose (P&#x2009;=&#x2009;0.024). Aldosterone breakthrough (ABT) appeared to occur in 36% (8/22) of stage C dogs not receiving spironolactone. A significant positive association between UAldo:C and left atrium-to-aortic root&#xa0;ratio (LA/Ao) was found. CONCLUSIONS: Individual factors such as breed, sex and age appeared to influence UAldo:C, and therapy seemed to add further variability. In the light of these results, comparing the UAldo:C of a single patient with a population-based reference value might lead to wrong interpretations and an individual monitoring should be considered. The prevalence of ABT in the present study (36%) was in line with those previously reported. However, due to the high individual variability of UAldo:C found in the study, even this result should be re-evaluated in the setting of an individual longitudinal approach. The positive association between UAldo:C and LA/Ao supports the mutual relationship between RAAS and cardiac remodeling.",
-      "affiliations": [
-        "Department of Veterinary Medicine, University of Milan, Via dell'Universit&#xe0; 6, 26900, Lodi, Italy. alberto.galizzi@unimi.it.",
-        "Department of Veterinary Medicine, University of Milan, Via dell'Universit&#xe0; 6, 26900, Lodi, Italy.",
-        "Department of Computer Science &amp; Data Science Research Center, University of Milan, Milan, Italy."
-      ],
-      "keywords": [
-        "Aldosterone",
-        "Dog",
-        "LA/Ao",
-        "MMVD",
-        "RAAS",
-        "UAldo:C"
-      ],
-      "mesh": [
-        "Aldosterone",
-        "Animals",
-        "Creatinine",
-        "Dog Diseases",
-        "Dogs",
-        "Female",
-        "Furosemide",
-        "Heart Valve Diseases",
-        "Male",
-        "Mitral Valve",
-        "Renin-Angiotensin System",
-        "Spironolactone"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -326477,31 +325731,10 @@
       "date": "2021 Jan 07",
       "sortdate": "2021-01-07",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33413382/",
-      "abstract": "BACKGROUND: Feline panleukopenia virus (FPV) is very resistant and highly contagious and infects domestic cats and other felids. FPV is particularly widespread among sheltered cats, and is associated with high morbidity and mortality, causing severe gastroenteritis characterized by anorexia, lethargy, fever, dehydration, hemorrhagic diarrhea, and vomiting. There is currently no data on the ultrasonographic features of cats affected with FPV. This case series describes abdominal ultrasonographic findings in shelter cats with naturally-occurring FPV, and assesses whether are associated with clinical and laboratory findings. Cats affected by FPV were enrolled in the study if an abdominal ultrasound was performed within 12 hours of diagnosis. Clinical, laboratory and survival data were collected from medical records. Ultrasonographic examinations were reviewed for gastrointestinal abnormalities and their associations with the above data were explored. RESULTS: Twenty-one cats were included. Nine cats (42.9%) died and 12 (57.1%) recovered. Based on ultrasonography, the duodenum and jejunum showed thinning of the mucosal layer in 70.6% and 66.6% of cats, thickening of the muscular layer in 52.9% and 57.1% of cats, and hyperechogenicity of the mucosa in 41.2% and 33.3%. Jejunal hyperechoic mucosal band paralleling the submucosa and irregular luminal surface were both observed in 33.3% of the cats. Survival was positively associated with increased jejunal mucosal echogenicity (P&#x2009;=&#x2009;0.003) and hyperechoic mucosal band (P&#x2009;=&#x2009;0.003). Peritoneal free fluid was positively associated with vomiting (P&#x2009;=&#x2009;0.002). CONCLUSIONS: This study provides ultrasonographic features of naturally-occurring FPV in cats, which, as expected, are compatible with gastroenteropathy. The most frequent findings were diffuse small intestine mucosal layer thinning, muscular layer thickening and mucosal hyperechogenicity, jejunal hyperechoic mucosal band and irregular luminal surface. Ultrasonographic features may be useful to complete the clinical picture and assess the severity of the gastroenteropathy in FPV cats. Prospective studies are needed to confirm ultrasonographic prognostic factors.",
-      "affiliations": [
-        "Istituto Veterinario di Novara, 28060, Granozzo con Monticello (NO), Italy. saraisaya1@gmail.com.",
-        "Istituto Veterinario di Novara, 28060, Granozzo con Monticello (NO), Italy.",
-        "Department of Veterinary Medicine, University of Bari \"Aldo Moro\", BA, 70010, Valenzano, Italy.",
-        "Department of Animal Medicine, Production and Health, University of Padova, Legnaro, PD, Italy.",
-        "Clinic for Small Animal Internal Medicine, Vetsuisse Faculty, University of Zurich, Winterthurerstrasse 260, 8057, Zurich, Switzerland."
-      ],
-      "keywords": [
-        "Cat",
-        "FPV",
-        "Gastrointestinal tract",
-        "Ultrasound"
-      ],
-      "mesh": [
-        "Abdomen",
-        "Animals",
-        "Cats",
-        "Feline Panleukopenia",
-        "Female",
-        "Gastroenteritis",
-        "Intestinal Mucosa",
-        "Male",
-        "Ultrasonography"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -326624,42 +325857,10 @@
       "date": "2021 Jan 06",
       "sortdate": "2021-01-06",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33407487/",
-      "abstract": "BACKGROUND: A new domestic cat hepadnavirus (DCH, family Hepadnaviridae) was first reported from whole blood samples of domestic cats in Australia in 2018, and from cat serum samples in Italy in 2019. The pathogenesis of DCH is unknown, but it was reported in cats with viraemia (6.5-10.8%), chronic hepatitis (43%) and hepatocellular carcinoma (28%). Recent reports suggest that DCH resembles the human hepatitis B virus (HBV) and its related hepatopathies. This study aims to detect and characterize DCH among domestic cats in Malaysia. A cross-sectional study was performed on 253 cats, of which 87 had paired blood and liver samples, entailing whole-genome sequencing and phylogenetic analysis of DCH from a liver tissue sample. RESULTS: Among the 253 cats included in this study, 12.3% of the whole blood samples tested positive for DCH. The detection rate was significantly higher in pet cats (16.6%, n&#x2009;=&#x2009;24/145) compared to shelter cats (6.5%, n&#x2009;=&#x2009;7/108). Liver tissues showed higher a DCH detection rate (14.9%, n&#x2009;=&#x2009;13/87) compared to blood; 5 out of these 13 cats tested positive for DCH in their paired liver and blood samples. Serum alanine transaminase (ALT) was elevated (&gt;&#x2009;95 units/L) in 12 out of the 23 DCH-positive cats (52.2%, p&#x2009;=&#x2009;0.012). Whole-genome sequence analysis revealed that the Malaysian DCH strain, with a genome size of 3184&#xa0;bp, had 98.3% and 97.5% nucleotide identities to the Australian and Italian strains, respectively. The phylogenetic analysis demonstrated that the Malaysian DCH genome was clustered closely to the Australian strain, suggesting that they belong to the same geographically-determined genetic pool (Australasia). CONCLUSIONS: This study provided insights into a Malaysian DCH strain that was detected from a liver tissue. Interestingly, pet cats or cats with elevated ALT were significantly more likely to be DCH positive. Cats with positive DCH detection from liver tissues may not necessarily have viraemia. The impact of this virus on inducing liver diseases in felines warrants further investigation.",
-      "affiliations": [
-        "Department of Veterinary Clinical Studies, Faculty of Veterinary Medicine, Universiti Putra Malaysia, Selangor, 43400 UPM, Serdang, Malaysia.",
-        "Department of Veterinary Clinical Studies, Faculty of Veterinary Medicine, Universiti Putra Malaysia, Selangor, 43400 UPM, Serdang, Malaysia. gayathri@upm.edu.my.",
-        "Institute of Bioscience, Universiti Putra Malaysia, 43400 UPM, Serdang, Selangor, Malaysia. gayathri@upm.edu.my.",
-        "Institute of Bioscience, Universiti Putra Malaysia, 43400 UPM, Serdang, Selangor, Malaysia.",
-        "Department of Pathology, Faculty of Medicine and Health Sciences, Universiti Putra Malaysia, 43400 UPM, Serdang, Selangor, Malaysia.",
-        "Department of Microbiology, Faculty of Biotechnology and Biomolecular Sciences, Universiti Putra Malaysia, 43400 UPM, Serdang, Selangor, Malaysia."
-      ],
-      "keywords": [
-        "Clinical pathology",
-        "Feline",
-        "Hepadnavirus",
-        "Liver",
-        "Malaysia",
-        "PCR",
-        "Phylogenetic analysis",
-        "Prevalence",
-        "Risk factors"
-      ],
-      "mesh": [
-        "Animals",
-        "Cat Diseases",
-        "Cats",
-        "Cross-Sectional Studies",
-        "DNA, Viral",
-        "Female",
-        "Genome, Viral",
-        "Hepadnaviridae",
-        "Hepadnaviridae Infections",
-        "Liver",
-        "Malaysia",
-        "Male",
-        "Phylogeny",
-        "Polymerase Chain Reaction"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "internal",
       "summary_ko": ""
     },
@@ -326706,33 +325907,11 @@
       "date": "2021 Jan 06",
       "sortdate": "2021-01-06",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33372354/",
-      "abstract": "Image-guided, intensity modulated radiation therapy (IG-IMRT) reduces dose to pelvic organs at risk without losing dose coverage to the planning target volume (PTV) and might permit margin reductions potentially resulting in lower toxicity. Appropriate PTV margins have not been established for IG-IMRT in abdominopelvic tumours in dogs, and herein we explore if our usual PTV 5&#x2009;mm margin can be reduced further. Datasets from dogs that underwent IG-IMRT for non-genitourinary abdominopelvic neoplasia with 5&#x2009;mm-PTV expansion were included in this retrospective virtual study. The clinical target volumes and organs at risk (OAR) colon, rectum, spinal cord were adapted to each co-registered cone-beam computed tomography (CBCT) used for positioning. New treatment plans were generated and smaller PTV margins of 3&#x2009;mm and 4&#x2009;mm evaluated with respect to adequate dose coverage and normal tissue complication probability (NTCP) of OAR. Ten dogs with a total of 70 CBCTs were included. Doses to the OAR of each CBCT deviated mildly from the originally planned doses. In some plans, insufficient build-up of the high dose-area at the body surface was found due to inadequate or missing bolus placement. Overall, the margin reduction to 4&#x2009;mm or 3&#x2009;mm did not impair dose coverage and led to significantly lower NTCP in all OAR except for spinal cord delayed myelopathy. However, overall NTCP for spinal cord was very low (&lt;4%). PTV-margins depend on patient immobilization and treatment technique and accuracy. IG-IMRT allows treatment with very small margins in the abdominopelvic region, ensuring appropriate target dose coverage, while minimizing NTCP.",
-      "affiliations": [
-        "Division of Radiation Oncology, Small Animal Department, Vetsuisse Faculty, University of Zurich, Zurich, Switzerland.",
-        "Department of Physics, University of Zurich, Zurich, Switzerland.",
-        "Radiation Oncology, Hirslanden Clinic, Zurich, Switzerland."
-      ],
-      "keywords": [
-        "IGRT",
-        "IMRT",
-        "PTV",
-        "anal gland adenocarcinoma",
-        "planning target volume",
-        "radiation therapy"
-      ],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Male",
-        "Probability",
-        "Prostatic Neoplasms",
-        "Radiotherapy Dosage",
-        "Radiotherapy Planning, Computer-Assisted",
-        "Radiotherapy, Intensity-Modulated",
-        "Retrospective Studies"
-      ],
-      "category": "neurosurgery",
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -326743,22 +325922,10 @@
       "date": "2021 Jan 05",
       "sortdate": "2021-01-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33400311/",
-      "abstract": "OBJECTIVE: To evaluate the use of the Leipzig distractor during canine shoulder arthroscopy. STUDY DESIGN: Experimental, ex vivo. SAMPLE POPULATION: Paired shoulder joints from 15 large breed canine cadavers. METHODS: Standard lateral shoulder arthroscopy was performed with or without the use of the Leipzig distractor (n = 15 each). Joint space width, procedure time, and visibility and palpability of the intra-articular structures were assessed during the arthroscopy. After the arthroscopic evaluation, each shoulder joint was disarticulated to assess the area and number of iatrogenic articular cartilage injury (IACI) lesions. Sites around the distraction device were assessed for the presence of iatrogenic injury. RESULTS: With shoulder distraction, median joint space width was 4&#x2009;mm larger (P = .01), IACI area was 9.5&#x2009;mm2 lower (P = .003), and there were two fewer total number of IACI lesions (P = .004) compared with nondistracted shoulders. The mean total surgery time was 93 seconds shorter (P = .01) in distracted shoulders. Although distraction was associated with increased visibility of the supraglenoid tubercle (P = .015), no significant differences were found for other intra-articular structures for their visibility and palpability. Unexpected lesions at the sites around the distraction device were not encountered. CONCLUSION: Use of the distraction device decreased the area and incidence of IACI lesions and shortened the arthroscopy time. However, no improvement was found in the visibility or palpability of the intra-articular structures. CLINICAL SIGNIFICANCE: Although additional clinical studies are required to evaluate the effect of the distraction device on pathologic articular conditions and intraoperative manipulation, the use of a shoulder distraction device might improve the outcomes of shoulder arthroscopy by decreasing IACI and arthroscopy time.",
-      "affiliations": [
-        "Department of Small Animal Clinical Sciences, Western College of Veterinary Medicine, University of Saskatchewan, Saskatoon, Saskatchewan, Canada.",
-        "Department of Clinical Studies, Ontario Veterinary College, University of Guelph, Guelph, Ontario, Canada."
-      ],
+      "abstract": "",
+      "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Arthroscopy",
-        "Cadaver",
-        "Dog Diseases",
-        "Dogs",
-        "Joint Diseases",
-        "Shoulder",
-        "Shoulder Joint"
-      ],
+      "mesh": [],
       "category": "arthroscopy",
       "summary_ko": ""
     },
@@ -326795,22 +325962,10 @@
       "date": "2021 Jan 05",
       "sortdate": "2021-01-05",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33403667/",
-      "abstract": "OBJECTIVES: Cytological biopsies are an integral additional test to an abdominal ultrasound when a lesion is identified, but there is little published on factors that that may impact achieving a clinically useful sample of gastrointestinal lesions obtained by ultrasound-guided fine-needle cytologic biopsy. This retrospective, descriptive study aimed to assess factors that may influence the clinical usefulness of submitted cytological samples collected from gastrointestinal lesions by ultrasound-guided percutaneous fine-needle cytologic biopsy. MATERIAL AND METHODS: Gastrointestinal cytological samples obtained from 25 dogs and 19 cats over 2.5&#x2009;years were reviewed and determined as clinically useful or clinically useless as per the cytology report. Variables dependent on the ultrasound exam that were used in the analysis included lesion location, lesion thickness, loss of gastrointestinal layering, and the number of slides submitted. RESULTS: Thirty (30/44) of the submitted cytological samples were considered clinically useful. Factors associated with achieving a clinically useful sample in univariable models included the number of slides submitted and the thickness of the lesion. However, these two variables appear inter-related, as a weak correlation existed between them. Where histologic biopsies were obtained, a clinically useful sample had a partial or complete agreement with histology in three of 12 and eight of 12 cases, respectively. CLINICAL SIGNIFICANCE: Ultrasound-guided fine-needle cytological biopsies of gastrointestinal masses provided a clinically useful sample in two-third of the cases, especially if more slides were provided to the cytologist and thicker lesions were sampled.",
-      "affiliations": [
-        "U-Vet Animal Hospital, University of Melbourne, Werribee, VIC, 3030, Australia.",
-        "Faculty of Veterinary and Agricultural Sciences, University of Melbourne, Werribee, VIC, 3030, Australia."
-      ],
+      "abstract": "",
+      "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Biopsy, Fine-Needle",
-        "Cat Diseases",
-        "Cats",
-        "Dog Diseases",
-        "Dogs",
-        "Retrospective Studies",
-        "Ultrasonography, Interventional"
-      ],
+      "mesh": [],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -326848,33 +326003,11 @@
       "date": "2021 Jan 01",
       "sortdate": "2021-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33403911/",
-      "abstract": "PRACTICAL RELEVANCE: Traumatic joint luxations are usually associated with significant trauma and there may be concomitant systemic injury. Joints are unstable as a result of injury to one or more supporting structures and the clinician should aim to determine which structures are damaged with physical examination, diagnostic imaging and careful assessment under sedation/anaesthesia. The aim is to reduce the joint back to its anatomical position, and then to maintain this through repair of damaged structures. However, where this is not possible, replacement or removal (arthrodesis/excision arthroplasty) of the joint remain viable options. CLINICAL CHALLENGES: Owing to the small size of feline joints and the severity of damage often seen, surgical management of these cases can be challenging. The first priority is to ensure the patient is systemically well before embarking on any specific surgical treatment of a luxated joint. Cats also present challenges in the postoperative period and a lack of patient and owner compliance can be detrimental to postoperative outcomes. AIMS: This article aims to help the reader diagnose joint luxations and to assist decision-making with an overview of the management and treatment options available. EVIDENCE BASE: There are a number of original articles and textbook chapters in the literature covering aspects of different joint luxations, particularly for the more common luxations. This article draws on information from key feline research and, where necessary, extrapolates from relevant canine research. The authors also offer practical guidance based on their own clinical experience.",
-      "affiliations": [
-        "MA, VetMB, PhD, MVetMed, DipECVS, FHEA, FRCVS, RCVS &amp; ECVS Specialist Small Animal Surgery.",
-        "Department of Clinical Science and Services, Queen Mother Hospital for Animals, Royal Veterinary College, University of London, London, UK."
-      ],
-      "keywords": [
-        "ESF",
-        "Joint",
-        "arthrodesis",
-        "carpus",
-        "elbow",
-        "hip",
-        "luxation",
-        "scapula",
-        "stifle",
-        "tarsus",
-        "trauma"
-      ],
-      "mesh": [
-        "Animals",
-        "Arthrodesis",
-        "Cat Diseases",
-        "Cats",
-        "Joint Dislocations",
-        "Wounds and Injuries"
-      ],
-      "category": "jointreplacement",
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "orthopedics",
       "summary_ko": ""
     },
     {
@@ -326910,19 +326043,11 @@
       "date": "2021 Jan 01",
       "sortdate": "2021-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33369497/",
-      "abstract": "OBJECTIVE: To fluoroscopically evaluate the effects of head posture and sedation on the laryngopharyngeal anatomic structures in dogs. ANIMALS: 6 clinically normal Beagles (mean age, 6.2 years; mean weight, 10.4 kg). PROCEDURES: Each dog was sedated and placed in right lateral recumbency, and fluoroscopic examinations were performed with flexed, neutral, and extended head postures (FHP, NHP, and EHP, respectively). During 3 respiratory cycles, the angle between the basisphenoid bone and nasopharyngeal dorsal border (ABN), thickness of the soft palate, diameter of the nasopharyngeal lumen (DNL), overlapping length between the epiglottis and soft palate, and distance between the epiglottis and tympanic bulla (DET) were measured and percentage difference in the DNL (PDNLD) during a respiratory cycle was calculated. RESULTS: For the FHP, NHP, and EHP, median ABN was 91.50&#xb0; (interquartile range [IQR], 86.75&#xb0; to 95.00&#xb0;), 125.00&#xb0; (IQR, 124.50&#xb0; to 125.50&#xb0;), and 160.00&#xb0; (IQR, 160.00&#xb0; to 163.50&#xb0;), respectively, with no significant differences between ABN and posture angle. For the FHP, median DNL and DET significantly decreased, compared with values for the NHP, and median thickness of the soft palette significantly increased. For the EHP, the minimal DNL and DET significantly increased, and the median overlapping length between the epiglottis and soft palate significantly decreased, compared with values for the NHP. The PDNLD significantly increased and decreased with FHP and EHP, respectively, compared with the PDNLD with NHP. Sedation did not affect upper airway structure changes. CONCLUSIONS AND CLINICAL RELEVANCE: Results indicated that head posture significantly affected the laryngopharyngeal structures in dogs. Fluoroscopic examination of the upper respiratory tract of a dog should be performed with an NHP to minimize posture-induced changes in measurements.",
+      "abstract": "",
       "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Dogs",
-        "Fluoroscopy",
-        "Head",
-        "Nasopharynx",
-        "Palate, Soft",
-        "Posture"
-      ],
-      "category": "anesthesia",
+      "mesh": [],
+      "category": "anatomy",
       "summary_ko": ""
     },
     {
@@ -326933,19 +326058,11 @@
       "date": "2021 Jan 01",
       "sortdate": "2021-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33314975/",
-      "abstract": "OBJECTIVE: To evaluate a staged technique of immediate decompressive and delayed surgical treatment for gastric dilatation-volvulus (GDV) in dogs. ANIMALS: 41 client-owned dogs with confirmed GDV from 2012 through 2016. PROCEDURES: Medical record data were collected regarding patient signalment, diagnostic test results, gastric lavage findings, surgical findings, and short-term survival status. For all dogs, gastric decompression was performed by orogastric intubation and gastric lavage in the same anesthetic episode. If this stage was successful, subsequent corrective surgery (laparotomy and gastropexy) was delayed and performed in a second anesthetic episode. RESULTS: 6 dogs underwent corrective surgery in the same anesthetic session as for decompression and stabilization, 2 of which had gastric necrosis. Thirty-five dogs underwent corrective surgery in a second anesthetic episode a mean of 22.3 hours (range, 5.25 to 69.75 hours) after presentation, during which gastric necrosis was identified in 2 dogs. The mortality rate for delayed-surgery patients was 9% (3/35). Time from presentation to surgery was not associated with surgeon subjective assessment of gastric health status or mortality rate. Intraoperative identification of gastric necrosis was associated with nonsurvival. Single plasma lactate concentrations and percentage change in serial lactate concentrations were associated with intraoperative gastric health status and mortality rate. CONCLUSIONS AND CLINICAL RELEVANCE: The observed mortality rate for delayed-surgery patients was comparable to rates reported for other GDV treatment techniques. Results suggested that delaying corrective surgery is possible for certain dogs, but careful case selection would be important and no reliable preoperative case selection criteria were identified. Additional research is needed to further investigate the potential risks and benefits of staged versus immediate surgical treatment of GDV in dogs.",
+      "abstract": "",
       "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Gastric Dilatation",
-        "Gastropexy",
-        "Intestinal Volvulus",
-        "Stomach Volvulus"
-      ],
-      "category": "anesthesia",
+      "mesh": [],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -327014,19 +326131,11 @@
       "date": "2021 Jan 01",
       "sortdate": "2021-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33314972/",
-      "abstract": "OBJECTIVE: To determine factors associated with change in rectal temperature (RT) of dogs undergoing anesthesia. ANIMALS: 507 dogs. PROCEDURES: In a prospective observational study, the RT of dogs undergoing anesthesia at 5 veterinary hospitals was recorded at the time of induction of anesthesia and at the time of recovery from anesthesia (ie, at the time of extubation). Demographic data, body condition score, American Society of Anesthesiologists (ASA) physical status classification, types of procedure performed and medications administered, duration of anesthesia, and use of heat support were also recorded. Multiple regression analysis was performed to determine factors that were significantly associated with a decrease or an increase (or no change) in RT. Odds ratios were calculated for factors significantly associated with a decrease in RT. RESULTS: Among the 507 dogs undergoing anesthesia, RT decreased in 89% (median decrease, -1.2&#xb0;C [-2.2&#xb0;F]; range, -0.1&#xb0;C to -5.7&#xb0;C [-0.2&#xb0;F to -10.3&#xb0;F]), increased in 9% (median increase, 0.65&#xb0;C [1.2&#xb0;F]; range, 0.1&#xb0;C to 2.1&#xb0;C [3.8&#xb0;F]), and did not change in 2%. Factors that significantly predicted and increased the odds of a decrease in RT included lower weight, ASA classification &gt; 2, surgery for orthopedic or neurologic disease, MRI procedures, use of an &#x3b1;2-adrenergic or &#x3bc;-opioid receptor agonist, longer duration of anesthesia, and higher heat loss rate. Lack of &#x3bc;-opioid receptor agonist use, shorter duration of anesthesia, and lower heat loss rate were significantly associated with an increase in RT. CONCLUSIONS AND CLINICAL RELEVANCE: Multiple factors that were associated with a decrease in RT in dogs undergoing anesthesia were identified. Knowledge of these factors may help identify dogs at greater risk of developing inadvertent perianesthetic hypothermia.",
+      "abstract": "",
       "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Dogs",
-        "Anesthesia",
-        "Body Temperature",
-        "Body Temperature Regulation",
-        "Hypothermia",
-        "Temperature"
-      ],
-      "category": "neurosurgery",
+      "mesh": [],
+      "category": "anesthesia",
       "summary_ko": ""
     },
     {
