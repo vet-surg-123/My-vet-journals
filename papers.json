@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01 16:25 UTC",
-  "total": 12406,
+  "updated": "2026-12-02 17:45 UTC",
+  "total": 12417,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,52 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43120369",
+      "title": "EXPRESS: Comparison of a modified once-every-3-week CHOP protocol (CHOP-3w) to CHOP-25 for feline large cell lymphoma: a retrospective study.",
+      "authors": "Andrews B, Martin O, Legendre A, Zhu X, Cowan C",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 01",
+      "sortdate": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120369/",
+      "abstract": "ObjectivesThis study compared response, tolerability and outcome in cats with large cell lymphoma treated with an every-3-week CHOP (CHOP-3w) and CHOP-25 chemotherapy. Secondarily, prognostic factors for cats undergoing CHOP-3w were evaluated.MethodsRecords of cats treated with either CHOP-3w or CHOP-25 at the University of Tennessee between 2000-2022 were retrospectively reviewed.ResultsSixty-two client-owned cats fit the inclusion criteria. Fifty and 12 cats were treated with CHOP-3w and CHOP-25, respectively. Overall response rate for CHOP-3w was 74% compared to 58% for CHOP-25. There was no significant difference between median progression free survival (PFS; 45.5 days vs. 51 days) or median overall survival (OS; 63 days vs. 71 days) between cats treated with CHOP-3w and CHOP-25, respectively. In CHOP-3w treated cats, maximal response was significantly associated with overall survival (P&lt;0.0001).Conclusions and relevanceThere were no statistically significant differences in PFS and OS between cats treated with CHOP-25 and a less frequent CHOP protocol (CHOP-3w). Achieving complete remission on CHOP-3w led to longer survival. The CHOP-3w protocol may encourage owners of cats with large cell lymphoma who want to avoid weekly or bi-weekly veterinary visits to pursue multiagent chemotherapy for their cat.",
+      "affiliations": [
+        "Department of Small Animal Clinical Sciences, University of Tennessee College of Veterinary Medicine, Knoxville, TN, USA.",
+        "Office of Innovative Technologies, University of Tennessee, Knoxville, TN, USA.",
+        "BluePearl Pet Hospital, Lafayette, CO, USA."
+      ],
+      "keywords": [
+        "CHOP",
+        "CHOP-3w",
+        "chemotherapy",
+        "large cell lymphoma",
+        "lymphoma"
+      ],
+      "mesh": [],
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43119035",
+      "title": "Short- and Long-Term Outcomes of Dogs with Hip Dysplasia Treated with a 3D-Printed Acetabular Rim Extension Implant.",
+      "authors": "Kwananocha I, Magré J, Verseijden F, Sakkers RJB, Tryfonidou MA, Kamali SA, Weinans H, Willemsen K, van der Wal BCH, Meij BP",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Dec 01",
+      "sortdate": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119035/",
+      "abstract": "OBJECTIVE: To evaluate short-term (1-year, 3DHIP) and long-term (&gt;&#x2009;1 to &#x2264;&#x2009;5 years, ACE-X) outcomes of first-generation (ACE-X) and second-generation (3DHIP) patient-specific acetabular rim extension implants for treatment of canine hip dysplasia. STUDY DESIGN: Client-owned dogs with hip dysplasia were enrolled (ACE-X: 34 dogs, 61 hips; 3DHIP: 25 dogs, 50 hips). Outcomes were assessed using force plate analysis, imaging, and owner questionnaires over 12 months postoperatively. Long-term ACE-X data were obtained through clinical visits and remote follow-up. RESULTS: In 3DHIP, the Norberg angle increased from 93.7&#x2009;&#xb1;&#x2009;10.3 degrees preoperatively to 138&#x2009;&#xb1;&#x2009;11.2 degrees postoperatively, consistent with an immediate negative Ortolani test, and the laxity index decreased from 0.6&#x2009;&#xb1;&#x2009;0.1 to 0.4&#x2009;&#xb1;&#x2009;0.1. Peak vertical force returned to baseline by 6 months. The Helsinki chronic pain index decreased from 22.7&#x2009;&#xb1;&#x2009;15.4% preoperatively to 13.4&#x2009;&#xb1;&#x2009;13.4% at the 12-month follow-up. Osteoarthritis progressed in both groups over 12 months, with mean osteophyte increases of 1.0&#x2009;&#xb1;&#x2009;1.2&#x2009;mm (ACE-X) and 0.8&#x2009;&#xb1;&#x2009;1.0&#x2009;mm (3DHIP). Implant fractures occurred in 1 of 61 hips in ACE-X and 3 of 50 hips in 3DHIP. Long-term ACE-X follow-up (median: 1,549 days) from 20 valid respondents showed high satisfaction (19/20 owners) and lameness-free status in 17 dogs. CONCLUSION: Both implants improved hip stability and showed high owner satisfaction. Although 3DHIP reduced lead time, the higher fracture rate warrants further design refinement.",
+      "affiliations": [
+        "Utrecht University Faculty of Veterinary Medicine, Department of Clinical Sciences, The Netherlands, Utrecht.",
+        "Kasetsart University Faculty of Veterinary Medicine, Department of Companion Animal Clinical Sciences, Thailand, Bangkok.",
+        "University Medical Centre, Department of Orthopaedics, Utrecht, The Netherlands, Utrecht.",
+        "University Medical Centre Utrecht, 3D Lab, The Netherlands, Utrecht.",
+        "Leiden University Medical Center, Department of Orthopedics, The Netherlands, Leiden."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
     {
       "id": "43114427",
       "title": "Retraction Note: Characterizing circulating nucleosomes in the plasma of dogs with lymphoma.",
@@ -1037,7 +1083,20 @@
         "Laparoscopy",
         "Near-infrared fluorescence imaging"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Indocyanine Green",
+        "Dogs",
+        "Female",
+        "Pilot Projects",
+        "Prospective Studies",
+        "Liver",
+        "Cholangiography",
+        "Ovariectomy",
+        "Dose-Response Relationship, Drug",
+        "Biliary Tract",
+        "Laparoscopy"
+      ],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -1383,7 +1442,15 @@
         "Skin sensitivity",
         "Von Frey Filament"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Female",
+        "Male",
+        "Reproducibility of Results",
+        "Sensory Thresholds",
+        "Prospective Studies"
+      ],
       "category": "anatomy",
       "summary_ko": ""
     },
@@ -1510,7 +1577,17 @@
         "Fetal membranes",
         "Perinatal stress"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Amniotic Fluid",
+        "Female",
+        "Pregnancy",
+        "Cesarean Section",
+        "Dystocia",
+        "Dog Diseases",
+        "Fetus"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -1617,7 +1694,7 @@
     {
       "id": "43031287",
       "title": "Airway collapse in small breed dogs and its association with clinical and anatomic variables.",
-      "authors": "Kelly D, Labrador J, Peak K, Doyle E, Calleja S, Vecin M, Lomp T, Smith A, Rasmussen-Clark B, Pollard D",
+      "authors": "Kelly D, Labrador J, Peak K, Doyle E, Calleja S, Sancho MV, Lomp T, Smith A, Rasmussen-Clark B, Pollard D",
       "journal": "J Small Anim Pract",
       "date": "2026 Nov 13",
       "sortdate": "2026-11-13",
@@ -1804,7 +1881,20 @@
         "Methadone",
         "Pharmacopuncture"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Injections, Intramuscular",
+        "Injections, Subcutaneous",
+        "Analgesics, Opioid",
+        "Butorphanol",
+        "Methadone",
+        "Female",
+        "Male",
+        "Hypnotics and Sedatives",
+        "Acupuncture Points",
+        "Procedural Sedation"
+      ],
       "category": "anesthesia",
       "summary_ko": ""
     },
@@ -1830,7 +1920,23 @@
         "Labrador retriever",
         "copper-restricted diet"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Copper",
+        "Copper-Transporting ATPases",
+        "Dogs",
+        "Penicillamine",
+        "Dog Diseases",
+        "Hepatitis, Animal",
+        "Female",
+        "Genotype",
+        "Male",
+        "Adenosine Triphosphatases",
+        "Chelating Agents",
+        "Cation Transport Proteins",
+        "Liver",
+        "Diet"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -2183,7 +2289,22 @@
         "Pruritus",
         "Veterinary"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dermatitis, Atopic",
+        "Dog Diseases",
+        "Methotrexate",
+        "Cyclosporine",
+        "Female",
+        "Male",
+        "Double-Blind Method",
+        "Immunosuppressive Agents",
+        "Administration, Oral",
+        "Dermatologic Agents",
+        "Treatment Outcome",
+        "Injections, Subcutaneous"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -3217,6 +3338,316 @@
       "summary_ko": ""
     },
     {
+      "id": "43118302",
+      "title": "Retrospective evaluation of polyethylene glycol 3350 administered by enteral feeding tubes in cats with constipation.",
+      "authors": "Babione C, Hung WC, Odunayo A, O'Brien J",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118302/",
+      "abstract": "BACKGROUND: Constipation is common in cats but data evaluating the use of polyethylene glycol 3350 (PEG 3350) electrolyte solution for its clinical outcomes and safety in hospitalized cats with constipation are limited. HYPOTHESIS/OBJECTIVES: Describe the clinical use, safety, and outcomes of PEG 3350 electrolyte solution, administered by enteral feeding tubes, for the treatment of constipation in cats. ANIMALS: Forty-seven client-owned cats with 49 hospital visits for constipation, treated with PEG 3350 electrolyte solution at a tertiary veterinary teaching hospital. METHODS: Medical records from January 2015 to May 2025 were retrospectively reviewed. Data collected included the PEG 3350 dose, need for manual disimpaction, complications, and serum electrolyte concentrations before and after treatment and whether cases were managed with PEG 3350 alone or underwent clinician-directed escalation to manual disimpaction. RESULTS: Eighteen of 49 hospitalizations (39%) were managed using PEG 3350 alone whereas 31 hospitalizations (63%) involved clinician-directed escalation to manual disimpaction. Treatment duration was significantly longer in cats managed with PEG 3350 alone (40.5&#xa0;&#xb1;&#xa0;22.1&#xa0;h vs 20.7&#xa0;&#xb1;&#xa0;10.1&#xa0;h; mean difference, -19.8&#xa0;h; 95% confidence interval [CI] for the difference, -31.2 to -8.3; P&#xa0;=&#xa0;.002). Constipation severity and PEG 3350 dose were not associated with the likelihood of undergoing manual disimpaction. Adverse effects were mild and infrequent. CONCLUSIONS AND CLINICAL IMPORTANCE: Polyethylene glycol 3350 was well tolerated and used successfully in a subset of hospitalized cats. However, clinician-directed escalation to manual disimpaction likely influenced observed outcomes. Optimal treatment duration and dosing strategies for PEG 3350 remain undefined. Constipation is a common problem in cats and can sometimes require hospitalization. Severe cases are often treated by manually removing impacted feces under general anesthesia, but this procedure is invasive and may not be suitable for every cat. Polyethylene glycol 3350 (PEG 3350) is a laxative commonly used in people and it has been used in cats, but little information is available about its safety and effectiveness in hospitalized cats. We reviewed the medical records of 47 cats (49 hospital visits) that were treated with PEG 3350 delivered through a feeding tube at a veterinary teaching hospital over a 10-year period. We evaluated how PEG 3350 was used, whether cats ultimately required manual removal of feces, changes in blood electrolyte concentrations, and any complications associated with treatment. About one-third of episodes were successfully managed using PEG 3350 alone, whereas the remaining cats underwent manual removal of feces based on the attending clinician&#x2019;s judgment. Cats treated with PEG 3350 alone generally required a longer period of treatment before their constipation resolved. The amount of PEG 3350 given and the severity of constipation were not associated with whether or not manual removal was performed. Adverse effects were uncommon and generally mild. These findings suggest that PEG 3350 is a safe and well-tolerated treatment that may help some hospitalized cats avoid anesthesia and manual removal of feces. Additional prospective studies are needed to determine the best dosing and treatment duration.",
+      "affiliations": [
+        "University of Florida College of Veterinary Medicine, Gainesville, FL, United States.",
+        "Department of Small Animal Clinical Sciences, University of Florida College of Veterinary Medicine, Gainesville, FL, United States.",
+        "Virginia-Maryland College of Veterinary Medicine, Virginia Tech, Blacksburg, VA, United States."
+      ],
+      "keywords": [
+        "deobstipation",
+        "disimpaction",
+        "golytely",
+        "osmotic laxative"
+      ],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Constipation",
+        "Cat Diseases",
+        "Polyethylene Glycols",
+        "Retrospective Studies",
+        "Female",
+        "Enteral Nutrition",
+        "Male",
+        "Laxatives",
+        "Treatment Outcome"
+      ],
+      "category": "anesthesia",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118300",
+      "title": "Heart rate change as an adjunctive indicator of nociception in paraplegic dogs.",
+      "authors": "Narum M, Garcia G, Montalbano C",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118300/",
+      "abstract": "BACKGROUND: Nociception is the most reliable indicator for prognosis of functional recovery after disc extrusions. Currently, objective indicators for evaluation of nociception are lacking. OBJECTIVES: Evaluate utility of percent change in heart rate from baseline, measured via smart watch, as an indicator for presence of nociception in paraplegic dogs with T3-L3 intervertebral disc herniation. Explore the diagnostic performance of percent change in heart rate as an indicator of nociception in paraplegic dogs using traditional auscultation and smart watch technology. ANIMALS: Fourteen client-owned paraplegic dogs. METHODS: Prospective, blinded study. Total of 7 dogs with intact and 7 dogs with absent nociception presented for naturally occurring T3-L3 disc extrusion, confirmed by imaging and surgery. Assessment of nociception was performed with 3 trials per limb. Heart rate was recorded via smart watch and auscultation at baseline and after each nociception trial. RESULTS: Using heart rate change &gt;&#x2009;25% from baseline as the diagnostic threshold, auscultation demonstrated specificity of 100% and sensitivity of 85.7% with an area under the curve (AUC) of 0.954. For smart watch data, the AUC was 0.5. The positive predictive value was between 99% and 100% across high and low prevalence of dogs with intact nociception. The negative predictive value ranged from 12% to 99.5% for low and high prevalence of intact nociception dogs, respectively. CONCLUSIONS AND CLINICAL IMPORTANCE: Heart rate change of &gt;25% from baseline is a reliable indicator for nociception in paraplegic dogs. Smart watch technology was not useful in measuring change in heart rate in this setting. This study evaluated whether change in heart rate could be used as an adjunctive indicator for nociception in paraplegic dogs with T3-L3 myelopathy. The results demonstrated that heart rate increase &gt;25% was a reliable indicator for intact nociception in dogs.",
+      "affiliations": [
+        "Neurology Resident, Small Animal Clinical Sciences, University of Florida College of Veterinary Medicine, 2015 SW 16th Ave Gainesville, FL 32608, United States.",
+        "Clinical Associate Professor, Neurology, Small Animal Clinical Sciences, University of Florida College of Veterinary Medicine, 2015 SW 16th Ave Gainesville, FL 32608, United States.",
+        "Clinical Assistant Professor of Integrative and Mobility Medicine, Comparative, Diagnostic, and Population Medicine, University of Florida College of Veterinary Medicine, 2015 SW 16th Ave Gainesville, FL 32608, United States."
+      ],
+      "keywords": [
+        "heart rate",
+        "intervertebral disc disease",
+        "pain perception",
+        "paralysis"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Heart Rate",
+        "Dog Diseases",
+        "Nociception",
+        "Paraplegia",
+        "Intervertebral Disc Displacement",
+        "Male",
+        "Female",
+        "Prospective Studies",
+        "Pain Measurement",
+        "Sensitivity and Specificity"
+      ],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118299",
+      "title": "A Bayesian survival analysis of variables causally associated with the outcome of medical or interventional management of pulmonic stenosis in UK French Bulldogs.",
+      "authors": "Vastano M, German AJ, Dukes-McEwan J, Brown A, Sudunagunta S, Linney C",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118299/",
+      "abstract": "BACKGROUND: French bulldogs (FBDs) are disproportionately affected by congenital pulmonic stenosis (PS), yet breed-related prognostic factors remain poorly defined. HYPOTHESIS/OBJECTIVES: To identify variables causally associated with survival in FBDs with PS. ANIMALS: One hundred thirteen client-owned FBDs diagnosed with PS. METHODS: Electronic records were retrospectively reviewed. Clinical, echocardiographic, and treatment variables were analyzed using Bayesian multilevel time-to-event models, with variable selection guided by directed acyclic graph. Posterior probability distributions of hazard ratios (HR) were estimated by Hamiltonian Monte Carlo, with an informed prior probability distribution incorporated when prior knowledge was available. RESULTS: Of 113 dogs, 81 underwent intervention (59 balloon pulmonary valvuloplasty [BPV], 18 transpulmonary stent angioplasty, 4 both) and 99 received atenolol. Concurrent congenital disease (HR 3.14; 89% highest density interval 1.59, 4.99), clinical signs (HR 3.01; 1.10, 5.36) and right-sided congestive heart failure (HR 3.37; 0.83, 7.15) were associated with greater hazard of death. Higher normalized end-diastolic right ventricular free-wall diameter (RVFWd; HR 1.82; 1.32, 2.37) and right atrial diastolic diameter (RAD; HR 1.36; 0.98, 1.78), and were associated with greater hazard of death, whereas greater tricuspid annular plane systolic excursion was protective (HR 0.69; 0.43, 0.97). Intervention did not improve survival (HR 0.90; 0.37, 01.58), but high-pressure BPV (28 dogs) potentially conveyed a survival advantage (HR 0.43; 0.09, 0.89) over low-pressure BPV (35 dogs). Atenolol therapy, after intervention, was protective (HR 0.26; 0.08, 0.50). CONCLUSIONS AND CLINICAL IMPORTANCE: Survival in FBDs with PS is negatively associated with clinical status, RAD, and RVFWd, but positively associated with atenolol therapy. Pulmonic stenosis (PS) a common congenital heart disease in dogs, and particularly in French bulldogs (FBDs). Although dogs can be treated with both drugs and procedures to widen the stricture (using either a balloon catheter or stent), it is not clear which factors affect long-term survival in this breed. The medical records of 113 FBDs diagnosed with PS at 3 UK referral centers were reviewed. We used Bayesian statistical methods (a particular type of analysis that uses Bayes rule) to investigate which clinical and heart ultrasound findings were associated with survival. We identified poorer chances of survival in dogs that had signs of heart disease or right-sided heart failure, and also in dogs that had another &#x201c;congenital&#x201d; (ie, present at birth) heart defect in addition to the PS. Shorter survival was also seen in dogs whose ultrasound examination revealed changes in the structure and function of the right side of the heart, including thickening of the right ventricle and enlargement of the right atrium. Although we did not find evidence that undergoing a procedure to widen the stricture improved survival, giving the drug atenolol was associated with better survival, particularly if given at the after having procedure.",
+      "affiliations": [
+        "Department of Small Animal Clinical Sciences, Institute of Veterinary and Ecological Sciences, Faculty of Health and Life Sciences, University of Liverpool, Neston, CH64 7TE, United Kingdom.",
+        "Institute of Life Course and Medical Sciences, Faculty of Health and Life Sciences, University of Liverpool, Neston, CH64 7TE, United Kingdom.",
+        "Paragon Veterinary Referrals, Wakefield, WF1 2DF, United Kingdom.",
+        "Willows Veterinary Centre and Referral Service, Solihull, B90 4NH, United Kingdom."
+      ],
+      "keywords": [
+        "balloon valvuloplasty",
+        "canine",
+        "causal analysis",
+        "congenital heart disease",
+        "pulmonary stenosis",
+        "transvalvular pulmonic stent angioplasty"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Pulmonary Valve Stenosis",
+        "Female",
+        "Retrospective Studies",
+        "Bayes Theorem",
+        "Male",
+        "Survival Analysis",
+        "Balloon Valvuloplasty",
+        "United Kingdom",
+        "Treatment Outcome",
+        "Echocardiography",
+        "Stents"
+      ],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118298",
+      "title": "Safety and efficacy of coadministration of omecamtiv mecarbil and pimobendan to healthy dogs.",
+      "authors": "Lawson PB, Rivas VN, Kurogochi K, Hardgrove CN, Losa SM, Gonzalez AS, Leber M, Holdt SL, Tyrrell WD, Stern JA",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118298/",
+      "abstract": "BACKGROUND: Inotropic support is a mainstay of congestive heart failure therapy and an area of novel drug discovery. Pimobendan and omecamtiv mecarbil (OM) support systolic function through 2 unique mechanisms, yet their possible additive action is unknown. HYPOTHESIS/OBJECTIVES: We hypothesize that combination therapy of OM and pimobendan will be safe and effective in increasing systolic function in dogs. ANIMALS: Six healthy research colony adult beagle dogs. MATERIALS AND METHODS: A single-blinded, placebo-controlled, fixed-sequence, pharmacodynamic study was performed comparing 7 echocardiographic timepoints. Dogs received pimobendan (0.15&#xa0;mg/kg IV) followed by a 30-day washout period and then OM [0.25&#xa0;mg/kg IV bolus and 0.25&#xa0;mg/kg/hr IV constant-rate infusion (CRI) &#xd7;15&#xa0;minutes] followed by dual therapy (OM 0.25&#xa0;mg/kg/hr IV CRI given concurrently with pimobendan at 0.15&#xa0;mg/kg IV). The change from vehicle control for select echocardiographic values, electrocardiographic measurements, blood pressure, and safety assessments were compared between each treatment group. RESULTS: Dual therapy increased left ventricular ejection fraction by 14% when compared to pimobendan alone (95% CI, 1.2-25.9, P&#xa0;=&#xa0;.04), and 13% when compared to OM alone (95% CI, 1.2-23.7, P&#xa0;=&#xa0;.03). PQ interval decreased after dual therapy by 9.53&#xa0;msec when compared to pimobendan alone (95% CI, -0.9 to -18.2, P&#xa0;=&#xa0;.04) and 15&#xa0;msec when compared to OM alone (95% CI, -3.2 to -27.4, P&#xa0;=&#xa0;.02). No adverse events were noted with intravenous administration of pimobendan, OM, or dual therapy in this study. CONCLUSIONS AND CLINICAL IMPORTANCE: Dual therapy was well-tolerated and improved systolic function compared to pimobendan or OM alone.",
+      "affiliations": [
+        "CVCA Cardiac Care for Pets, 165 Fort Evans Rd NE Leesburg, VA 20176, United States.",
+        "Office of Research and Graduate Studies, College of Veterinary Medicine, North Carolina State University; 1060 William Moore Drive; Raleigh, NC 27606, United States."
+      ],
+      "keywords": [
+        "congestive heart failure",
+        "ejection fraction",
+        "myocardial dysfunction",
+        "myosin activator",
+        "pharmacodynamic",
+        "sarcomere"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Pyridazines",
+        "Cardiotonic Agents",
+        "Female",
+        "Urea",
+        "Male",
+        "Drug Therapy, Combination",
+        "Single-Blind Method",
+        "Blood Pressure",
+        "Echocardiography"
+      ],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118296",
+      "title": "Evaluation of venous blood electrolytes in cats before and after transsphenoidal hypophysectomy to treat hypersomatotropism and diabetes mellitus.",
+      "authors": "Drapeau M, Scudder CJ, Church D, Fenn J",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118296/",
+      "abstract": "BACKGROUND: Hypersomatotropism (HST) in cats can be treated with transsphenoidal hypophysectomy which causes transient or long-term diabetes insipidus (DI), increasing the risk of postoperative electrolyte derangements. HYPOTHESIS/OBJECTIVES: To describe plasma electrolyte concentrations in cats after hypophysectomy and investigate associations with clinical variables, mass size, or outcome. ANIMALS: Ninety cats with HST and diabetes mellitus (DM) treated by transsphenoidal hypophysectomy (2012-2023). METHODS: Retrospective cohort study. Preoperative descriptive variables, pituitary:brain (P:B) ratio on computed tomography and venous blood electrolyte concentrations (preoperatively and&#xa0;+&#xa0;6, +12, +24, and +48&#xa0;h postoperatively) were recorded. Short-term (postoperative death) and long-term outcome (persistent DI, desmopressin treatment duration, DM remission, DM recurrence, and survival time) were recorded. Statistical tests were performed to evaluate changes in postoperative blood variables and associations with clinical variables, mass size, or outcome. RESULTS: Postoperative venous blood sodium, calcium, chloride, and glucose values varied from preoperative values (P&#xa0;&lt;&#xa0;.001). Hypernatremia (&gt;153&#xa0;mmol/L) developed postoperatively in 83% (n&#xa0;=&#xa0;67/81) cats and ionized hypocalcemia (&lt;1.26&#xa0;mmol/L) in 77% (n&#xa0;=&#xa0;39/51). No significant association was found between preoperative or 48-h postoperative blood sodium or ionized calcium concentrations and preoperative variables or P:B ratio. Persistent DI occurred in 84% (n&#xa0;=&#xa0;52/62) cats with no association with 48-h postoperative blood variables. Diabetes mellitus remission occurred in 74% (n&#xa0;=&#xa0;58/78) cats and neither postoperative hypernatremia nor hypocalcemia was associated with postoperative death or DM remission. CONCLUSIONS AND CLINICAL IMPORTANCE: Hypernatremia, hypocalcemia, and fluctuations in blood chloride develop frequently after hypophysectomy in cats with HST and DM. These were not associated with persistent DI, survival, or DM remission. Cats with hypersomatotropism (an excess of growth hormone typically caused by a pituitary tumor) usually also present with diabetes mellitus. These cats are sometimes treated by surgical excision of the pituitary gland (transsphenoidal hypophysectomy). As a result of the effect of this surgery on normal pituitary hormone production, cats are at risk of developing abnormalities in certain blood electrolytes such as sodium and chloride. This study documented the changes in blood electrolytes and glucose before and after surgery in 90 cats undergoing hypophysectomy for treatment of hypersomatotropism. Blood glucose, sodium, chloride, and calcium all changed significantly between before and after surgery, with sodium levels increasing to above laboratory reference intervals in 83% of cats and calcium decreasing to below reference intervals in 77%. Despite the frequency of these changes in blood electrolytes, they were not found to be associated with the risk of postoperative death or the chances of achieving remission from diabetes mellitus. These findings might be useful for veterinarians when treating cats after hypophysectomy, showing that blood electrolyte changes are commonly encountered in the 48&#xa0;h after surgery. Provided they are appropriately monitored and managed, these changes do not appear to be associated with a worse outcome.",
+      "affiliations": [
+        "Department of Clinical Science and Services, Royal Veterinary College, Hatfield AL9 7TA, United Kingdom."
+      ],
+      "keywords": [
+        "acromegaly",
+        "endocrine",
+        "feline",
+        "growth hormone",
+        "surgery"
+      ],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Cat Diseases",
+        "Hypophysectomy",
+        "Male",
+        "Retrospective Studies",
+        "Female",
+        "Electrolytes",
+        "Diabetes Mellitus",
+        "Postoperative Complications"
+      ],
+      "category": "neurooncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118148",
+      "title": "Lapatinib-based treatment in dogs with metastatic mammary carcinoma: a retrospective multicenter case series.",
+      "authors": "Kim D, Kim D, Kim KW, Lee H, Ryu J, Choi M, Yun Y, Kim Y",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118148/",
+      "abstract": "BACKGROUND: Treatment options for dogs with metastatic mammary carcinoma are limited, and clinical data on human epidermal growth factor receptor 2 (HER2)-targeted therapies remain scarce. OBJECTIVES: To describe clinical outcomes and safety of lapatinib-based treatment in dogs with metastatic mammary carcinoma and explore associations between HER2 expression and outcomes. ANIMALS: Fifteen client-owned dogs with stage IV or V mammary carcinoma: 5 with inflammatory mammary carcinoma (IMC) and 10 with non-IMC. METHODS: Retrospective multicenter case series. Dogs received lapatinib-based treatment. Tumor-specific survival (TSS), clinical benefit (CB), adverse events (AEs), and HER2 expression in non-IMC were evaluated. RESULTS: Median TSS was 100&#xa0;days (95% CI, 35-NR). Median TSS was longer in dogs with non-IMC than in those with IMC (169&#xa0;days [95% CI, 139-NR] vs 32&#xa0;days [95% CI, 32-NR]; P&#xa0;=&#xa0;.001). Among dogs with non-IMC, median TSS was longer for HER2-positive than HER2-negative tumors (237&#xa0;days [95% CI, 139-NR] vs 119.5&#xa0;days [95% CI, 30-NR]; P&#xa0;=&#xa0;.094). No dog with IMC achieved CB, whereas 7 of 9 dogs with non-IMC and macroscopic disease achieved CB, with a median duration of 93&#xa0;days. AEs occurred in 9 of 15 dogs and were predominantly grade 1-2. CONCLUSIONS AND CLINICAL IMPORTANCE: Lapatinib-based treatment was generally well tolerated and might be associated with disease stabilization in some dogs with metastatic mammary carcinoma. HER2-positive tumors showed longer survival than HER2-negative tumors, whereas IMC remained associated with poor outcomes. Dogs with metastatic mammary cancer have limited treatment options. Lapatinib is a targeted anticancer drug that blocks 2 proteins, human epidermal growth factor receptor 2 (HER2) and EGFR, involved in cancer cell growth. This study evaluated clinical outcomes and tolerability of lapatinib-based treatment in 15 dogs with metastatic mammary cancer. Ten dogs had non-inflammatory mammary cancer, whereas 5 had inflammatory mammary cancer, a particularly aggressive form of the disease. The median TSS time was 100&#xa0;days overall, 169&#xa0;days in dogs with non-inflammatory mammary cancer, and 32&#xa0;days in dogs with inflammatory mammary cancer. Seven of 9 dogs with non-inflammatory mammary cancer and measurable disease experienced disease stabilization lasting at least 4 weeks. Among dogs with non-inflammatory mammary cancer, those with HER2-positive tumors had longer median survival times than those with HER2-negative tumors, but this difference was not statistically significant. Adverse events occurred in nine dogs and were generally mild. No dogs required dose reductions or treatment discontinuation because of AEs. These findings suggest that lapatinib-based treatment might help stabilize cancer in some dogs. However, the small sample size and concurrent use of other medications limit conclusions about its effectiveness.",
+      "affiliations": [
+        "Department of Oncology, BON Animal Medical Center, Suwon 16305, Republic of Korea.",
+        "Soo Animal Medical Center, Yeongdeungpo-gu, Seoul 07262, Republic of Korea.",
+        "FM Animal Medical Center, Goyang-si, Gyeonggi-do 10500, Republic of Korea.",
+        "Laboratory of Veterinary Internal Medicine, College of Veterinary Medicine, Jeju National University, Jeju 63243, Republic of Korea."
+      ],
+      "keywords": [
+        "HER2-negative",
+        "HER2-positive",
+        "canine mammary carcinoma",
+        "inflammatory mammary carcinoma",
+        "lapatinib",
+        "tyrosine kinase inhibitor"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Lapatinib",
+        "Dog Diseases",
+        "Retrospective Studies",
+        "Mammary Neoplasms, Animal",
+        "Female",
+        "Antineoplastic Agents",
+        "Quinazolines",
+        "Erb-b2 Receptor Tyrosine Kinases",
+        "Treatment Outcome",
+        "Carcinoma"
+      ],
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118146",
+      "title": "A survey of the management of chronic kidney disease in cats by European veterinarians.",
+      "authors": "Magalhães TR, Lourenço AL, Corbee RJ, Blanchard T, Pitropaki MN, Marcinowska A, Isidori M, Eppe J, Bjørnvad CR, Tegner C",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118146/",
+      "abstract": "BACKGROUND: Chronic kidney disease (CKD) is a prevalent condition in cats, requiring long-term care. HYPOTHESIS/OBJECTIVES: To describe how CKD in cats was being clinically managed in Europe. ANIMALS: None. METHODS: A cross-sectional questionnaire-based study involved veterinarians from 15 European countries who had diagnosed and treated &#x2265;1 cat with CKD in the preceding year. Previously published Portuguese data were included, and countries were grouped into 4 regions-Northern, Southern, Western, and Eastern Europe. RESULTS: Overall, 3275 entries were considered. Seventy-nine percent of veterinarians (n&#xa0;=&#xa0;2594/3275) did not assess blood pressure in all cases at diagnosis due to cost, measurement or interpretation difficulties, and lack of equipment. Renal diets were recommended by 99.1% (n&#xa0;=&#xa0;3244/3275) and typically introduced over &#x2264;2&#xa0;weeks. Among these, 57.3% (n&#xa0;=&#xa0;1859/3244) considered that these therapeutic foods represented &gt;75% of most cats' daily feeding, with the lowest perceived acceptance in EE. Calcium channel blockers (49.0%, n&#xa0;=&#xa0;1605/3275) and angiotensin receptor blockers (59.8%, n&#xa0;=&#xa0;1957/3275) were the most prescribed drugs to treat hypertension and proteinuria, respectively. Subcutaneous fluid therapy and nutraceuticals/supplements were prescribed by 84.3% (n&#xa0;=&#xa0;2762/3275) and 72.7% (n&#xa0;=&#xa0;2382/3275) of the veterinarians surveyed, respectively, with the former being particularly popular in SE (92.0%, n&#xa0;=&#xa0;1045/1136) and the latter in EE (92.2%, n&#xa0;=&#xa0;343/372). Discrepancy between recommended and achieved monitoring frequency was detected in all regions, mainly due to financial constraints and cat stress. CONCLUSIONS/CLINICAL IMPORTANCE: Country-specific strategies are needed to improve the management of CKD in Europe. Chronic kidney disease is a common condition in older cats, requiring lifelong care after diagnosis. To understand how it is managed in practice, an online questionnaire was designed for veterinarians from 16 European countries to complete. A total of 3275 responses were obtained, and the main findings were: &#x25cf; More than 3 out of 4 veterinarians surveyed did not always measure blood pressure when diagnosing kidney disease in cats. &#x25cf; Almost all respondents recommended a kidney diet, typically switching to the new food within 2&#xa0;weeks. &#x25cf; Giving fluids under the cat&#x2019;s skin, or recommending that owners give them at home, was common, particularly in Southern Europe. &#x25cf; Prescribing nutraceuticals and supplements to cats was also considered a frequent practice, especially in Eastern Europe. &#x25cf; Veterinarians from every European region reported that cats were brought back for check-ups less often than recommended, mainly because of the cost to the owner and the stress for the cat. &#x25cf; Key diagnostic and treatment practices for these cats varied by geographic region, supporting the need for different improvement strategies across countries.",
+      "affiliations": [
+        "Department of Veterinary Sciences, University of Tr&#xe1;s-os-Montes and Alto Douro, Vila Real 5000-801, Portugal.",
+        "Animal and Veterinary Research Centre (CECAV), University of Tr&#xe1;s-os-Montes and Alto Douro, Vila Real 5000-801 , Portugal.",
+        "Associate Laboratory for Animal and Veterinary Sciences (AL4AnimalS), University of Tr&#xe1;s-os-Montes and Alto Douro, Vila Real 5000-801, Portugal.",
+        "Department of Animal Science, University of Tr&#xe1;s-os-Montes and Alto Douro, Vila Real 5000-801, Portugal.",
+        "Centre for the Research and Technology of Agro-Environmental and Biological Sciences (CITAB), University of Tr&#xe1;s-os-Montes and Alto Douro, Vila Real 5000-801, Portugal.",
+        "Department of Clinical Sciences, Faculty of Veterinary Medicine, Utrecht University, Utrecht 3584CM, The Netherlands.",
+        "GenPhySE, Universit&#xe9; de Toulouse, INRAE, ENVT, Toulouse 31076, France.",
+        "Department of Veterinary Medicine, University of Thessaly, Karditsa 43100, Greece.",
+        "Przychodnia Weterynaryjna OnkolVet, Opole 45-819, Poland.",
+        "Division of Clinical Dietetics, San Marco Veterinary Clinic, Padua 35030 , Italy.",
+        "Clinical Department of Production Animals, Fundamental and Applied Research for Animals &amp; Health Research Unit (FARAH), Faculty of Veterinary Medicine, University of Li&#xe8;ge, Li&#xe8;ge 4000, Belgium.",
+        "Department of Veterinary Clinical Sciences, Faculty of Health and Medical Sciences, University of Copenhagen, Frederiksberg C 1870, Denmark."
+      ],
+      "keywords": [
+        "Europe",
+        "IRIS guidelines",
+        "cats",
+        "clinical management",
+        "questionnaire-based study",
+        "renal disease",
+        "veterinary practice"
+      ],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Cat Diseases",
+        "Europe",
+        "Cross-Sectional Studies",
+        "Renal Insufficiency, Chronic",
+        "Veterinarians",
+        "Surveys and Questionnaires"
+      ],
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43118145",
+      "title": "Dapagliflozin monotherapy for diabetes mellitus in a dog with mitotane-treated hypercortisolism.",
+      "authors": "De Marco V, Gilor C",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118145/",
+      "abstract": "Hypercortisolism (HC) and diabetes mellitus (DM) often coexist in dogs and present a therapeutic challenge. Traditionally, DM secondary to HC has required lifelong insulin therapy. We describe a 7-year-old female spayed Yorkshire Terrier that developed DM after HC diagnosis. Initial treatment with trilostane and insulin failed to achieve control. Adjunctive therapy with the sodium-glucose cotransporter-2 inhibitor (SGLT2i) dapagliflozin markedly improved glycemia but HC signs persisted. Trilostane was then replaced by mitotane, achieving effective control of HC, after which recurrent hypoglycemia necessitated progressive reduction and eventual discontinuation of insulin therapy. The transition from insulin to SGLT2i required close monitoring and dose adjustments but resulted in a simpler, injection-free protocol that improved quality of life for both dog and owner. This case documents a zero requirement for exogenous insulin therapy in a dog with HC and DM after combined treatment with mitotane and a SGLT2i.",
+      "affiliations": [
+        "VetUnity Specialty Center, S&#xe3;o Paulo, SP 04608-003, Brazil.",
+        "Department of Small Animal Clinical Sciences, University of Florida, Gainesville, FL 32608, United States."
+      ],
+      "keywords": [
+        "Cushing&#x2019;s",
+        "continuous glucose monitoring",
+        "insulin",
+        "ketone"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Female",
+        "Benzhydryl Compounds",
+        "Dog Diseases",
+        "Mitotane",
+        "Glucosides",
+        "Diabetes Mellitus",
+        "Dihydrotestosterone",
+        "Cushing Syndrome",
+        "Insulin",
+        "Sodium-Glucose Transporter 2 Inhibitors",
+        "Hypoglycemic Agents",
+        "Naphthalenes",
+        "Antineoplastic Agents, Hormonal"
+      ],
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
       "id": "42929748",
       "title": "Imaging Features of Adrenal Glands Infiltration by Multicentric Lymphoma in Dogs and Cats.",
       "authors": "Negro L, Pey P, Specchi S, Penninck D, Diana A, Linta N, Nanni C, Baldinetti M, Morabito S",
@@ -4048,7 +4479,21 @@
         "T4",
         "TSH"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Adrenocorticotropic Hormone",
+        "Female",
+        "Adrenocortical Hyperfunction",
+        "Pituitary Gland",
+        "Retrospective Studies",
+        "Thyroxine",
+        "Thyrotropin",
+        "Male",
+        "Insulin-Like Growth Factor I",
+        "Sensitivity and Specificity"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -4074,7 +4519,19 @@
         "Biochemical changes",
         "Neonatal canine sepsis"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Biomarkers",
+        "Dog Diseases",
+        "Sepsis",
+        "Troponin I",
+        "Animals, Newborn",
+        "Female",
+        "C-Reactive Protein",
+        "Male",
+        "Procalcitonin"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -4525,7 +4982,20 @@
         "Nutrition",
         "Osteoarthritis"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Osteoarthritis",
+        "Dog Diseases",
+        "Double-Blind Method",
+        "Female",
+        "Collagen",
+        "Diet",
+        "Animal Feed",
+        "Male",
+        "Dietary Supplements",
+        "Protein Hydrolysates"
+      ],
       "category": "anesthesia",
       "summary_ko": ""
     },
@@ -4704,7 +5174,18 @@
         "Freeze&#x2013;thaw cycle",
         "Periocular neoplasm"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Eyelid Neoplasms",
+        "Cryosurgery",
+        "Male",
+        "Female",
+        "Treatment Outcome",
+        "Prospective Studies",
+        "Cytoreduction Surgical Procedures"
+      ],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -5671,7 +6152,17 @@
         "Exosomes",
         "Stem cells"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Mesenchymal Stem Cells",
+        "Osteogenesis",
+        "Extracellular Vesicles",
+        "MicroRNAs",
+        "Bone Regeneration",
+        "Cells, Cultured",
+        "Cell Movement"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -5697,7 +6188,17 @@
         "Ophthalmology",
         "Saxitoxin"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Bupivacaine",
+        "Female",
+        "Anesthetics, Local",
+        "Male",
+        "Dog Diseases",
+        "Anesthesia, Local",
+        "Postoperative Pain"
+      ],
       "category": "anesthesia",
       "summary_ko": ""
     },
@@ -5743,7 +6244,18 @@
         "Urethral bulking agent",
         "Urethral sphincter mechanism incompetence"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Female",
+        "Dogs",
+        "Dog Diseases",
+        "Cellulose",
+        "Urinary Incontinence",
+        "Prospective Studies",
+        "Urethra",
+        "Nanofibers",
+        "Treatment Outcome"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -6362,7 +6874,19 @@
         "Neutering",
         "Survival"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Retrospective Studies",
+        "Female",
+        "Case-Control Studies",
+        "Male",
+        "Skin Neoplasms",
+        "Mastocytoma",
+        "Age Factors",
+        "Survival Analysis"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -6744,7 +7268,20 @@
         "Radiographic contrasts",
         "Radiopaque markers"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Gastrointestinal Transit",
+        "Contrast Media",
+        "Enema",
+        "Female",
+        "Radiography",
+        "Male",
+        "Barium",
+        "Gastric Emptying",
+        "Polyethylene",
+        "Barium Sulfate"
+      ],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -6769,7 +7306,18 @@
         "Feline cardiomyopathy",
         "Hyperthyroidism"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Hyperthyroidism",
+        "Cat Diseases",
+        "Heart Failure",
+        "Echocardiography",
+        "Retrospective Studies",
+        "Female",
+        "Case-Control Studies",
+        "Male"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -6837,7 +7385,22 @@
         "Chronic liver disease",
         "Fat-soluble vitamins"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Dietary Supplements",
+        "Female",
+        "Cholecalciferol",
+        "Male",
+        "Biliary Tract Diseases",
+        "Vitamin D",
+        "Vitamins",
+        "Chronic Disease",
+        "Longitudinal Studies",
+        "Calcifediol",
+        "Prospective Studies"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -6863,7 +7426,22 @@
         "speckle tracking",
         "strain"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Doxorubicin",
+        "Dog Diseases",
+        "Female",
+        "Antibiotics, Antineoplastic",
+        "Echocardiography",
+        "Longitudinal Studies",
+        "Male",
+        "Ventricular Function, Right",
+        "Prospective Studies",
+        "Global Longitudinal Strain",
+        "Ventricular Function, Left",
+        "Neoplasms"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -7017,7 +7595,16 @@
         "Tumour microenvironment",
         "Tyrosine kinase inhibitors"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Tumor Microenvironment",
+        "Melanoma",
+        "Immunotherapy",
+        "Cancer Vaccines",
+        "Antineoplastic Agents"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -7046,7 +7633,21 @@
         "Subcutaneous",
         "Vatinoxan"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Medetomidine",
+        "Butorphanol",
+        "Dogs",
+        "Hypnotics and Sedatives",
+        "Injections, Subcutaneous",
+        "Female",
+        "Male",
+        "Quinolizines",
+        "Dose-Response Relationship, Drug",
+        "Procedural Sedation",
+        "Heart Rate",
+        "Analgesics, Opioid"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -7072,7 +7673,19 @@
         "Phenotype",
         "Stress"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Hydrocortisone",
+        "Hair",
+        "Cardiomyopathy, Hypertrophic",
+        "Cat Diseases",
+        "Female",
+        "Case-Control Studies",
+        "Male",
+        "Stress, Physiological",
+        "Prospective Studies"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -7272,7 +7885,20 @@
         "Radiculopathy",
         "Redundant nerve roots"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Magnetic Resonance Imaging",
+        "Cauda Equina",
+        "Spinal Stenosis",
+        "Female",
+        "Retrospective Studies",
+        "Case-Control Studies",
+        "Male",
+        "Lumbosacral Region",
+        "Spinal Nerve Roots"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -7500,7 +8126,17 @@
         "SLAI",
         "Vis-NIR spectroscopy"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Cats",
+        "Blood Cell Count",
+        "Point-of-Care Systems",
+        "Dog Diseases",
+        "Spectroscopy, Near-Infrared",
+        "Cat Diseases",
+        "Hematology"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -7592,6 +8228,36 @@
       "summary_ko": ""
     },
     {
+      "id": "43120305",
+      "title": "Feasibility of contrast-enhanced ultrasound for evaluating radiation-associated hepatic perfusion changes in Beagle dogs: an exploratory study.",
+      "authors": "Kim JY, Hwang G, Choi MY, Lee HC, Hwang TS",
+      "journal": "BMC Vet Res",
+      "date": "2026 Oct 03",
+      "sortdate": "2026-10-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120305/",
+      "abstract": "BACKGROUND: Radiation-induced liver disease (RILD) can result from radiation therapy (RT) for hepatic tumors, but early detection remains challenging. This study evaluated contrast-enhanced ultrasound (CEUS) for assessing early radiation-associated hepatic perfusion alterations in dogs. Four healthy Beagle dogs underwent stereotactic body radiation therapy (SBRT). A total of 30&#xa0;Gy was administered to one hepatic region, while 15&#xa0;Gy was delivered to another. Blood tests, B-mode ultrasound, and CEUS were performed pre-radiation, one day after irradiation, and weekly for eight weeks. CEUS parameters, including peak intensity (PI), time to peak (TTP), Up-slope, and hepatic artery to vein transit time (HA-HVTT), were analyzed. RESULTS: Serum hepatobiliary enzyme activities increased post-radiation, peaking at week 6, although these temporal trends were not statistically significant. B-mode ultrasound showed no echogenicity changes, but CEUS revealed temporal alterations in PI, TTP, and Up-slope within the irradiated regions. Although the small sample size and strict multiplicity adjustments limited formal statistical significance, the 30&#xa0;Gy region exhibited consistent trends of PI and Up-slope decrease, alongside a TTP increase. The 15&#xa0;Gy region demonstrated a statistically significant PI reduction at specific time points, with less apparent changes in TTP or Up-slope. HA-HVTT remained unchanged. CONCLUSIONS: CEUS detected early radiation-associated hepatic perfusion alterations undetectable by B-mode ultrasound. PI, TTP, and Up-slope may serve as non-invasive parameters for monitoring early hepatic perfusion alterations.",
+      "affiliations": [
+        "Institute of Animal Medicine, Department of Veterinary Medical Imaging, College of Veterinary Medicine, Gyeongsang National University, Jinju-daero 501, Jinju, 52828, Korea.",
+        "Yangsan S Animal Cancer Center, Yangsan, 50638, Korea.",
+        "Institute of Animal Medicine, Department of Veterinary Medical Imaging, College of Veterinary Medicine, Gyeongsang National University, Jinju-daero 501, Jinju, 52828, Korea. lhc@gnu.ac.kr.",
+        "Institute of Animal Medicine, Department of Veterinary Medical Imaging, College of Veterinary Medicine, Gyeongsang National University, Jinju-daero 501, Jinju, 52828, Korea. hwangts@gnu.ac.kr."
+      ],
+      "keywords": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Ultrasonography",
+        "Contrast Media",
+        "Liver",
+        "Male",
+        "Female",
+        "Radiosurgery",
+        "Feasibility Studies"
+      ],
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
       "id": "42825706",
       "title": "Comparison of an Anti-α(v)β(3) Integrin NIR Fluorescent Probe and Indocyanin Green for Precision Resection of Naturally Occurring Sarcomas in Dogs-A Randomized Blinded Case-Controlled Pilot Study.",
       "authors": "Nolff MC, Grest P, Seehusen F, Beer P",
@@ -7634,7 +8300,21 @@
         "Sustainability",
         "Total intravenous anaesthesia"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Propofol",
+        "Retrospective Studies",
+        "Anesthesia, Inhalation",
+        "Anesthetics, Intravenous",
+        "Anesthesia, Intravenous",
+        "Anesthetics, Inhalation",
+        "Carbon Footprint",
+        "Dogs",
+        "Cats",
+        "Female",
+        "Pneumonectomy",
+        "Lung"
+      ],
       "category": "anesthesia",
       "summary_ko": ""
     },
@@ -7809,7 +8489,19 @@
         "Geometric morphometrics",
         "Thoracic radiography"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Male",
+        "Female",
+        "Mitral Valve",
+        "Echocardiography",
+        "Heart",
+        "Heart Valve Diseases",
+        "Mitral Valve Insufficiency",
+        "Radiography, Thoracic"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -8668,7 +9360,15 @@
         "molecular analysis",
         "urine"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Neoplasms",
+        "Spectrum Analysis, Raman",
+        "Female",
+        "Male"
+      ],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -9315,7 +10015,20 @@
         "Quantitative EEG",
         "Status epilepticus"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Midazolam",
+        "Dogs",
+        "Diazepam",
+        "Administration, Intranasal",
+        "Pilot Projects",
+        "Electroencephalography",
+        "Male",
+        "Female",
+        "Anticonvulsants",
+        "Saline Solution",
+        "Administration, Rectal"
+      ],
       "category": "anesthesia",
       "summary_ko": ""
     },
@@ -9530,7 +10243,19 @@
         "Radiographic",
         "Ultrasound"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Leishmania infantum",
+        "Leishmaniasis, Visceral",
+        "Ultrasonography",
+        "Female",
+        "Joint Diseases",
+        "Male",
+        "Sensitivity and Specificity",
+        "Joints"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -9614,7 +10339,18 @@
         "Pyometra",
         "Ratios"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Female",
+        "Dogs",
+        "Dog Diseases",
+        "Pyometra",
+        "Endometrial Hyperplasia",
+        "Liver",
+        "Elasticity Imaging Techniques",
+        "Uterus",
+        "Elasticity"
+      ],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -9870,7 +10606,17 @@
         "Musculoskeletal ultrasound animals",
         "Stifle"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Ultrasonography",
+        "Cadaver",
+        "Anterior Cruciate Ligament",
+        "Feasibility Studies",
+        "Stifle",
+        "Imaging, Three-Dimensional",
+        "Female"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -9896,7 +10642,17 @@
         "Tumor stroma",
         "Tumoral progression"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Mammary Neoplasms, Animal",
+        "Female",
+        "Dog Diseases",
+        "Tumor Microenvironment",
+        "Carcinoma, Papillary",
+        "Microscopy, Electron, Transmission",
+        "Immunohistochemistry"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -9923,7 +10679,15 @@
         "Druggable genomic targets",
         "SNP array"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "DNA Copy Number Variations",
+        "Polymorphism, Single Nucleotide",
+        "Lymphoma",
+        "Chromosome Mapping"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -10430,7 +11194,15 @@
         "impedance",
         "pacing threshold amplitude"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Pacemaker, Artificial",
+        "Female",
+        "Retrospective Studies",
+        "Male",
+        "Dog Diseases"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -10532,7 +11304,17 @@
         "Heart",
         "Mitral valve"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Echocardiography",
+        "Reference Values",
+        "Female",
+        "Male",
+        "Body Weight",
+        "Heart",
+        "Body Size"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -10608,7 +11390,15 @@
         "gradation",
         "hip dysplasia"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Hip Dysplasia, Canine",
+        "Retrospective Studies",
+        "Radiography",
+        "Female",
+        "Male"
+      ],
       "category": "anatomy",
       "summary_ko": ""
     },
@@ -10731,7 +11521,17 @@
         "Grad-CAM",
         "Whole-slide imaging"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Male",
+        "Testicular Neoplasms",
+        "Dog Diseases",
+        "Deep Learning",
+        "Convolutional Neural Networks",
+        "Classification Algorithms",
+        "Leydig Cell Tumor"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -10783,7 +11583,19 @@
         "malignant brain edema",
         "prognosis"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Dogs",
+        "Retrospective Studies",
+        "Prognosis",
+        "Female",
+        "Magnetic Resonance Imaging",
+        "Cat Diseases",
+        "Male",
+        "Dog Diseases",
+        "Ischemic Stroke"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -10962,7 +11774,13 @@
         "Recurrent",
         "Seasonal"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Alopecia",
+        "Genetic Predisposition to Disease"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -11574,7 +12392,19 @@
         "hepatocellular carcinoma",
         "liver neoplasia"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Carcinoma, Hepatocellular",
+        "Liver Neoplasms",
+        "Retrospective Studies",
+        "Female",
+        "Tomography, X-Ray Computed",
+        "Dog Diseases",
+        "Male",
+        "Portal Vein",
+        "Liver"
+      ],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -11725,7 +12555,20 @@
         "Machine Learning (ML)",
         "Prophylactic stabilization"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Osteosarcoma",
+        "Dog Diseases",
+        "Bone Neoplasms",
+        "Finite Element Analysis",
+        "Fractures, Bone",
+        "Female",
+        "Machine Learning",
+        "Predictive Learning Models",
+        "Tomography, X-Ray Computed",
+        "Male"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -11987,7 +12830,22 @@
         "Gut&#x2013;joint axis",
         "Phenotypic heterogeneity"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Biomarkers",
+        "Dog Diseases",
+        "Osteoarthritis",
+        "Gastrointestinal Microbiome",
+        "Female",
+        "Male",
+        "Phenotype",
+        "Feces",
+        "RNA, Ribosomal, 16S",
+        "Lipopolysaccharide-Binding Protein",
+        "Acute-Phase Proteins",
+        "Tumor Necrosis Factor-alpha"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -12285,7 +13143,19 @@
         "Non-chondrodystrophic",
         "Spinal cord"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Risk Factors",
+        "Prevalence",
+        "Male",
+        "Female",
+        "Spinal Cord Diseases",
+        "Retrospective Studies",
+        "Lumbar Vertebrae",
+        "Thoracic Vertebrae"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -15352,13 +16222,13 @@
     },
     {
       "id": "42666034",
-      "title": "EXPRESS: Colonization of Helicobacter Species and Associated Gastritis in Cats with Gastrointestinal disease: a Cross-Sectional Study on 154 Cases.",
-      "authors": "Immonen TK, Pettersson JM, Vauhkonen H, Palen S, Weinstein I, Sironen T, Kant R, Sukura AKK, Airas N",
+      "title": "Colonization of Helicobacter species and associated gastritis in cats with gastrointestinal disease: A cross-sectional study of 154 cases.",
+      "authors": "Immonen TK, Pettersson JME, Vauhkonen HK, Palen SM, Weinstein I, Sironen T, Kant R, Sukura AKK, Airas NA",
       "journal": "J Feline Med Surg",
       "date": "2026 Aug 28",
       "sortdate": "2026-08-28",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42666034/",
-      "abstract": "ObjectivesThis study aimed to determine the occurrence of gastric Helicobacter species colonization in cats with confirmed gastrointestinal disease and to investigate possible associations between Helicobacter species colonization and gastric histopathological changes. It also aimed to identify the Helicobacter species present in cats in countryX.MethodsPrivately owned cats were prospectively enrolled between May 2018 and December 2022. Regardless of the reason for presentation, the owners of all cats presented to the cat clinic during that time period were systematically interviewed regarding chronic gastrointestinal signs. Cats with suspected chronic gastrointestinal disease underwent non-invasive diagnostic evaluation, and those with persistent suspicion proceeded to gastrointestinal biopsies. Full-thickness gastric and small intestinal biopsies were collected from each cat to evaluate histopathological lesions and to determine the presence and localization of Helicobacter species in the stomach. A total of 154 cats that underwent biopsies were included in the study. A subset of Helicobacter-positive samples was further analyzed to the species level using the nanopore sequencing technique.ResultsAll cats had chronic small intestinal disease. Of these, 79% had inflammatory enteropathy and 21% had lymphoma. Helicobacter species were detected in 75% of cats. Colonization with multiple Helicobacter species was common, with Helicobacter heilmannii being the most prevalent species. Gastritis was present in 58% of cats and occurred with similar frequency in both small intestinal diseases. The presence of Helicobacter species was significantly associated with lymphoplasmacytic gastritis. However, the density of bacterial colonization was not associated with gastritis severity.Conclusions and relevanceOur findings indicate that colonization by Helicobacter species is common in cats with gastrointestinal clinical signs and is associated with chronic lymphoplasmacytic gastritis. Nevertheless, the causal relationship between Helicobacter species and gastritis cannot be established with this study design due to the lack of a control group. Most cats were colonized with mixed Helicobacter species.",
+      "abstract": "OBJECTIVES: This study aimed to determine the occurrence of gastric Helicobacter species colonization in cats with confirmed gastrointestinal disease and to investigate possible associations between Helicobacter species colonization and gastric histopathological changes. It also aimed to identify the Helicobacter species present in cats in Finland. METHODS: Privately owned cats were prospectively enrolled between May 2018 and December 2022. Regardless of the reason for presentation, the owners of all cats presented to the cat clinic during that period were systematically interviewed regarding chronic gastrointestinal signs. Cats with suspected chronic gastrointestinal disease underwent non-invasive diagnostic evaluation, and those with persistent suspicion proceeded to gastrointestinal biopsies. Full-thickness gastric and small intestinal biopsy samples were collected from each cat to evaluate histopathological lesions and to determine the presence and localization of Helicobacter species in the stomach. A total of 154 cats that underwent biopsies were included in the study. A subset of Helicobacter-positive samples was further analyzed to the species level using the nanopore sequencing technique. RESULTS: All cats had chronic small intestinal disease. Of these, 79% had inflammatory enteropathy and 21% had lymphoma. Helicobacter species were detected in 75% of cats. Colonization with multiple Helicobacter species was common, with Helicobacter heilmannii being the most prevalent species. Gastritis was present in 58% of cats and occurred with similar frequency in both small intestinal diseases. The presence of Helicobacter species was significantly associated with lymphoplasmacytic gastritis; however, the density of bacterial colonization was not associated with gastritis severity. CONCLUSIONS AND RELEVANCE: Our findings indicate that colonization by Helicobacter species is common in cats with gastrointestinal clinical signs and is associated with chronic lymphoplasmacytic gastritis. Nevertheless, the causal relationship between Helicobacter species and gastritis cannot be established with this study design owing to the lack of a control group. Most cats were colonized with mixed Helicobacter species. Cats, like humans and other animals, may harbor Helicobacter species in their stomachs. In humans, Helicobacter species have been linked to various gastric diseases. In cats, this association remains controversial, as these bacteria have been found in both clinically ill and healthy individuals. The aim of this study was to investigate how frequently cats with chronic gastrointestinal disease are colonized with Helicobacter species and to identify which Helicobacter species are present in cats in Finland. In addition, we aimed to explore a possible association between Helicobacter species colonization and chronic inflammation of the stomach (gastritis). A total of 154 cats were included in the study. All cats had chronic gastrointestinal clinical signs together with ultrasonographic findings suggestive of chronic gastrointestinal disease. Biopsy samples of the stomach and small intestine were obtained during surgery. The presence or absence of Helicobacter species, as well as the density and location of bacterial colonization in the gastric tissue, were recorded. Histopathological diagnoses of the stomach and small intestine were made by a board-certified veterinary pathologist. All cats were diagnosed with chronic gastrointestinal disease, either chronic small intestinal inflammation (79%) or small intestinal lymphoma (21%). Gastritis was present in 89/154 (58%) cats and occurred at a similar frequency in both disease groups. Helicobacter species were detected in 116/154 (75.3%) cats, and their presence was statistically significantly associated with gastritis. However, because of the study design, no conclusions about causality (i.e. whether Helicobacter species causes gastritis) can be drawn. Most cats were colonized by more than one Helicobacter species. The most commonly detected species was Helicobacter heilmannii (75.9%), followed by Helicobacter felis (7.2%), Helicobacter ailurogastricus (2.7%), Helicobacter baculiformis (1.7%), Helicobacter bizzozeronii (1.0%), Helicobacter cynogastricus (0.3%), and Helicobacter salomonis (0.2%).",
       "affiliations": [
         "Felina Cat Clinic, Helsinki, Finland.",
         "Department of Veterinary Biosciences, Faculty of Veterinary Medicine, University of Helsinki, Finland.",
@@ -15366,15 +16236,28 @@
         "Department of Tropical Parasitology, Institute of Maritime and Tropical Medicine, Medical University of Gdansk, Poland."
       ],
       "keywords": [
-        "16s rRNA",
+        "16S rRNA",
         "Helicobacter",
         "MinION nanopore sequencing",
         "PCR",
-        "association to gastritis",
+        "association with gastritis",
         "histopathology"
       ],
-      "mesh": [],
-      "category": "internal",
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Gastritis",
+        "Helicobacter",
+        "Cat Diseases",
+        "Helicobacter Infections",
+        "Female",
+        "Male",
+        "Cross-Sectional Studies",
+        "Finland",
+        "Gastrointestinal Diseases",
+        "Biopsy"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -15630,7 +16513,15 @@
         "Needle-to-suture ratio",
         "Suture diameter"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Jejunum",
+        "Suture Techniques",
+        "Sutures",
+        "Needles",
+        "Pressure"
+      ],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -15651,7 +16542,19 @@
         "intrarenal renin-angiotensin system",
         "urinary biomarker"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Angiotensinogen",
+        "Cats",
+        "Creatinine",
+        "Cat Diseases",
+        "Renal Insufficiency, Chronic",
+        "Female",
+        "Male",
+        "Biomarkers",
+        "Renin-Angiotensin System",
+        "Proteinuria"
+      ],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -15677,7 +16580,22 @@
         "paraesophageal empyema",
         "thoracic surgery"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Retrospective Studies",
+        "Female",
+        "Abscess",
+        "Mediastinal Diseases",
+        "Male",
+        "Esophageal Diseases",
+        "Tomography, X-Ray Computed",
+        "Drainage",
+        "Anti-Bacterial Agents",
+        "Debridement",
+        "Treatment Outcome"
+      ],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -15994,7 +16912,19 @@
         "intoxication",
         "meloxicam"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Meloxicam",
+        "Dog Diseases",
+        "Hemoperfusion",
+        "Female",
+        "Anti-Inflammatory Agents, Non-Steroidal",
+        "Male",
+        "Charcoal",
+        "Drug Overdose",
+        "Half-Life"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -16361,7 +17291,20 @@
         "Eye&#x2013;tracking",
         "Visual attention"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dexmedetomidine",
+        "Dogs",
+        "Behavior, Animal",
+        "Cross-Over Studies",
+        "Hypnotics and Sedatives",
+        "Female",
+        "Male",
+        "Attention",
+        "Aggression",
+        "Facial Expression",
+        "Eye Movements"
+      ],
       "category": "anesthesia",
       "summary_ko": ""
     },
@@ -16433,7 +17376,21 @@
         "Natural feeding",
         "Weight management"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Weight Loss",
+        "Caloric Restriction",
+        "Dog Diseases",
+        "Obesity",
+        "Overweight",
+        "Male",
+        "Female",
+        "Animal Feed",
+        "Behavior, Animal",
+        "Diet",
+        "Animal Nutritional Physiological Phenomena"
+      ],
       "category": "anatomy",
       "summary_ko": ""
     },
@@ -16547,7 +17504,24 @@
         "rotational instability",
         "stifle"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Osteotomy",
+        "Retrospective Studies",
+        "Anterior Cruciate Ligament Injuries",
+        "Female",
+        "Rupture",
+        "Dog Diseases",
+        "Male",
+        "Stifle",
+        "Tibia",
+        "Risk Factors",
+        "Joint Instability",
+        "Postoperative Complications",
+        "Anterior Cruciate Ligament",
+        "Tibial Meniscus Injuries"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -16640,7 +17614,19 @@
         "Thrombocytopenia",
         "Vector-borne diseases"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Retrospective Studies",
+        "Cross-Sectional Studies",
+        "Thrombocytopenia",
+        "Spain",
+        "Female",
+        "Male",
+        "Neoplasms",
+        "Hospitals, Animal"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -16857,7 +17843,17 @@
         "Tumor",
         "Tumor-like lesion"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Retrospective Studies",
+        "Dog Diseases",
+        "Female",
+        "Mouth Neoplasms",
+        "Biopsy",
+        "Male",
+        "Republic of Korea"
+      ],
       "category": "anatomy",
       "summary_ko": ""
     },
@@ -17343,7 +18339,21 @@
         "gadolinium",
         "perfusion-weighted imaging"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Contrast Media",
+        "Brain",
+        "Female",
+        "Magnetic Resonance Imaging",
+        "Male",
+        "Cerebrovascular Circulation",
+        "Organometallic Compounds",
+        "Injections",
+        "Perfusion Magnetic Resonance Imaging",
+        "Prospective Studies",
+        "Gadolinium"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -18275,7 +19285,22 @@
         "neurosurgery",
         "phantom"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Tomography, X-Ray Computed",
+        "Magnetic Resonance Imaging",
+        "Phantoms, Imaging",
+        "Printing, Three-Dimensional",
+        "Brain Neoplasms",
+        "Dog Diseases",
+        "Head",
+        "Proof of Concept Study",
+        "Glioma",
+        "Biopsy",
+        "Neurosurgery",
+        "Neurosurgical Procedures"
+      ],
       "category": "neurooncology",
       "summary_ko": ""
     },
@@ -18521,7 +19546,19 @@
         "portal vein hypoplasia",
         "primary hypoplasia of the portal vein"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Portal Vein",
+        "Liver",
+        "Tomography, X-Ray Computed",
+        "Female",
+        "Dog Diseases",
+        "Retrospective Studies",
+        "Male",
+        "Organ Size",
+        "Body Weight"
+      ],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -20703,7 +21740,18 @@
         "Asia-Pacific Centre for Animal Health, Melbourne Veterinary School, University of Melbourne, Melbourne, Victoria, Australia."
       ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Female",
+        "Risk Factors",
+        "Diabetes Mellitus",
+        "Euthanasia, Animal",
+        "Australia",
+        "Male",
+        "Primary Health Care"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -22367,7 +23415,19 @@
         "Department of Clinical Sciences and Advanced Medicine, University of Pennsylvania School of Veterinary Medicine, Philadelphia, Pennsylvania, USA."
       ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Sodium Bicarbonate",
+        "Dogs",
+        "Cats",
+        "Retrospective Studies",
+        "Dog Diseases",
+        "Cat Diseases",
+        "Female",
+        "Male",
+        "Kidney Diseases",
+        "Hypocalcemia"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -22384,7 +23444,20 @@
         "Tier&#xe4;rzte IVC Evidensia GmbH, Tierklinik Hofheim, Hofheim, Germany."
       ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Dogs",
+        "Cat Diseases",
+        "Dog Diseases",
+        "Female",
+        "Retrospective Studies",
+        "Conjunctiva",
+        "Treatment Outcome",
+        "Male",
+        "Corneal Diseases",
+        "Vitamin A Deficiency"
+      ],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -23264,7 +24337,17 @@
         "Department of Population Medicine and Diagnostic Sciences, Cornell University, Ithaca, New York, USA."
       ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "von Willebrand Factor",
+        "ADAMTS13 Protein",
+        "Female",
+        "Chronic Disease",
+        "Male",
+        "Case-Control Studies"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -34676,16 +35759,14 @@
       "mesh": [
         "Animals",
         "Dogs",
-        "Retrospective Studies",
         "Carcinoma, Hepatocellular",
-        "Thrombocytosis",
-        "Liver Neoplasms",
         "Dog Diseases",
-        "Female",
+        "Liver Neoplasms",
         "Prognosis",
-        "Male",
-        "Treatment Outcome",
-        "Survival Analysis"
+        "Retrospective Studies",
+        "Survival Analysis",
+        "Thrombocytosis",
+        "Treatment Outcome"
       ],
       "category": "surgery",
       "summary_ko": ""
