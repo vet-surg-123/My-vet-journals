@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02 21:51 UTC",
-  "total": 12417,
+  "updated": "2026-12-03 21:44 UTC",
+  "total": 12432,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,76 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43127254",
+      "title": "Myocardial restrictive cardiomyopathy phenotype in a young cat with pathologically diagnosedhypertrophic cardiomyopathy.",
+      "authors": "Aoki T, Imai K, Oba T, Katagiri K, Machida N",
+      "journal": "J Vet Med Sci",
+      "date": "2026 Dec 02",
+      "sortdate": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127254/",
+      "abstract": "A 10-month-old spayed female cat presented with decreased appetite and tachypnea. Echocardiography revealed biatrial enlargement without detectable left ventricular wall hypertrophy, consistent with a myocardial restrictive cardiomyopathy (RCM) phenotype. Despite intensive treatment for congestive heart failure and recurrent pleural effusion, the cat was euthanized. The fixed heart weighed 24.7 g, corresponding to 6.1 g/kg of admission body weight. Ventricular wall thickening was diffuse. Histologically, cardiomyocyte hypertrophy, myofiber disarray, plexiform fibrosis, and intramural coronary arterial lesions were widespread in the ventricular myocardium. The combined gross and histopathologic findings supported a diagnosis of hypertrophic cardiomyopathy (HCM). Congestive pulmonary edema was also present. This case illustrates that an antemortem myocardial RCM phenotype can occur in a cat with pathologically diagnosed HCM.",
+      "affiliations": [
+        "JARVIS Animal Medical Center Tokyo.",
+        "Laboratory of Small Animal Surgery, Department of Veterinary Medicine, School of Veterinary Medicine, Azabu University.",
+        "Faculty of Agriculture, Tokyo University of Agriculture and Technology."
+      ],
+      "keywords": [
+        "congestive heart failure",
+        "feline",
+        "histopathology",
+        "hypertrophic cardiomyopathy",
+        "restrictive cardiomyopathy"
+      ],
+      "mesh": [],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43126440",
+      "title": "Morphological and morphometric evaluation of the spinal cord-meningeal complex from atlas to sacrum in European Shorthair cats using computed tomography.",
+      "authors": "Richter J, Loderstedt S, Mülling CKW, Röhrmann N",
+      "journal": "Vet J",
+      "date": "2026 Dec 02",
+      "sortdate": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126440/",
+      "abstract": "Despite their worldwide popularity, fundamental anatomical research on cats remains limited. Using computed tomography (CT), this cadaveric study presents the first morphological and morphometric characterization of the feline spinal cord-meningeal complex from atlas (C1) to sacrum (Sc). Of 20 European Shorthair cats initially included, 16 constituted the main study population, while four cats with lumbosacral transitional vertebrae (LTV) were evaluated separately. In the main study population, spinal cord interpedicular and midsagittal diameters (ID, SD), cross-sectional areas (CSA), volumes (V), and surface areas (SA) were measured. The spinal cord-to-vertebral canal area ratio (SC/VC) was determined and compared with that of cats exhibiting LTV. Circularity of the spinal cord (CSC) was calculated to assess regional morphological variation. All measurements encompassed the spinal cord together with the surrounding dural sac. Sex-related differences and correlations with age, body weight, and crown-rump length were analyzed and compared with previous findings in dogs. Thoracic CSA, as well as total V and SA values were significantly greater in males (p &lt; 0.05), whereas SC/VC showed no significant sex-related differences at most vertebral levels. Moreover, correlations between SC/VC and age, body weight, and crown-rump length were largely statistically insignificant, indicating relative morphometric consistency across individual cats. SC/VC values were further comparable to those reported for small-breed dogs, suggesting an association with body dimensions rather than with species affiliation. CSC exhibited pronounced regional variation, largely paralleling previously described vertebral canal morphology. The study provides fundamental data for CT-based assessments and interspecies comparisons, highlighting the potential relevance of morphometric relationships between anatomical structures to spinal pathophysiology.",
+      "affiliations": [
+        "Leipzig University, Faculty of Veterinary Medicine, Institute of Veterinary Anatomy, Histology and Embryology, An den Tierkliniken 43, D-04103 Leipzig, Germany. Electronic address: jessica.richter@vetmed.uni-leipzig.de.",
+        "Small Animal Competence Center Central Germany (MKK Leipzig), Kelbestrasse 1, D-04316 Leipzig, Germany. Electronic address: shenja.loderstedt@mkk-leipzig.de.",
+        "Leipzig University, Faculty of Veterinary Medicine, Institute of Veterinary Anatomy, Histology and Embryology, An den Tierkliniken 43, D-04103 Leipzig, Germany. Electronic address: christoph.muelling@vetmed.uni-leipzig.de.",
+        "Leipzig University, Faculty of Veterinary Medicine, Institute of Veterinary Anatomy, Histology and Embryology, An den Tierkliniken 43, D-04103 Leipzig, Germany. Electronic address: nicole.roehrmann@vetmed.uni-leipzig.de."
+      ],
+      "keywords": [
+        "cat",
+        "circularity",
+        "computed tomography",
+        "morphometry",
+        "spinal cord",
+        "volumetry"
+      ],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43125660",
+      "title": "Early experience with articulated laparoscopic instruments for laparoscopic adrenalectomy in dogs: Operative outcomes and learning curve analysis of 44 consecutive cases.",
+      "authors": "Sihn DD, Kim W",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 02",
+      "sortdate": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125660/",
+      "abstract": "OBJECTIVE: To describe the early clinical experience and learning curve associated with articulated laparoscopic instruments (ALI) for laparoscopic adrenalectomy (LA) in dogs. STUDY DESIGN: Single-center retrospective case series. ANIMALS: A total of 44 client-owned dogs that underwent LA using ALI (ArtiSential) at a single referral center. METHODS: Medical records of dogs that underwent LA using ALI were reviewed. Perioperative variables including signalment, tumor characteristics, operative times, complications, and conversion rates were analyzed descriptively. A cumulative summation (CUSUM) learning curve analysis was performed using the overall median dissection time as the reference value. RESULTS: A total of 26 right- and 18 left-sided tumors were resected. Median tumor diameter was 3.2&#x2009;cm (range: 2.1-4.0). Median total operative time was 49.5&#x2009;min (range: 30-95) and median dissection time was 31&#x2009;min (range: 20-90). Dissection times decreased over the first approximately 15 cases (Kruskal-Wallis across chronological phases, p&#x2009;=&#x2009;.0001), after which performance stabilized (phase 2 vs. phase 3, p&#x2009;=&#x2009;.579). One case (2.3%) converted to open surgery. Complications occurred in 12/44 (27.3%) cases. Two dogs (4.5%) died postoperatively. CONCLUSION: LA with ALI is feasible in this predominantly toy-breed cohort. Dissection times decreased over the first approximately 15 cases and subsequently stabilized. These findings are exploratory and hypothesis-generating. CLINICAL SIGNIFICANCE: ALI may provide enhanced dexterity for canine LA while integrating into standard laparoscopic workflows. A structured simulator warm-up was part of the adopted protocol. Prospective comparative studies are needed to confirm these preliminary observations.",
+      "affiliations": [
+        "Ilsan Animal Medical Center, Ilsan, Republic of Korea.",
+        "College of Veterinary Medicine and Research Institute for Veterinary Science, Seoul National University, Seoul, Republic of Korea."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "surgery",
+      "summary_ko": ""
+    },
     {
       "id": "43120369",
       "title": "EXPRESS: Comparison of a modified once-every-3-week CHOP protocol (CHOP-3w) to CHOP-25 for feline large cell lymphoma: a retrospective study.",
@@ -298,7 +368,7 @@
     },
     {
       "id": "43098316",
-      "title": "Urinary extracellular vesicle microRNA profile in dogs with visceral leishmaniasis: differential expression and exploratory associations with renal Doppler indices and proteinuria.",
+      "title": "Urinary extracellular vesicle microRNA profile in dogs with visceral leishmaniasis: Differential expression and exploratory associations with renal Doppler indices and proteinuria.",
       "authors": "Guimarães MA, Rebech GT, Ito LTS, Umino GM, Boas JSV, Soares MF, Felix JS, Lopes FL, Pinotti LDR, Lima VMF",
       "journal": "Vet J",
       "date": "2026 Nov 26",
@@ -312,11 +382,11 @@
         "Department of Animal Clinic, Surgery, and Reproduction, School of Veterinary Medicine of Ara&#xe7;atuba, S&#xe3;o Paulo State University (UNESP), Ara&#xe7;atuba, S&#xe3;o Paulo, Brazil. Electronic address: valeria.lima@unesp.br."
       ],
       "keywords": [
-        "biomarkers",
-        "gene expression",
-        "nephropathy",
-        "urinary microRNA",
-        "zoonosis"
+        "Biomarkers",
+        "Gene expression",
+        "Nephropathy",
+        "Urinary microRNA",
+        "Zoonosis"
       ],
       "mesh": [],
       "category": "imaging",
@@ -1153,6 +1223,166 @@
       "summary_ko": ""
     },
     {
+      "id": "43129722",
+      "title": "Canine cognitive dysfunction: an updated review of mechanisms, biomarkers, and clinical management.",
+      "authors": "Yuxiang Y, Zhou S, Suxiong L, Pengpeng W, Fuxiao X, Min Y, Chengwu L",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 18",
+      "sortdate": "2026-11-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129722/",
+      "abstract": "Canine cognitive dysfunction (CCD) is a common age-associated neurodegenerative disorder characterized by progressive changes in memory, learning, spatial orientation, social interaction, and awareness, with adverse consequences for canine welfare and caregiver quality of life. In addition to its clinical importance in veterinary medicine, CCD shares several behavioral and neuropathological features with Alzheimer's disease (AD), making affected dogs a valuable comparative model of human brain aging. This review summarizes current evidence on the epidemiology, clinical presentation, diagnosis, pathogenesis, prevention, and management of CCD and discusses both its clinical relevance and its value in comparative neurodegenerative research.",
+      "affiliations": [
+        "College of Police Dog Technology, Criminal Investigation Police University of China, Shenyang, Liaoning, China.",
+        "College of Animal Science and Medicine, Shenyang Agricultural University, Shenyang, Liaoning, China."
+      ],
+      "keywords": [
+        "Alzheimer&#x2019;s disease",
+        "canine cognitive dysfunction",
+        "clinical diagnosis",
+        "pathogenesis",
+        "therapeutic strategies"
+      ],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43129702",
+      "title": "Effect of a core conditioning program on lumbar paraspinal muscle area, density, pain and functional scores in Military Working Dogs with lumbosacral pain.",
+      "authors": "Henderson A, Hecht S, Millis D, Best E, Majoy S, Drum M",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 18",
+      "sortdate": "2026-11-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129702/",
+      "abstract": "INTRODUCTION: Lumbosacral pain and stenosis are common causes of retirement from duty for Military Working Dogs (MWDs). Humans with chronic low back pain demonstrate paraspinal muscle asymmetry, pain and dysfunction that often improve in response to an exercise program. This exploratory pilot study investigated whether MWDs with mild lumbosacral pain have decreased lumbar paraspinal muscle area, symmetry, and density, as well as increased pain and dysfunction compared to control dogs. Additionally, response of pain and dysfunction to an exercise program was assessed. METHODS: Visual Analog Scale (VAS) scores for lumbosacral pain, functional questionnaire scores, and computed tomography images were evaluated for eight MWDs with lumbosacral pain along with eight control dogs. Mean muscle-to-vertebral ratio cross-sectional area (CSA), symmetry and density were determined for five lumbar paraspinal muscles bilaterally at the L5, L6 and L7 caudal endplates. Following initial evaluation, four dogs with lumbosacral pain rested and four dogs completed an eight-week core stabilizing exercise program. Repeated assessments of lumbosacral pain, dysfunction and muscle parameters for dogs with lumbosacral pain were made at the conclusion of the exercise program. RESULTS: MWDs with mild lumbosacral pain and dysfunction had significantly smaller CSA (p&#x202f;=&#x202f;.016, 95% CI [-&#x221e;,-0.015]), less symmetry (p&#x202f;=&#x202f;.00047, 95% CI [3.129, &#x221e;]) and less density (p&#x202f;=&#x202f;.03, 95% CI [-&#x221e;,-1.23]) for multifidus lumborum, with other muscle groups showing less consistent results. After completion of the exercise program, multifidus lumborum muscle CSA increased (p&#x202f;=&#x202f;0.047, 95% CI [0.0007,0.075]), symmetry improved (p = 0.003, 95% CI [-6.85,-2.45]) and density improved (p&#x202f;=&#x202f;34 0.048, 95% CI [0.017,2.837]). Functional assessment scores improved by 57% in dogs that exercised (p&#x202f;=&#x202f;.031, 95% CI [-14.16,-1.34]), and by 6% in dogs that rested. Pain and functional changes between groups were not statistically significant. DISCUSSION: MWDs with mild lumbosacral pain and dysfunction had significantly smaller area, symmetry and density for the multifidus lumborum and tolerated an 8-week core strengthening program. There is initial evidence suggesting that core exercise may improve functional performance and muscle mass characteristics in this population; however, larger controlled studies using validated scoring systems will be required to further evaluate these preliminary findings.",
+      "affiliations": [
+        "Daniel E. Holland Military Working Dog Hospital, San Antonio, TX, United States.",
+        "Department of Small Animal Clinical Sciences, University of Tennessee College of Veterinary Medicine, Knoxville, TN, United States.",
+        "Department of Emergency Management and Homeland Security, University at Albany, Albany, NY, United States.",
+        "Cummings School of Veterinary Medicine, Tufts University, North Grafton, MA, United States."
+      ],
+      "keywords": [
+        "conditioning",
+        "core",
+        "dog",
+        "exercise",
+        "lumbosacral",
+        "pain",
+        "paraspinal",
+        "working dog"
+      ],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43129643",
+      "title": "Time to onset differs according to the cause of neurological deterioration after thoracolumbar hemilaminectomy for intervertebral disc extrusion in dogs (65 dogs).",
+      "authors": "Patel AR, Crawford AH, Cardy TJA",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 18",
+      "sortdate": "2026-11-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129643/",
+      "abstract": "INTRODUCTION: The aim of this study was to characterise the clinical presentation and outcomes of surgically treated dogs experiencing post-operative neurological deterioration within 90 days of hemilaminectomy for thoracolumbar intervertebral disc extrusion. METHODS: Medical records from two small animal referral hospitals between 2007 and 2024 were retrospectively reviewed. Dogs that experienced post-operative neurological deterioration within 90 days of the initial hemilaminectomy, and underwent repeat MRI followed by a second surgery, were included. Outcomes were considered positive if dogs had a stable or improved neurological grade following the second surgery. RESULTS: Sixty-five dogs met the inclusion criteria. Four main causes of post-operative neurological deterioration were identified: extrusion of nucleus pulposus at the site of the original intervertebral disc extrusion (n = 24), extrusion of nucleus pulposus at an immediately adjacent intervertebral disc (n = 20), extrusion of nucleus pulposus at a non-adjacent intervertebral disc (n = 11), and haematoma at the site of the original surgery (n = 10). The median time between presentations differed significantly between causes (p &lt; 0.0001), being shortest for haematoma (median = 2 days), followed by extrusion at the original disc (median = 8 days), non-adjacent disc (median= 31 days), and adjacent disc (median = 55 days). Dogs with a haematoma were heavier (median body weight, 13.7 kg) than dogs with adjacent or non-adjacent disc extrusion. Following the second surgery, 92% of dogs had a stable or improved neurological grade at discharge, and 48% were ambulatory. DISCUSSION: These findings provide clinically relevant information to identify potential causes, support prognosis, and guide treatment decisions for dogs with post-operative neurological deterioration following hemilaminectomy.",
+      "affiliations": [
+        "Anderson Moores Veterinary Specialists, Linnaeus Veterinary Limited, Mars Veterinary Health, Winchester, United Kingdom.",
+        "The Queen Mother Hospital for Animals, The Royal Veterinary College, Brookmans Park, United Kingdom.",
+        "Cave Veterinary Specialists, Linnaeus Veterinary Limited, Mars Veterinary Health, Wellington, United Kingdom."
+      ],
+      "keywords": [
+        "deterioration",
+        "dog",
+        "haematoma",
+        "hemilaminectomy",
+        "intervertebral disc extrusion",
+        "post-operative",
+        "thoracolumbar"
+      ],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43128563",
+      "title": "Clinical differentiation of histopathological subtypes of non-infectious meningoencephalitis in dogs.",
+      "authors": "Nessler JN, Vernau KM, Spohn F, Kschonek JD, Toedebusch CM, Pückler KV, McLarty E, Vernau W, Dupanloup AM, Knipe MF",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 18",
+      "sortdate": "2026-11-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128563/",
+      "abstract": "BACKGROUND: Non-infectious meningoencephalitis or meningoencephalomyelitis (NIME) comprises a heterogeneous group of inflammatory central nervous system (CNS) diseases in dogs. Its two most common histopathological subtypes, granulomatous meningoencephalitis (GME) and necrotizing encephalitis (NE), may differ clinically but are difficult to distinguish ante mortem. Identifying clinical markers of subtypes may improve case classification for studies. METHODS: In this multicenter retrospective study, 196 dogs with histopathologically confirmed NIME, magnetic resonance imaging (MRI) of the CNS, and neurological examination were included. Signalment, history, clinical findings, MRI characteristics, and cerebrospinal fluid (CSF) parameters were analyzed for dogs with GME, NE, and other NIME. RESULTS: Of all dogs included, 37% of dogs had GME, 34% of dogs had NE, 29% of dogs had other NIME (25/57 nonspecific lymphoplasmacytic meningoencephalomyelitis, 8/57 sterile neutrophilic meningoencephalitis, 7/57 vasculitis-associated meningoencephalitis, 1/57 eosinophilic meningoencephalitis, 10/57 undetermined on histopathology, 6/57 other sterile meningoencephalitis). CSF leukocyte counts were higher in dogs with GME. A cut-off of 208 leukocytes/&#x3bc;l for detecting GME yields a sensitivity of 46.4% and a specificity of 78.5%. Several breeds were associated with NE. Discrimination of dogs with NE from dogs with GME or other NIME significantly improved (p&#x202f;=&#x202f;0.024) by using a combination of body weight, clinical signs of forebrain disease and MRI findings (hypointense lesions on fluid-attenuated inversion recovery images and involvement of the cerebellum, brainstem and/or spinal cord; AUC 0.823; 95% CI 0.746-0.900) compared to using body weight alone (AUC 0.710; 95% CI 0.616-0.804). No dog in which CSF was analyzed had concurrently normal MRI and CSF findings. Predominant CSF cell type did not reliably correspond to the histopathological inflammatory subtype. CONCLUSION: NE appears mainly distinguishable from GME and other NIME by signalment, clinical signs, and MRI lesion characteristics. Although overlap remains, combinations of signalment, routine clinical, and MRI parameters may help estimate the underlying NIME subtype when histopathology is unavailable. As no NIME cases had both normal MRI and CSF findings, their concurrence should prompt reconsideration of the diagnosis.",
+      "affiliations": [
+        "Department of Small Animal Internal Medicine and Surgery, University of Veterinary Medicine, Hannover, Germany.",
+        "Department of Veterinary Surgical and Radiological Sciences, University of California, Davis, Davis, CA, United States.",
+        "Department of Veterinary Molecular Biosciences, School of Veterinary Medicine, University of California, Davis, Davis, CA, United States.",
+        "Department of Pathology, Microbiology and Immunology, School of Veterinary Medicine, University of California, Davis, Davis, CA, United States.",
+        "Department of Pathology, University of Veterinary Medicine, Hannover, Germany."
+      ],
+      "keywords": [
+        "CSF",
+        "MRI",
+        "autoimmune meningoencephalitis",
+        "canine",
+        "histopathology",
+        "meningoencephalitis of unknown origin (MUO)"
+      ],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43128470",
+      "title": "Diagnostic accuracy and inter-observer variability of cardiac and left atrial radiographic measurements in cats with and without cardiomyopathies.",
+      "authors": "Valente C, Mastromattei N, Guglielmini C, Poser H, Banzato T, Chiavegato D, Venturini R, Contiero B, Zotti A",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 18",
+      "sortdate": "2026-11-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128470/",
+      "abstract": "INRODUCTION: Radiographic assessment of cardiac size and left atrial enlargement (LAE) can be challenging in cats with suspected heart disease. Several radiographic indices, including vertebral heart size (VHS) and left atrial-specific indices, such as left atrial vertebral heart size (LA-VHS), vertebral left atrial size (VLAS), and radiographic left atrial dimension (RLAD), have been proposed to assess LAE. However, their reproducibility, repeatability and diagnostic accuracy in cats have not been fully established. The aims of this study were to evaluate the inter-observer reliability, agreement and intra-observer repeatability of VHS, LA-VHS, VLAS, and RLAD in cats and to assess their diagnostic accuracy for identifying moderate-to-severe LAE. METHODS: In this retrospective, multicenter study, right lateral thoracic radiographs of cats of any age, sex, or body weight were retrieved from the medical databases of two institutions. Only cats that underwent radiographic and echocardiographic examinations during the same clinical evaluation were included. Echocardiography was used to diagnose feline cardiomyopathies (FCMPs) and grade the severity of LAE. RESULTS: A total of 86 cats were included, comprising 33 cardiologically healthy controls and 53 cats with FCMPs. Of these, 33 cats (38.4%) had no LAE, 12 (13.9 %) had mild LAE, 6 (7%) had moderate LAE, and 35 (40.7%) had severe LAE. Each radiograph was independently evaluated by three observers with different levels of clinical expertise in veterinary radiology and cardiology. Inter-observer reliability, intra-observer repeatability and agreement of the radiographic measurements, correlations between radiographic indices and echocardiographic assessment of LAE, and their diagnostic accuracy for detecting moderate-to-severe LAE were evaluated. All radiographic indices showed good-to-excellent inter-observer reliability, with intraclass correlation coefficients (ICCs) ranging from 0.85 to 0.97 and median coefficients of variation (CVs) ranging from 3% to 11%. Intra-observer repeatability was generally good to excellent, with ICCs ranging from 0.70 to 0.99 and median CVs ranging from 0.7% to 9.3%. However, significant differences in VHS and RLAD measurements were observed among observers (both p &lt; 0.001). Diagnostic accuracy for detecting moderate-to-severe LAE was consistent across observers, with areas under the curve ranging from 0.73 to 0.83. The VHS, LA-VHS, VLAS and RLAD showed moderate-to-good diagnostic accuracy in cats. CONCLUSION: These indices may therefore serve as useful supportive tools for screening and initial clinical assessment when LAE or underlying cardiac disease is suspected, although their diagnostic accuracy remains insufficient for use as stand-alone diagnostic tests in clinical practice.",
+      "affiliations": [
+        "Department of Animal Medicine, Production, and Health, University of Padua, Padua, Italy.",
+        "AniCura Clinica Veterinaria Arcella, Padua, Italy."
+      ],
+      "keywords": [
+        "cardiology",
+        "feline",
+        "heart disease",
+        "radiographic indices",
+        "radiology"
+      ],
+      "mesh": [],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43128341",
+      "title": "Computed tomography findings in dogs with acute oropharyngeal stick injuries: 30 cases (2010-2020).",
+      "authors": "Cheung AWY, Kilduff-Taylor A, Baines E, Baines SJ",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 18",
+      "sortdate": "2026-11-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43128341/",
+      "abstract": "INTRODUCTION: Oropharyngeal stick injuries (OSI) occur when dogs retrieve, carry, or chew wooden sticks, frequently leading to oropharyngeal, cervical, and less commonly thoracic and abdominal lesions. Accurately identifying diagnostic imaging features associated with acute stick injuries is crucial for guiding clinical treatment plans and improving patient outcomes. This study aimed to describe the computed tomography (CT) imaging features of acute OSIs in a cohort of dogs. METHODS: A retrospective study including the medical records and CT studies of 30 dogs presenting with acute stick injuries of less than 7 days' duration. The CT imaging findings were documented descriptively, and the identification of stick foreign material was compared to subsequent intraoral exploration, endoscopic or surgical findings. Unclear CT findings were classified as CT-negative when calculating diagnostic performance. RESULTS: CT identified wooden foreign material in 9 of 30 dogs (30.0%). The most common associated secondary imaging features included lymph node enlargement (n = 27, 90.0%), cervical emphysema (n = 26, 86.7%), pneumomediastinum (n = 14, 46.7%), and contrast enhancement of the penetrating injury tract (n = 13, 43.3%). Three dogs (10.0%) with no distinct wooden foreign material fragments visible on CT displayed mineral-attenuating foci along the tract. Intraoral exploration, endoscopy or surgery subsequently confirmed these as retained wooden fragments. One further dog with a 15 mm length stick was CT-negative. These four dogs were classified as \"false negatives.\" Post-contrast images improved detection of stick material when compared to pre-contrast images only. Overall, CT sensitivity and specificity for detecting wooden foreign bodies in acute cases were 69.2% (95% CI 38.6-90.9%) and 100.0% (95% CI 80.5-100.0%), respectively; positive and negative predictive values were 100.0% and 81.0%. A positive Hounsfield unit (HU) attenuation value (&gt;0 HU) along a suspected injury tract was associated with small stick fragments (&lt; 20 mm) or mineral-attenuating foci (n = 12; Fisher's exact test, p = 0.015). CONCLUSION: CT had moderate sensitivity (69.2%) and high specificity (100.0%) for wooden foreign material in acute OSI, so a negative or unclear CT does not exclude retained wood. Acquiring pre- and post-contrast series and reviewing images with wide lung and standard bone windows may improve detection and provide anatomical mapping to aid endoscopic or surgical retrieval.",
+      "affiliations": [
+        "Diagnostic Imaging Department, Blaise Veterinary Referrals Hospital (IVC Evidensia), Birmingham, United Kingdom.",
+        "University College Dublin Veterinary Hospital, Dublin, Ireland.",
+        "Diagnostic Imaging Department, Willows Veterinary Center and Referral Service, Solihull, United Kingdom.",
+        "Small Animal Surgery Department, Royal Veterinary College, Hertfordshire, United Kingdom."
+      ],
+      "keywords": [
+        "CT",
+        "acute",
+        "computed tomography",
+        "dog",
+        "oropharyngeal",
+        "stick injuries",
+        "wood"
+      ],
+      "mesh": [],
+      "category": "surgery",
+      "summary_ko": ""
+    },
+    {
       "id": "43041144",
       "title": "EXPRESS: Dysbiosis correlates with more severe changes in intestinal function in cats with chronic enteropathy.",
       "authors": "Chen CC, Moraiti KT, Giordano MV, Blake AB, Pilla R, Giaretta PR, Tolbert MK, Xenoulis PG, Crisi PE, Boari A",
@@ -1964,6 +2194,31 @@
       "summary_ko": ""
     },
     {
+      "id": "43125891",
+      "title": "Long-term curative treatment of recurrent right-sided congestive heart failure after pericardiectomy secondary to epicarditis in a dog and cat with colchicine and prednisolone.",
+      "authors": "Schreiber N, Nolff MC, Meira C, Grest P, Glaus T",
+      "journal": "J Vet Cardiol",
+      "date": "2026 Nov 12",
+      "sortdate": "2026-11-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125891/",
+      "abstract": "A nine-year-old intact male German shepherd and a five-year-old neutered male domestic shorthaired cat were presented with right-sided heart failure secondary to constrictive pericarditis and underwent pericardiectomy. Both had histological findings and intracardiac pressure measurements compatible with constrictive pericarditis. Intraoperatively, the dog and cat epicardia exhibited a greyish, matte discoloration. Postpericardiectomy, right-sided congestive heart failure persisted, secondary to suspected constrictive epicarditis. Medical treatment in the dog was started with colchicine (0.03 mg/kg every 24 h per os) seven days after surgery for three months. In the cat, medical treatment was initiated with prednisolone (starting dose 1 mg/kg every 24 h per os), three days after surgery for three months; torasemide (starting dose 0.125 mg/kg, respectively, 0.75 mg/cat, every 24 h per os) was added one week after surgery for seven weeks. Both animals completely recovered from right-sided heart failure. The dog remained clinically well for two years until euthanasia for pulmonary carcinoma; the cat is still alive and asymptomatic six years after initial presentation. Epicarditis is a rare and dreaded complication of pericarditis in humans and small animals. Anti-inflammatory and antifibrotic medical treatment can lead to long-term cure.",
+      "affiliations": [
+        "Division of Cardiology, Clinic for Small Animal Medicine, Vetsuisse Faculty, University of Zurich, Switzerland. Electronic address: nschreiber@vetclinics.uzh.ch.",
+        "Clinic for Small Animal Surgery, Vetsuisse Faculty, University of Zurich, Switzerland.",
+        "Division of Anaesthesiology, Department of Clinical Diagnostics and Services, Vetsuisse Faculty, University of Zurich, Switzerland.",
+        "Institute of Veterinary Pathology, Vetsuisse Faculty, University of Zurich, Switzerland.",
+        "Division of Cardiology, Clinic for Small Animal Medicine, Vetsuisse Faculty, University of Zurich, Switzerland."
+      ],
+      "keywords": [
+        "Constrictive",
+        "Pericardial disease",
+        "Pericarditis"
+      ],
+      "mesh": [],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
       "id": "43013985",
       "title": "Effect of gabapentin on blood pressure and sedation scores in healthy dogs.",
       "authors": "Leung K, Wood MW",
@@ -2493,6 +2748,35 @@
       ],
       "mesh": [],
       "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43129281",
+      "title": "Modified ultrasound-guided transversus thoracic plane block: cadaveric study and preliminary clinical results in dogs undergoing median sternotomy for thoracic surgery.",
+      "authors": "Pérez BR, Parra Martínez C, Santoro F, Herrera-Linares ME, Palacios Jiménez C, Medina Serra R",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 06",
+      "sortdate": "2026-11-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129281/",
+      "abstract": "OBJECTIVE: To describe a modified ultrasound-guided technique of the approach to the transversus thoracic plane (TTP) block, to evaluate the distribution of the injectate, and to compare the perioperative use of opioids in dogs undergoing median sternotomy between TTP block or traditional opioid-based analgesic approach. ANIMALS AND PROCEDURES: In Phase I, 10 thawed mid-size adult canine cadavers were used for description of the technique and evaluation of injectate spread on computed tomography and anatomical dissection. In Phase II, 20 client-owned, adult canine dogs undergoing median sternotomy were included in this randomized, prospective, assessor-blinded, clinical study. Dogs were randomly assigned to receive a TTP block (TTPB) with bupivacaine 2 mg kg-1; or to the control group (CTRL) without block. Rescue intra- and postoperative analgesia consisted of fentanyl and methadone, respectively. Extra analgesia was provided with fentanyl and/or ketamine infusions when required. Postoperative pain was evaluated using the short form of the Glasgow Composite Measure Pain Scale (CMPS-SF). RESULTS: On preliminary anatomical evaluation, six pairs of intercostal nerves were stained bilaterally in the 10 cadavers. In group TTPB, 0/10 dogs required intra-operative fentanyl infusion, compared to 10/10 dogs in group CTRL, of which 9/10 required ketamine infusion. Post-operative methadone (mg/kg) required was 0.8 (0.2-1) in group TTPB and 1.4 (1.4-1.4) in group CTRL (P &lt; 0.001). A fentanyl infusion was required post-operatively in 6/10 dogs in CTRL group and 0/10 in TTPB group. CONCLUSIONS: The TTP block approach described in this study resulted in consistent injectate distribution within the target fascial plane, with consistent staining of the intercostal nerves in the cadaveric model. In the preliminary clinical phase, its application was associated with reduced perioperative opioid consumption in dogs undergoing median sternotomy compared to a traditional opioid based analgesic approach.",
+      "affiliations": [
+        "Department of Anaesthesia and Analgesia, Southfields Veterinary Specialists, Basildon, United Kingdom.",
+        "Clinical Science Science and Services, The Royal Veterinary College, Hatfield, United Kingdom.",
+        "Department of Anaesthesia and Analgesia, Pride Veterinary Centre, Derby, United Kingdom.",
+        "Anaesthesia and Pain Management, North Downs Specialist Referrals, Bletchingley, United Kingdom."
+      ],
+      "keywords": [
+        "analgesia",
+        "anesthesia",
+        "local anesthetic drugs",
+        "locorregional anesthesia",
+        "opioid",
+        "prospective randomized clinical studies",
+        "systemic analgesia",
+        "thoracotomy"
+      ],
+      "mesh": [],
+      "category": "anesthesia",
       "summary_ko": ""
     },
     {
@@ -3644,6 +3928,32 @@
         "Naphthalenes",
         "Antineoplastic Agents, Hormonal"
       ],
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43130369",
+      "title": "Association of baseline neutrophil-to-lymphocyte ratio with survival in dogs with azotemic chronic kidney disease.",
+      "authors": "Lee JY, Kim JK, Park JH, Hong YJ, Kim SH, Ryu MO, Seo KW",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130369/",
+      "abstract": "BACKGROUND: Neutrophil-to-lymphocyte ratio (NLR), a CBC-derived inflammatory index, is associated with survival in humans with chronic kidney disease (CKD), but its prognostic value in dogs is unknown. HYPOTHESIS/OBJECTIVES: To determine whether baseline NLR is independently associated with shorter survival and stratifies prognosis within International Renal Interest Society (IRIS) stages in dogs with CKD. ANIMALS: Two hundred one client-owned dogs with CKD (IRIS stage 2, n&#xa0;=&#xa0;91; stage 3, n&#xa0;=&#xa0;74; stage 4, n&#xa0;=&#xa0;36) and 30 healthy dogs. MATERIALS AND METHODS: Multicenter retrospective cohort study (2021-2024). Log&#x2082;-transformed NLR was evaluated in Cox proportional hazards models adjusted for IRIS stage, proteinuria, and systemic hypertension. Kaplan-Meier analyses used stage-specific median cutoffs. RESULTS: Median NLR differed across groups (healthy, 2.73; stage 2, 3.72; stage 3, 5.61; stage 4, 6.18; P&#xa0;&lt;&#xa0;.001). Median survival was 601, 179, and 73&#xa0;days for stages 2, 3, and 4. NLR was independently associated with shorter survival (hazard ratio per doubling, 2.07; 95% CI, 1.65-2.61; P&#xa0;&lt;&#xa0;.001). Dogs above the median NLR within each stage had shorter survival (stage 2, 450 vs 789&#xa0;days, P&#xa0;&lt;&#xa0;.001; stage 3, 127 vs 219&#xa0;days, P&#xa0;=&#xa0;.005; stage 4, 45 vs 85&#xa0;days, P&#xa0;=&#xa0;.02). These associations persisted after adjustment for hematocrit, serum phosphorus, or both. CONCLUSIONS AND CLINICAL IMPORTANCE: Baseline NLR was independently associated with survival and stratified prognosis within IRIS stages in dogs with CKD. As a CBC-derived index, NLR may serve as an adjunctive prognostic marker.",
+      "affiliations": [
+        "Laboratory of Veterinary Internal Medicine, Department of Veterinary Clinical Sciences, College of Veterinary Medicine, Seoul National University, Seoul 08826, Republic of Korea.",
+        "Haemaru Referral Animal Hospital, Seongnam-si, 13590, Gyeonggi-do, Republic of Korea.",
+        "Department of Veterinary Internal Medicine, Western Animal Medical Center, Seoul 04101, Republic of Korea."
+      ],
+      "keywords": [
+        "IRIS staging",
+        "chronic kidney disease",
+        "inflammation",
+        "neutrophil-to-lymphocyte ratio",
+        "prognosis",
+        "survival"
+      ],
+      "mesh": [],
       "category": "internal",
       "summary_ko": ""
     },
@@ -5063,8 +5373,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42927903/",
       "abstract": "Cervical nerve roots transmit motor and sensory information and are often affected by neurologic disorders. However, their small size and proximity to surrounding tissues make clear visualization on magnetic resonance imaging (MRI) challenging. In this prospective study, three MRI protocols were compared for visualizing cervical nerve roots in clinically normal dogs. Cervical MRI was performed in five healthy Beagle dogs using three sequences: turbo spin echo with Dixon (TSE+Dixon), dual-echo steady-state with water excitation (DESS+WE), and T2-weighted sampling perfection with application-optimized contrasts using different flip angle evolutions with short tau inversion recovery (T2W-SPACE+STIR). Cervical nerve root visualization was assessed qualitatively using a four-point scoring system and quantitatively using contrast-to-noise ratio (CNR). Both qualitative and quantitative analyses demonstrated sequence-dependent differences in cervical nerve root visualization. DESS+WE yielded the highest nerve root-vessel wall contrast-to-noise ratio and the highest qualitative scores for nerve root visibility and contrast at the nerve root origin in the dorsal plane, as well as for nerve root-vessel wall contrast in both planes. In contrast, TSE+Dixon yielded higher transverse-plane scores for nerve root visibility and contrast at the nerve root origin. Interobserver agreement for qualitative assessment was good across all sequences. These findings suggest that DESS+WE may be particularly useful for dorsal-plane assessment and differentiation of cervical nerve roots from adjacent vessel walls. Sequence selection should be tailored to the imaging plane and diagnostic objective rather than assuming uniform superiority of a single sequence.",
       "affiliations": [
-        "Department of Veterinary Medical Imaging, College of Veterinary Medicine and BK21 FOUR Program, Chonnam National University.",
-        "Animal Medical Institute, Chonnam National University."
+        "Department of Veterinary Medical Imaging, College of Veterinary Medicine and BK21 FOUR Program, Chonnam National University, Gwangju, Republic of Korea.",
+        "Animal Medical Institute, Chonnam National University, Gwangju, Republic of Korea."
       ],
       "keywords": [
         "canine",
@@ -5073,7 +5383,16 @@
         "spinal nerve roots",
         "steady-state sequence"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Spinal Nerve Roots",
+        "Magnetic Resonance Imaging",
+        "Female",
+        "Prospective Studies",
+        "Male",
+        "Cervical Vertebrae"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -6396,9 +6715,9 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42864009/",
       "abstract": "This study evaluated effects of premedication with low-dose medetomidine (MED), butorphanol (BTR), or their combination on intramuscular (IM) alfaxalone (ALFX) anesthesia in cats. Five healthy purpose-bred cats were used in a completely randomized crossover study with a minimum 1-week washout period. Cats received three types of premedication: MED (5 &#xb5;g/kg), BTR (0.3 mg/kg) or their combination via IM injection. After 15 min, anesthesia was induced with low (1.0 mg/kg), medium (2.5 mg/kg) or high (5.0 mg/kg) doses of IM ALFX. Anesthetic depth, tracheal intubation scores, and cardiorespiratory variables were evaluated over 120 min. Dose-dependent anesthetic effects of ALFX were observed across all protocols. Although tracheal intubation was difficult with MED alone, premedication with BTR alone or in combination with MED facilitated successful intubation. Notably, the MED-BTR combination resulted in a significantly greater sedation/anesthetic effect, even with lower doses of ALFX. The MED-BTR combination completely prevented MED-induced emesis. Cardiorespiratory evaluation revealed a decrease in heart rate with MED and MED-BTR premedication, and percutaneous arterial oxygen saturation dropped below 93% temporarily at higher ALFX doses. In summary, premedication combining BTR and low-dose MED facilitates reliable and smooth anesthetic induction with low-dose ALFX (1.0 mg/kg), achieving sufficient anesthetic depth without inducing prolonged or turbulent recovery. However, careful monitoring for bradycardia and hypoxemia is recommended, and its clinical application should be limited to young and healthy cats with sufficient cardiorespiratory reserve.",
       "affiliations": [
-        "Department of Small Animal Clinical Sciences, School of Veterinary Medicine, Rakuno Gakuen University.",
-        "Veterinary Teaching Hospital, Faculty of Veterinary Medicine, Hokkaido University.",
-        "Department of Veterinary Medicine, School of Cooperative Veterinary Medicine, Obihiro University of Agriculture and Veterinary Medicine."
+        "Department of Small Animal Clinical Sciences, School of Veterinary Medicine, Rakuno Gakuen University, Hokkaido, Japan.",
+        "Veterinary Teaching Hospital, Faculty of Veterinary Medicine, Hokkaido University, Hokkaido, Japan.",
+        "Department of Veterinary Medicine, School of Cooperative Veterinary Medicine, Obihiro University of Agriculture and Veterinary Medicine, Hokkaido, Japan."
       ],
       "keywords": [
         "alfaxalone",
@@ -6406,7 +6725,24 @@
         "cat",
         "low-dose medetomidine"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Medetomidine",
+        "Butorphanol",
+        "Pregnanediones",
+        "Cats",
+        "Cross-Over Studies",
+        "Female",
+        "Injections, Intramuscular",
+        "Anesthetics",
+        "Male",
+        "Anesthesia Recovery Period",
+        "Heart Rate",
+        "Analgesics, Opioid",
+        "Hypnotics and Sedatives",
+        "Dose-Response Relationship, Drug",
+        "Premedication"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -8449,11 +8785,11 @@
       "date": "2026 Oct 01",
       "sortdate": "2026-10-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42816321/",
-      "abstract": "Canine cutaneous histiocytoma (CCH) is a benign tumor characterized by spontaneous immune-mediated regression. Although common in young dogs, it also occurs in older animals. This retrospective study evaluated histologic and immunohistochemical features of CCH across age groups, focusing on mitotic count, lymphocytic infiltration grade, major histocompatibility complex II (MHC-II) expression score and pattern, and CD206 expression. Cases were divided using an a priori 4-year cutoff based on reported age distributions. Immunohistochemistry was performed for CD3, MHC-II, and CD206, with MHC-II expression categorized by score and pattern (membranous versus cytoplasmic). Thirty-eight cases were included, and the age range was 0.75-14 years (median, 7 years). MHC-II score differed significantly between age groups (P=0.0118), whereas mitotic count, lymphocytic infiltration grade, CD206 score, and MHC-II pattern did not. Age showed a weak negative correlation with MHC-II score (r=-0.3299, P=0.0431). However, multivariable logistic regression demonstrated that age was not independently associated with the membranous MHC-II pattern after adjustment for lymphocytic infiltration grade (OR=1.20, 95% CI 0.99-1.50). In contrast, higher lymphocytic infiltration was associated with membranous MHC-II expression (OR=9.87, 95% CI 1.96-77.54). These findings suggest that, in this cohort, regression-associated MHC-II localization was more closely related to lymphocytic infiltration grade than to age. In conclusion, CCH in older dogs showed largely comparable histologic and immunophenotypic features to those in younger dogs, although age-related differences in MHC-II expression score should be interpreted cautiously.",
+      "abstract": "Canine cutaneous histiocytoma (CCH) is a benign tumor characterized by spontaneous immune-mediated regression. Although common in young dogs, it also occurs in older animals. This retrospective study evaluated histologic and immunohistochemical features of CCH across age groups, focusing on mitotic count, lymphocytic infiltration grade, major histocompatibility complex II (MHC-II) expression score and pattern, and CD206 expression. Cases were divided using an a priori 4-year cutoff based on reported age distributions. Immunohistochemistry was performed for CD3, MHC-II, and CD206, with MHC-II expression categorized by score and pattern (membranous versus cytoplasmic). Thirty-eight cases were included, and the age range was 0.75-14 years (median, 7 years). MHC-II score differed significantly between age groups (P=0.0118), whereas mitotic count, lymphocytic infiltration grade, CD206 score, and MHC-II pattern did not. Age showed a weak negative correlation with MHC-II score (r= -0.3299, P=0.0431). However, multivariable logistic regression demonstrated that age was not independently associated with the membranous MHC-II pattern after adjustment for lymphocytic infiltration grade (OR=1.20, 95% CI 0.99-1.50). In contrast, higher lymphocytic infiltration was associated with membranous MHC-II expression (OR=9.87, 95% CI 1.96-77.54). These findings suggest that, in this cohort, regression-associated MHC-II localization was more closely related to lymphocytic infiltration grade than to age. In conclusion, CCH in older dogs showed largely comparable histologic and immunophenotypic features to those in younger dogs, although age-related differences in MHC-II expression score should be interpreted cautiously.",
       "affiliations": [
-        "College of Veterinary Medicine, National Pingtung University of Science and Technology.",
-        "Research Center of Animal Biologics, National Pingtung University of Science and Technology.",
-        "Graduate Institute of Molecular and Comparative Pathobiology, School of Veterinary Medicine, National Taiwan University."
+        "College of Veterinary Medicine, National Pingtung University of Science and Technology, Pingtung County, Taiwan.",
+        "Research Center of Animal Biologics, National Pingtung University of Science and Technology, Pingtung, Taiwan.",
+        "Graduate Institute of Molecular and Comparative Pathobiology, School of Veterinary Medicine, National Taiwan University, Taipei, Taiwan."
       ],
       "keywords": [
         "age",
@@ -8462,7 +8798,20 @@
         "major histocompatibility complex class II",
         "tumor regression"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Retrospective Studies",
+        "Dog Diseases",
+        "Female",
+        "Male",
+        "Skin Neoplasms",
+        "Immunophenotyping",
+        "Age Factors",
+        "Histiocytoma, Benign Fibrous",
+        "Immunohistochemistry",
+        "Histocompatibility Antigens Class II"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -9760,15 +10109,15 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42778365/",
       "abstract": "Advances in veterinary medicine have prolonged the lifespan of companion animals. As a result, the burden of neoplastic diseases has increased. While targeted anticancer drugs are widely used in human oncology, their clinical translation to companion animals remains limited. Therefore, a systematic framework for prioritizing candidate drugs before in vitro or in vivo testing would be a valuable strategy in veterinary medicine. In the present study, we evaluated the cross-species binding potential of FDA-approved targeted anticancer drugs to canine and feline target proteins. Protein sequence analysis revealed high conservation of drug-binding domains between human, dog, and cat target proteins, with average sequence identities of 97.09% in dogs and 99.12% in cats compared with their human counterparts. Computational docking simulations were performed to evaluate the docking scores between selected drugs and their corresponding target proteins in dog and cat. Most selected drug-target complexes exhibited docking scores comparable to those observed for human targets, and cross-species docking-score correlations were high in both dogs (0.988) and cats (0.996). These findings support the use of docking-based prescreening as a rapid candidate-selection strategy prior to in vitro validation in veterinary medicine.",
       "affiliations": [
-        "Division of Biomedical Technology, DGIST.",
-        "Core Protein Resources Center, DGIST.",
-        "Department of Veterinary Pathology, College of Veterinary Medicine, Kyungpook National University.",
-        "Division of Animal Bioscience and Integrated Biotechnology, Gyeongsang National University.",
-        "J INTS BIO Inc.",
-        "Division of Animal Science, Gyeongsang National University.",
-        "Institute of Agriculture and Life Science (IALS), Gyeongsang National University.",
-        "College of Veterinary Medicine, Kyungpook National University.",
-        "Department of Companion Animal Industry, College of Health Science, Honam University."
+        "Division of Biomedical Technology, DGIST, Daegu, Republic of Korea.",
+        "Core Protein Resources Center, DGIST, Daegu, Republic of Korea.",
+        "Department of Veterinary Pathology, College of Veterinary Medicine, Kyungpook National University, Daegu, Republic of Korea.",
+        "Division of Animal Bioscience and Integrated Biotechnology, Gyeongsang National University, Jinju, Republic of Korea.",
+        "J INTS BIO Inc., Seoul, Republic of Korea.",
+        "Division of Animal Science, Gyeongsang National University, Jinju, Republic of Korea.",
+        "Institute of Agriculture and Life Science (IALS), Gyeongsang National University, Jinju, Republic of Korea.",
+        "College of Veterinary Medicine, Kyungpook National University, Daegu, Republic of Korea.",
+        "Department of Companion Animal Industry, College of Health Science, Honam University, Gwangju, Republic of Korea."
       ],
       "keywords": [
         "comparative oncology",
@@ -9777,7 +10126,19 @@
         "drug repositioning",
         "veterinary oncology"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Cats",
+        "Antineoplastic Agents",
+        "Molecular Docking Simulation",
+        "Cat Diseases",
+        "Dog Diseases",
+        "Humans",
+        "Species Specificity",
+        "Amino Acid Sequence",
+        "Neoplasms"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -9791,7 +10152,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42778364/",
       "abstract": "Cats with acute kidney injury (AKI) have a high mortality rate and are at risk of progression to chronic kidney disease (CKD). Fibroblast growth factor-23 (FGF-23) and magnesium, which are involved in mineral homeostasis and AKI outcomes, may contribute to this progression. This study aimed to evaluate serum FGF-23 and magnesium concentrations at diagnosis in cats with AKI and to investigate their associations with clinical outcomes. This retrospective study included client-owned cats with AKI. Serum FGF-23 and magnesium concentrations were measured at diagnosis, and their associations with AKI outcomes were analyzed. Forty-five cats were enrolled. Serum FGF-23 (P=0.01) and magnesium (P=0.01) concentrations were elevated. Serum FGF-23 tended to increase with prior CKD severity, although differences among CKD groups were not significant (P=0.10). Serum FGF-23 was significantly associated with treatment duration (P=0.008) and changes in serum creatinine during hospitalization (P=0.003), independent of prior CKD status and serum creatinine at diagnosis. A 10-fold increase in FGF-23 was associated with an approximately 47% decrease in the hazard of reaching the lowest serum creatinine concentration. Magnesium was not significantly associated with these outcomes. Measurement of serum FGF-23 at the time of AKI diagnosis may help predict hospitalization duration and renal function decline. Although the role of serum magnesium in the pathophysiology of AKI could not be clearly determined, further investigation of its relationship with FGF-23 may contribute to the development of novel therapeutic strategies.",
       "affiliations": [
-        "Laboratory of Veterinary Internal Medicine &#x2161;, Nippon Veterinary and Life Science University."
+        "Laboratory of Veterinary Internal Medicine II, Nippon Veterinary and Life Science University, Tokyo, Japan."
       ],
       "keywords": [
         "acute kidney injury",
@@ -9800,7 +10161,20 @@
         "fibroblast growth factor-23",
         "magnesium"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Magnesium",
+        "Fibroblast Growth Factors",
+        "Fibroblast Growth Factor-23",
+        "Acute Kidney Injury",
+        "Cat Diseases",
+        "Female",
+        "Male",
+        "Retrospective Studies",
+        "Creatinine",
+        "Renal Insufficiency, Chronic"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -10101,8 +10475,8 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/42778368/",
       "abstract": "Canine large-cell alimentary lymphoma (LCAL) responds poorly to chemotherapy and carries a poor prognosis. We investigated the antitumor effects of oxibendazole (OBZ), a benzimidazole anthelmintic identified by drug screening, in three canine LCAL cell lines. OBZ reduced cell viability in a dose-dependent manner, with half-maximal inhibitory concentration values of 0.08-0.16 &#x3bc;M. Cell cycle analysis showed increased G2/M and sub-G1 fractions, whereas an annexin V/propidium iodide assay demonstrated increased early and late apoptotic cells. Western blotting demonstrated caspase-3 cleavage following OBZ treatment. These findings indicate that OBZ exerts antitumor effects against canine LCAL cells by inducing G2/M cell cycle arrest and caspase-dependent apoptosis and suggest that OBZ may be a candidate for drug repurposing in canine LCAL.",
       "affiliations": [
-        "Laboratory of Small Animal Internal Medicine 1, School of Veterinary Medicine, Kitasato University.",
-        "Laboratory of Small Animal Clinical Medicine, Graduate School of Veterinary Science, Osaka Metropolitan University."
+        "Laboratory of Small Animal Internal Medicine 1, School of Veterinary Medicine, Kitasato University, Aomori, Japan.",
+        "Laboratory of Small Animal Clinical Medicine, Graduate School of Veterinary Science, Osaka Metropolitan University, Osaka, Japan."
       ],
       "keywords": [
         "alimentary lymphoma",
@@ -10111,7 +10485,19 @@
         "drug repurposing",
         "oxibendazole"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Apoptosis",
+        "Dog Diseases",
+        "Benzimidazoles",
+        "Cell Cycle Checkpoints",
+        "Cell Line, Tumor",
+        "Lymphoma",
+        "Cell Survival",
+        "Antineoplastic Agents",
+        "Anthelmintics"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -11453,6 +11839,44 @@
       "summary_ko": ""
     },
     {
+      "id": "43127486",
+      "title": "Epidemiology and temporal trends of gastrointestinal parasites and vector-borne pathogens in golden retriever dogs: an eight-year cohort study.",
+      "authors": "Idris I, Awosile B, Oladoye M, Adekoya O, Mori HR, Akinkuotu O",
+      "journal": "BMC Vet Res",
+      "date": "2026 Sep 14",
+      "sortdate": "2026-09-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127486/",
+      "abstract": "BACKGROUND: Longitudinal studies evaluating gastrointestinal parasites and vector-borne pathogens in companion dogs are relatively uncommon despite their importance for animal health, veterinary public health, and One Health surveillance. This study investigated the cumulative occurrence, incidence rates, and temporal trends of gastrointestinal parasites and vector-borne pathogens among Golden Retrievers enrolled in the Golden Retriever Lifetime Study (GRLS). METHODS: A retrospective longitudinal analysis was conducted using publicly available GRLS data collected across eight annual study years (study years 0-7). Following data cleaning and consolidation of duplicate dog-year observations, the final analytical dataset comprised 24,352 unique dog-year observations from 3,044 dogs. Cumulative occurrence and incidence rates per 1,000 dog-years at risk were estimated. Temporal trends were assessed using Mann-Kendall trend tests and Sen's slope estimation. Logistic regression and generalized estimating equation (GEE) models were performed as complementary analyses. RESULTS: Giardia demonstrated the highest cumulative occurrence (9.10%), followed by roundworms (8.21%), coccidia (5.45%), and Lyme disease (4.73%). Lyme disease exhibited the highest incidence rate (4.22 cases per 1,000 dog-years), followed by Giardia (3.31), Anaplasma spp. (3.09), and hookworms (2.97). Significant increasing temporal trends were identified for Giardia, roundworms, Lyme disease, Anaplasma spp. coccidia, hookworms, Ehrlichia. spp., Eimeria, Rocky Mountain spotted fever (RMSF), tapeworms, whipworms, and leptospirosis (all p&#x2009;&lt;&#x2009;0.05). Sensitivity analyses yielded findings consistent with the primary analyses. CONCLUSIONS: Multiple pathogens showed increasing detection frequencies during the follow-up period; however, we cannot attribute these increases to genuine epidemiological changes versus aging cohort effects, testing practice changes, or other unmeasured factors. These findings highlight the need for multivariate analyses incorporating demographic and environmental covariates to clarify mechanism.",
+      "affiliations": [
+        "School of Veterinary Medicine, Texas Tech University, Amarillo, TX, USA.",
+        "School of Veterinary Medicine, Texas Tech University, Amarillo, TX, USA. olufemi.akinkuotu@ttu.edu."
+      ],
+      "keywords": [
+        "Canine epidemiology",
+        "Cumulative occurrence",
+        "Gastrointestinal parasites",
+        "Incidence",
+        "Longitudinal cohort study",
+        "Vector-borne pathogens"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Retrospective Studies",
+        "Longitudinal Studies",
+        "Female",
+        "Male",
+        "Incidence",
+        "Vector Borne Diseases",
+        "Gastrointestinal Diseases",
+        "Intestinal Diseases, Parasitic",
+        "Cohort Studies"
+      ],
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
       "id": "42732994",
       "title": "Comparative Phenotypic and Molecular Characterisation of Feline Oral Squamous Cell Carcinoma Cell Lines Reveals Marked Biological Heterogeneity.",
       "authors": "Tanveer Q, Pang LY, Farquharson C, Bergkvist GT",
@@ -11559,6 +11983,81 @@
       ],
       "mesh": [],
       "category": "surgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43127589",
+      "title": "Polycythemia vera with unusual complications in a cat.",
+      "authors": "Jang YT, Cho KY, Cha HW, Kim M, Jeon G, Jeong MB, Kim HJ",
+      "journal": "BMC Vet Res",
+      "date": "2026 Sep 12",
+      "sortdate": "2026-09-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127589/",
+      "abstract": "BACKGROUND: Polycythemia vera (PV) is an uncommon hematologic disorder in cats that typically manifests as erythrocytosis. Cases with concurrent increases in other cell lines such as leukocytes are rarely reported, and vascular complications other than neurologic abnormalities have not been well described. To the best of the authors' knowledge, this is the first report to document ocular and auricular vascular involvement in a cat with PV. CASE PRESENTATION: A 7-year-old neutered male domestic shorthair cat presented with hematemesis, diarrhea, and episcleral congestion with elevated intraocular pressure (IOP). A complete blood count revealed marked erythrocytosis with leukocytosis. After excluding relative and secondary causes through thorough diagnostic evaluation, PV and glaucoma were diagnosed. Two sequential phlebotomies were performed, and hydroxyurea (15&#xa0;mg/kg PO BID; Hydrine cap., Korea United Pharm, Sejong, Korea) therapy was initiated. The gastrointestinal signs subsequently resolved, and the IOP stabilized with concurrent topical antiglaucoma treatment. A right-sided aural hematoma developed approximately seven months after treatment initiation. As there was no evidence of underlying dermatologic disease or trauma, the lesion was considered a vascular complication related to blood hyperviscosity and endothelial dysfunction; this condition resolved after several drainage procedures and adjustment of the hydroxyurea dosage. Dosage adjustments based on serial hematologic monitoring led to stabilization of the patient's red and white blood cell counts, and the cat remains clinically stable on hydroxyurea with no adverse drug reactions. CONCLUSIONS: This case report describes feline PV presenting with atypical manifestations including hematemesis and ocular and auricular vascular involvement. The findings highlight that feline PV may be associated with diverse complications other than neurologic abnormalities and underscore the importance of careful hematologic monitoring during cytoreductive therapy.",
+      "affiliations": [
+        "Department of Veterinary Internal Medicine, College of Veterinary Medicine, Chonnam National University, 77 Yongbong-ro, Buk-gu, Gwangju, 61186, South Korea.",
+        "BK 21 project team, College of Veterinary Medicine, Chonnam National University, 77 Yongbong-ro, Buk-gu, Gwangju, 61186, South Korea.",
+        "Department of Veterinary Ophthalmology, College of Veterinary Medicine, Chonnam National University, 77 Yongbong-ro, Buk-gu, Gwangju, 61186, South Korea.",
+        "Department of Veterinary Ophthalmology, College of Veterinary Medicine, Chonnam National University, 77 Yongbong-ro, Buk-gu, Gwangju, 61186, South Korea. mbjeong@jnu.ac.kr.",
+        "Department of Veterinary Internal Medicine, College of Veterinary Medicine, Chonnam National University, 77 Yongbong-ro, Buk-gu, Gwangju, 61186, South Korea. kimhj614@jnu.ac.kr.",
+        "BK 21 project team, College of Veterinary Medicine, Chonnam National University, 77 Yongbong-ro, Buk-gu, Gwangju, 61186, South Korea. kimhj614@jnu.ac.kr."
+      ],
+      "keywords": [
+        "Cat",
+        "Complications",
+        "Erythrocytosis",
+        "Hydroxyurea",
+        "Polycythemia vera"
+      ],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Male",
+        "Cat Diseases",
+        "Polycythemia Vera",
+        "Hydroxyurea",
+        "Hematoma"
+      ],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43127455",
+      "title": "SD-OCT diagnosis of optic nerve head drusen and pseudopapilledema associated with advanced chorioretinopathy in a dog: case report.",
+      "authors": "Zwolska J, Teodorowska W, Kuduk B, Padjasek M, Balicki I",
+      "journal": "BMC Vet Res",
+      "date": "2026 Sep 12",
+      "sortdate": "2026-09-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127455/",
+      "abstract": "BACKGROUND: Unilateral pseudopapilledema and optic nerve head drusen (ONHD) are uncommon findings in dogs and can closely mimic true optic disc edema, which may lead to diagnostic uncertainty and ineffective anti-inflammatory treatment. Spectral-domain optical coherence tomography (SD-OCT) has emerged as a valuable tool for differentiating pseudopapilledema from papilledema by enabling detailed in vivo assessment of the optic nerve head. This case report presents a young mixed-breed dog with suspected retinal detachment and apparent optic disc swelling, in which SD-OCT supported the diagnosis of unilateral pseudopapilledema/ONHD, with advanced chorioretinopathy documented as an additional, case-specific finding. Two complete ophthalmic examinations were performed 10 months apart, including funduscopy and spectral-domain optical coherence tomography (SD-OCT). In addition, electroretinography (ERG) was performed twice, 14 months apart, while ultrasonography (USG) and magnetic resonance imaging (MRI) were each conducted once. RESULTS: Funduscopic evaluation revealed multiple chorioretinal lesions and optic disc elevation with blurred margins. SD-OCT identified hyperreflective drusen within the optic nerve head (ONHD), peripapillary hyperreflective ovoid mass-like structures (PHOMS), and localized retinal thinning. SD-OCT based morphometric analysis revealed retinal thinning, while ERG demonstrated photoreceptor dysfunction. Ocular B-scan ultrasonography demonstrated a well-defined hyperechoic lesion within the optic nerve head of the left eye, consistent with optic nerve head drusen, with no analogous findings in the right eye. MRI showed no evidence of disturbed cerebrospinal fluid flow, and no inflammatory or structural abnormalities were detected within the brain or optic nerves. CONCLUSION: This is the first canine case in which ONHD was primarily detected and characterized using SD-OCT. The modality enabled precise, non-invasive longitudinal monitoring of structural and morphometric retinal changes, allowed differentiation of ONHD from true optic disc edema and other optic neuropathies. SD-OCT represents a valuable tool for veterinary ophthalmology, particularly in cases of unexplained optic disc elevation.",
+      "affiliations": [
+        "Department and Clinic of Animal Surgery, Faculty of Veterinary Medicine, University of Life Sciences in Lublin, Lublin, Poland.",
+        "Klinika Teodorowscy, Miko&#x142;&#xf3;w, Poland.",
+        "Department and Clinic of Animal Surgery, Faculty of Veterinary Medicine, University of Life Sciences in Lublin, Lublin, Poland. kuduk.basia@gmail.com.",
+        "Przychodnia Weterynaryjna ToTu, Sosnowiec, Poland.",
+        "International Institute of Translational Medicine (MIMT), Malin, Wisznia Ma&#x142;a, Poland."
+      ],
+      "keywords": [
+        "Chorioretinopathy",
+        "Dog",
+        "Optic nerve head drusen",
+        "Pseudopapilledema",
+        "SD-OCT"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Papilledema",
+        "Eye Diseases, Hereditary",
+        "Optic Disk Drusen",
+        "Tomography, Optical Coherence",
+        "Female",
+        "Male",
+        "Electroretinography",
+        "Optic Nerve Diseases"
+      ],
+      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
@@ -21548,7 +22047,16 @@
         "Centre for Public Health and Zoonoses, University of Guelph, Guelph, Ontario, Canada."
       ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Sarcoma",
+        "Cat Diseases",
+        "Incidence",
+        "Injection Site Reaction",
+        "Vaccination",
+        "Vaccines"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -23140,7 +23648,19 @@
         "Small Animal Cardiology Service, Small Animal Teaching Hospital, University of Liverpool, Leahurst Campus, Neston, UK."
       ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Pericardiocentesis",
+        "Dog Diseases",
+        "Female",
+        "Male",
+        "Thoracostomy",
+        "Thoracentesis",
+        "Catheters",
+        "Equipment Failure",
+        "Drainage"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -23159,7 +23679,17 @@
         "Department of Small Animal Clinical Sciences, College of Veterinary Medicine, University of Florida, Gainesville, Florida, USA."
       ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Surveys and Questionnaires",
+        "Cross-Sectional Studies",
+        "Anesthesia",
+        "Mitral Valve Insufficiency",
+        "Humans",
+        "Veterinarians"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -23931,7 +24461,17 @@
         "Department of Veterinary Medicine, Faculty of Veterinary Science, Chulalongkorn University, Bangkok, Thailand."
       ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Cardiomyopathy, Hypertrophic",
+        "Cat Diseases",
+        "Echocardiography",
+        "Female",
+        "Retrospective Studies",
+        "Male",
+        "Heart Ventricles"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
