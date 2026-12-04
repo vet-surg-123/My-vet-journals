@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 21:44 UTC",
+  "updated": "2026-12-04 01:23 UTC",
   "total": 12432,
   "categories": {
     "neurooncology": "신경종양",
@@ -8222,18 +8222,18 @@
         "Redundant nerve roots"
       ],
       "mesh": [
-        "Animals",
-        "Dogs",
-        "Dog Diseases",
         "Magnetic Resonance Imaging",
         "Cauda Equina",
         "Spinal Stenosis",
-        "Female",
+        "Dog Diseases",
         "Retrospective Studies",
-        "Case-Control Studies",
-        "Male",
         "Lumbosacral Region",
-        "Spinal Nerve Roots"
+        "Lumbar Vertebrae",
+        "Sacrum",
+        "Male",
+        "Female",
+        "Animals",
+        "Dogs"
       ],
       "category": "neurosurgery",
       "summary_ko": ""
