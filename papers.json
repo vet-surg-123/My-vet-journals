@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04 01:23 UTC",
-  "total": 12432,
+  "updated": "2026-12-04 11:13 UTC",
+  "total": 12433,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -1155,17 +1155,17 @@
       ],
       "mesh": [
         "Animals",
-        "Indocyanine Green",
         "Dogs",
         "Female",
-        "Pilot Projects",
-        "Prospective Studies",
-        "Liver",
-        "Cholangiography",
-        "Ovariectomy",
-        "Dose-Response Relationship, Drug",
         "Biliary Tract",
-        "Laparoscopy"
+        "Cholangiography",
+        "Dose-Response Relationship, Drug",
+        "Indocyanine Green",
+        "Laparoscopy",
+        "Liver",
+        "Ovariectomy",
+        "Pilot Projects",
+        "Prospective Studies"
       ],
       "category": "imaging",
       "summary_ko": ""
@@ -2383,6 +2383,31 @@
       ],
       "mesh": [],
       "category": "surgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43131663",
+      "title": "Canine hindlimb function and perfusion following femoral arterial ligation versus repair for transcatheter patent ductus arteriosus occlusion.",
+      "authors": "Bowden S, Pierce KV, Keene B, Love KR, Yang C, Valentino A, Mondino A, Olby N",
+      "journal": "J Vet Cardiol",
+      "date": "2026 Nov 11",
+      "sortdate": "2026-11-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131663/",
+      "abstract": "INTRODUCTION/OBJECTIVES: Transarterial device occlusion is the treatment of choice for patent ductus arteriosus in dogs. Following occlusion, femoral artery ligation is common and apparently well tolerated; however, there are no published functional and perfusion data comparing ligation and repair. This study evaluated whether femoral artery repair improved hindlimb perfusion and function when compared to ligation. ANIMALS, MATERIALS, AND METHODS: Eleven client-owned dogs (&gt;5 kg) underwent transcatheter device occlusion of left-to-right shunting patent ductus arteriosus. The femoral artery was repaired in five and ligated in six dogs. Orthopedic examination, static posturography, thigh girth measurement, creatine kinase, infrared thermography, and vascular ultrasound were performed before (T0), at 1 (T1), 10-14 (T2), and 90 (T3) days postprocedure. RESULTS: Blood flow to the distal limb was significantly more prevalent in repaired compared to ligated limbs as assessed by vascular ultrasound at T1 and T2 (P=0.023; P=0.023), but not at T3 (P=1.00). In the ligation group, femoral artery flow returned in all dogs (6/6), and a palpable pulse was present in half of the dogs at T3. In both groups, right hindlimb weight distribution was impaired at T3 compared to T0. No other clinically significant differences were found between groups. STUDY LIMITATIONS: External factors (anesthetics and intravenous catheters) were not standardized, and sample size was small. CONCLUSIONS: At 90 days after the intervention, no appreciable differences in hindlimb perfusion or function were found between dogs in whom the femoral artery was ligated versus repaired after undergoing transarterial patent ductus arteriosus occlusion.",
+      "affiliations": [
+        "North Carolina State University, College of Veterinary Medicine, Department of Clinical Sciences, 1052 William Moore Dr, Raleigh, NC 27606, USA.",
+        "North Carolina State University, College of Veterinary Medicine, Department of Clinical Sciences, 1052 William Moore Dr, Raleigh, NC 27606, USA. Electronic address: kvpierce@ncsu.edu.",
+        "Quantitative Consulting and Collaboration, Athens, GA, USA.",
+        "Universit&#xe9; de Montr&#xe9;al, Facult&#xe9; de m&#xe9;decine v&#xe9;t&#xe9;rinaire, D&#xe9;partement de sciences cliniques, 3200 Rue Sicotte, Saint-Hyacinthe, QC J2S 2M2, Canada."
+      ],
+      "keywords": [
+        "Canine",
+        "Hemostasis",
+        "Vascular",
+        "Vascular repair"
+      ],
+      "mesh": [],
+      "category": "orthopedics",
       "summary_ko": ""
     },
     {
