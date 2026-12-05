@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04 11:13 UTC",
-  "total": 12433,
+  "updated": "2026-12-05 03:51 UTC",
+  "total": 12435,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -1085,6 +1085,36 @@
       "summary_ko": ""
     },
     {
+      "id": "43134999",
+      "title": "Deep learning-based automated Nottingham histological grading of canine invasive mammary carcinoma with a preliminary cross-species exploration on feline mammary carcinoma.",
+      "authors": "Guo Y, Zhu J, Wei T, Wang J, Li B, Feng Y, Zhang H",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 19",
+      "sortdate": "2026-11-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134999/",
+      "abstract": "The Nottingham histological grading system (NHGS) for canine invasive mammary carcinoma relies on visual assessment, and inter-observer agreement remains below the accepted threshold for reliability, being lowest for nuclear pleomorphism (NP). We developed a deep learning system that scores all three NHGS components (tubule formation, TF; mitotic count, MC; and NP) on whole-slide images (WSIs) of confirmed canine invasive mammary carcinoma, with each score derived from a quantitative measurement rather than subjective assessment. A transformer-based segmentation network first delineates the mammary hyperplasia region on each WSI and produces a binary mask, which serves as a common spatial constraint for all three scoring modules. For TF, the glandular ratio (GR), defined as the proportion of tubule-structure pixels within the masked region, is computed at pixel level and replaces the pathologist's visual estimate of tubule proportion. For MC, mitotic figures are detected on image patches cropped from the masked region, and a greedy algorithm then selects the 10 densest non-overlapping high-power fields, thereby avoiding subjective selection of the counting area. For NP, a binary classifier detects patches containing nuclei fulfilling the score-3 morphological criteria, and the slide-level NP score is assigned from the proportion of positive patches, with the decision threshold calibrated on the validation set. The system was evaluated on 29 independent canine WSIs against the consensus of two senior veterinary pathologists. Seven feline mammary carcinoma WSIs, none of which were used in training and validation, were included as a preliminary cross-species exploration. Overall grading accuracy was 93.1% and the Gwet's AC1 was 0.919. Per-component agreement was 82.8% (TF), 86.2% (MC), and 72.4% (NP); given the markedly skewed score distributions, Gwet's AC1 was also calculated (0.771, 0.838, and 0.649). On the feline slides, overall accuracy reached 85.7%, with a bias pattern consistent with that observed in canine slides. This study was a feasibility investigation. The system generated NHGS grades without manual intervention, and the feline tissue results suggest that this method may be transferable to other companion animal species.",
+      "affiliations": [
+        "College of Food and Drugs, Luoyang Polytechnic, Luoyang, China.",
+        "Animal Diseases and Public Health Engineering Research Center of Henan Province, Luoyang, China.",
+        "Luoyang Key Laboratory of Diagnosis and Immunoprophylaxis of Animal Viral Diseases, Luoyang, China.",
+        "The Geographical Indication Medicines and Life Health Engineering Research Center of Henan Province, Luoyang, China.",
+        "School of Animal Husbandry and Veterinary Medicine, Jiangsu Vocational College of Agriculture and Forestry, Jurong, China.",
+        "Zhengzhou Ruipai Chongtianfu Pet Hospital Co., Ltd., Zhengzhou, China."
+      ],
+      "keywords": [
+        "Nottingham histological grading",
+        "assisted diagnosis",
+        "canine invasive mammary carcinoma",
+        "cross-species generalizability",
+        "deep learning",
+        "veterinary oncology",
+        "whole-slide image"
+      ],
+      "mesh": [],
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
       "id": "43049541",
       "title": "A virtual reality-based test for assessing laparoscopic canine ovariectomy competency: A validity study.",
       "authors": "Redander J, Brunius Enlund K, Ström L, Höglund O, Bjerrum F",
@@ -1677,9 +1707,9 @@
         "Dogs",
         "Female",
         "Male",
+        "Prospective Studies",
         "Reproducibility of Results",
-        "Sensory Thresholds",
-        "Prospective Studies"
+        "Sensory Thresholds"
       ],
       "category": "anatomy",
       "summary_ko": ""
@@ -2572,18 +2602,19 @@
       "mesh": [
         "Animals",
         "Dogs",
-        "Dermatitis, Atopic",
-        "Dog Diseases",
-        "Methotrexate",
-        "Cyclosporine",
         "Female",
         "Male",
+        "Administration, Oral",
+        "Cyclosporine",
+        "Dermatitis, Atopic",
+        "Dermatologic Agents",
+        "Dog Diseases",
         "Double-Blind Method",
         "Immunosuppressive Agents",
-        "Administration, Oral",
-        "Dermatologic Agents",
+        "Injections, Subcutaneous",
+        "Methotrexate",
         "Treatment Outcome",
-        "Injections, Subcutaneous"
+        "Equivalence Trials as Topic"
       ],
       "category": "internal",
       "summary_ko": ""
@@ -3980,6 +4011,33 @@
       ],
       "mesh": [],
       "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43138488",
+      "title": "Detection of low-abundance urinary BRAF V588E mutation for early identification of subclinical urothelial carcinoma in dogs.",
+      "authors": "Breen M, Thomas R, Harris T, Seiler GS, Nelson NC, Vaden SL",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138488/",
+      "abstract": "BACKGROUND: Due to overlap between the clinical presentations of urothelial carcinoma (UC) in dogs and more common lower urinary tract disorders, diagnosis of UC can be delayed until tumors have reached an advanced or invasive stage. HYPOTHESIS/OBJECTIVES: To investigate the efficacy of identifying a low-abundance (&lt;10%) BRAF V588E mutation in free catch urine as a non-invasive indicator of early, subclinical UC in dogs. ANIMALS: Free-catch urine samples from 956 healthy household dogs were submitted from which 30 dogs were enrolled. METHODS: In this prospective study, urine specimens from 956 dogs were screened for the presence of a low-abundance of BRAF V588E mutation and enrolled dogs were monitored for up to 27&#xa0;months to track clinical progression and assess additional molecular copy number signatures of UC. RESULTS: A low-abundance BRAF V588E mutation was detected in urine from 30 dogs, of which 29 (97%) progressed to a clinical diagnosis of UC within 24&#xa0;months. The remaining dog did not develop clinically evident UC within 27&#xa0;months and was subsequently lost to follow-up. Molecular detection identified the presence of UC several months (mean 7.8, median 4) before clinical signs or conventional diagnostic evidence were apparent. CONCLUSIONS AND CLINICAL IMPORTANCE: BRAF V588E mutation testing of free-catch urine is an effective method for detecting early-stage UC in dogs with subclinical disease. Implementation of this molecular diagnostic offers the potential to extend the window for medical intervention, potentially improving the quality and duration of life for affected dogs.",
+      "affiliations": [
+        "Department of Molecular Biomedical Sciences, North Carolina State University, Raleigh, NC 27607, United States.",
+        "Comparative Medicine Institute, North Carolina State University, Raleigh, NC 27607, United States.",
+        "Center for Human Health and the Environment, North Carolina State University, Raleigh, NC 27695, United States.",
+        "Department of Clinical Sciences, North Carolina State University, Raleigh, NC 27607, United States."
+      ],
+      "keywords": [
+        "BRAF V588E",
+        "biomarker",
+        "canine",
+        "early detection",
+        "liquid biopsy",
+        "urothelial carcinoma"
+      ],
+      "mesh": [],
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -6535,13 +6593,14 @@
       "mesh": [
         "Animals",
         "Dogs",
-        "Bupivacaine",
         "Female",
-        "Anesthetics, Local",
         "Male",
-        "Dog Diseases",
         "Anesthesia, Local",
-        "Postoperative Pain"
+        "Anesthetics, Local",
+        "Bupivacaine",
+        "Dog Diseases",
+        "Postoperative Pain",
+        "Saxitoxin"
       ],
       "category": "anesthesia",
       "summary_ko": ""
@@ -12073,13 +12132,11 @@
         "Animals",
         "Dogs",
         "Dog Diseases",
-        "Papilledema",
+        "Electroretinography",
         "Eye Diseases, Hereditary",
         "Optic Disk Drusen",
+        "Papilledema",
         "Tomography, Optical Coherence",
-        "Female",
-        "Male",
-        "Electroretinography",
         "Optic Nerve Diseases"
       ],
       "category": "neurosurgery",
@@ -17817,17 +17874,17 @@
       ],
       "mesh": [
         "Animals",
-        "Dexmedetomidine",
         "Dogs",
-        "Behavior, Animal",
-        "Cross-Over Studies",
-        "Hypnotics and Sedatives",
         "Female",
         "Male",
-        "Attention",
         "Aggression",
+        "Attention",
+        "Behavior, Animal",
+        "Cross-Over Studies",
+        "Dexmedetomidine",
+        "Eye Movements",
         "Facial Expression",
-        "Eye Movements"
+        "Hypnotics and Sedatives"
       ],
       "category": "anesthesia",
       "summary_ko": ""
