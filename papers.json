@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05 03:51 UTC",
-  "total": 12435,
+  "updated": "2026-12-05 08:14 UTC",
+  "total": 12437,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,26 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43139350",
+      "title": "Short- and Long-Term Complications Between Unilateral and Single-Session Bilateral Surgery for Humeral Intracondylar Fissure in 90 Dogs.",
+      "authors": "Kamieniarz K, John SK, Sprocatti M, Chitty J, Malkani RDA, Erwood MF, Miraldo D",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Dec 04",
+      "sortdate": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139350/",
+      "abstract": "OBJECTIVE: To describe and discuss complications of unilateral versus single-session bilateral transcondylar screw (TS) placement for treatment of humeral intracondylar fissure (HIF) in a cohort of dogs. STUDY DESIGN: Retrospective multi-center study of dogs that underwent TS placement for treatment of HIF between 2018 and 2024. Dogs were divided in two groups if they had unilateral TS (UTS) or single-session bilateral TS (BSSTS). Complications were divided into short-term if they occurred within 90 days postoperatively, or long-term if they occurred afterward. Owners were contacted long-term with the Liverpool Osteoarthritis in Dogs (LOAD) questionnaire. Statistical analysis assessed the risk factors associated with complications. Chi-squared tests were performed to determine the significance of findings between both groups. RESULTS: Ninety dogs were included (61 in UTS and 29 in BSSTS). Short-term, 27/63 elbows in UTS had complications, with 11/63 minor and 16/63 major. In the BSSTS group, a total of 14/29 dogs had complications, with 4/29 minor and 10/29 major. For long-term complications, in the BSSTS group, six dogs required revision surgery compared with three dogs in the UTS group. CONCLUSION: Bilateral single-session TS surgeries were associated with a higher risk of revision surgery due to implant failure.",
+      "affiliations": [
+        "Southern Counties Veterinary Specialists, Department of Surgery, United Kingdom, Ringwood.",
+        "East Neuk Veterinary Clinic, Department of Surgery, Scotland, United Kingdom, Fife.",
+        "Vets Now Limited, Department of Surgery, United Kingdom, Manchester.",
+        "IVC Evidensia UK, Department of Research, United Kingdom, Keynsham."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "surgery",
+      "summary_ko": ""
+    },
     {
       "id": "43127254",
       "title": "Myocardial restrictive cardiomyopathy phenotype in a young cat with pathologically diagnosedhypertrophic cardiomyopathy.",
@@ -3174,6 +3194,30 @@
       "keywords": [],
       "mesh": [],
       "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43138812",
+      "title": "Effects of topical laryngeal lidocaine on propofol dose requirements, intubation conditions, and intraocular pressure in cats.",
+      "authors": "Forest J, Sinclair M, Yiew XT, Tisotti T, Monteith G, Fonfara S",
+      "journal": "Vet Anaesth Analg",
+      "date": "2026 Nov 03",
+      "sortdate": "2026-11-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138812/",
+      "abstract": "OBJECTIVE: To evaluate the effect of topical lidocaine (TL) on intraocular pressure (IOP), total propofol dose (PTotal), and ease of tracheal intubation (eINTub) in cats. STUDY DESIGN: Prospective, randomized, blinded, incomplete crossover study. ANIMALS: Nine female cats [34 &#xb1; 2 weeks old; 3.3 &#xb1; 0.3&#x2009;kg (mean &#xb1; standard deviation)]. METHODS: Cats were sedated intravenously (IV) with midazolam (0.3&#x2009;mg kg-1) and hydromorphone (0.05&#x2009;mg kg-1). Then, anesthesia was induced IV with propofol (2&#x2009;mg kg-1 over 20 seconds), with additional 0.5&#x2009;mg kg-1 boluses administered to allow laryngoscopy. Depending on group allocation, 10&#x2009;mg of lidocaine was sprayed (group TL) or not (control group) onto the arytenoids, and tracheal intubation was attempted 30 seconds later. Anesthesia was maintained with isoflurane (1.5%) in 100% oxygen. Heart rate, respiratory rate, oscillometric arterial blood pressure, oxygen saturation, rectal temperature, and IOP were measured before and 5 minutes after sedation, pre- and postintubation, and 5 minutes after isoflurane delivery. The number of additional propofol boluses, PTotal, and eINTub were recorded. Statistical analysis included a general linear mixed model with fixed effects of treatment and period, and post hoc analysis was performed. Sedation and eINTub were analyzed with a Wilcoxon signed-rank test, and the number of additional propofol doses was analyzed with a sign test. Values of p &lt; 0.05 were considered statistically significant. RESULTS: TL reduced PTotal (3.5 &#xb1; 0.3 versus 4.7 &#xb1; 0.3&#x2009;mg kg-1; p = 0.041), lowered IOP after intubation [27 (24-32) versus 39 (33-46) mmHg; p &lt; 0.001] and improved eINTub (p &lt; 0.0001). IOP was higher before intubation than after sedation in both groups (p &lt; 0.0001). CONCLUSIONS AND CLINICAL RELEVANCE: Propofol increased IOP. TL should be considered to reduce PTotal and facilitate intubation, particularly in cats at risk of elevated IOP.",
+      "affiliations": [
+        "Department of Clinical Studies, Ontario Veterinary College, University of Guelph, Guelph, ON, Canada. Electronic address: jforest@uoguelph.ca.",
+        "Department of Clinical Studies, Ontario Veterinary College, University of Guelph, Guelph, ON, Canada."
+      ],
+      "keywords": [
+        "feline",
+        "intraocular pressure",
+        "intubation",
+        "propofol",
+        "topical lidocaine"
+      ],
+      "mesh": [],
+      "category": "anesthesia",
       "summary_ko": ""
     },
     {
