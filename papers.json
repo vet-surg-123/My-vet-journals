@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06 03:28 UTC",
-  "total": 12438,
+  "updated": "2026-12-06 07:58 UTC",
+  "total": 12440,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -35,6 +35,23 @@
       "keywords": [],
       "mesh": [],
       "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43143093",
+      "title": "Letter to the Editor: Comment: Construct Failure Following Cranial Closing Wedge Osteotomy of Canine Tibia Using Locking Plates.",
+      "authors": "Roe SC",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Dec 05",
+      "sortdate": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143093/",
+      "abstract": "",
+      "affiliations": [
+        "North Carolina State University, College of Veterinary Medicine, North Carolina, United States, Raleigh."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "orthopedics",
       "summary_ko": ""
     },
     {
@@ -876,6 +893,33 @@
         "neurodegenerative disease",
         "physiotherapy",
         "spinal cord disease"
+      ],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43140813",
+      "title": "Evaluation of lymphocyte count and albumin concentration product in dogs with epilepsy.",
+      "authors": "Koo Y, Chae Y, Yun T, Kim H, Kang BT",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 20",
+      "sortdate": "2026-11-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140813/",
+      "abstract": "INTRODUCTION: Hematologic inflammatory parameters are widely used as diagnostic and monitoring tools for various diseases in both humans and animals, and reduced lymphocyte counts and albumin concentrations have been reported in association with epilepsy. This retrospective study aimed to evaluate the lymphocyte-albumin product (LA; calculated by multiplying the lymphocyte count by the serum albumin concentration) in dogs with epilepsy to determine whether LA is associated with epilepsy and whether it differs according to the etiology or characteristics of epilepsy. METHODS: Medical records from 90 epileptic dogs, including 53 with idiopathic epilepsy (IE) and 37 with structural epilepsy, 31 healthy dogs, and 29 dogs with non-epileptic brain diseases were reviewed. In dogs with epilepsy, clinical epilepsy characteristics were noted, including the epilepsy course, last seizure onset, total number of seizures, and presence of cluster seizures or status epilepticus. Medical records of seven dogs with IE were additionally reviewed following the initiation of phenobarbital treatment; changes in LA were compared according to seizure recurrence. RESULTS: LA values were significantly lower in dogs with epilepsy (both IE and structural epilepsy) than in healthy dogs. Dogs with structural epilepsy had significantly lower LA values than those with IE. In IE dogs treated with phenobarbital, LA values were significantly lower at the visit after seizure recurrence than at the preceding follow-up visit, when phenobarbital had been administered for at least 14&#x202f;days and no seizures had occurred before the visit. CONCLUSION: LA was associated with canine epilepsy and differed according to the epilepsy etiology and seizure recurrence. Further prospective studies with larger cohorts and standardized sampling are needed to determine the clinical relevance of these findings.",
+      "affiliations": [
+        "College of Veterinary Medicine, Kyungpook National University, Daegu, Republic of Korea.",
+        "Laboratory of Veterinary Internal Medicine, College of Veterinary Medicine, Chungbuk National University, Cheongju, Chungbuk, Republic of Korea."
+      ],
+      "keywords": [
+        "canine",
+        "hypoalbuminemia",
+        "idiopathic epilepsy",
+        "lymphocyte-albumin product",
+        "lymphopenia",
+        "neuroinflammation",
+        "phenobarbital",
+        "seizure"
       ],
       "mesh": [],
       "category": "neurosurgery",
