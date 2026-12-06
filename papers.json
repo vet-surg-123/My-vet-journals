@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05 08:14 UTC",
-  "total": 12437,
+  "updated": "2026-12-06 03:28 UTC",
+  "total": 12438,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,27 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43140172",
+      "title": "Retraction Note: Characterizing circulating nucleosomes in the plasma of dogs with hemangiosarcoma.",
+      "authors": "Wilson-Robles H, Miller T, Jarvis J, Terrell J, Kelly TK, Bygott T, Bougoussa M",
+      "journal": "BMC Vet Res",
+      "date": "2026 Dec 05",
+      "sortdate": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140172/",
+      "abstract": "",
+      "affiliations": [
+        "College of Veterinary Medicine, Small Animal Clinical Sciences Department, Texas A&amp;M University, College Station, TX, 77843, USA. hwilson@cvm.tamu.edu.",
+        "College of Veterinary Medicine, Small Animal Clinical Sciences Department, Texas A&amp;M University, College Station, TX, 77843, USA.",
+        "Volition America &amp; Volition Veterinary Diagnostic Development, 13215 Bee Cave Parkway, Galleria Oaks B, Suite 125, Austin, Texas, 78738, USA.",
+        "Volition Diagnostics UK Ltd, 93-95 Gloucester Place, London, W1U 6JQ, UK.",
+        "Belgian Volition SRL, 22 Rue Phocas Lejeune, Parc Scientifique Crealys, 5032, Isnes, Belgium."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "oncology",
+      "summary_ko": ""
+    },
     {
       "id": "43139350",
       "title": "Short- and Long-Term Complications Between Unilateral and Single-Session Bilateral Surgery for Humeral Intracondylar Fissure in 90 Dogs.",
