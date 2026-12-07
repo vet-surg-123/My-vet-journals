@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07 03:45 UTC",
-  "total": 12442,
+  "updated": "2026-12-07 08:44 UTC",
+  "total": 12444,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,55 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43144966",
+      "title": "Müllerian adenosarcoma of the uterus in a cat.",
+      "authors": "Inamoto S, Takahashi E, Kagawa Y",
+      "journal": "J Vet Med Sci",
+      "date": "2026 Dec 07",
+      "sortdate": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144966/",
+      "abstract": "A 13-year-old mixed-breed female cat presented with vomiting and anorexia. An approximately 10-cm intra-abdominal mass was continuous with one uterine horn and surrounded the uterus and ovaries. Histologically, the tumor showed multicystic, biphasic proliferation of endometrial-like epithelium and a predominantly myofibroblastic stroma with abundant collagen. Phyllodes-like stromal projections and periglandular cuffing were present despite mild stromal atypia and a low mitotic count. The stromal component expressed vimentin, &#x3b1;-smooth muscle actin (&#x3b1;SMA), and cluster of differentiation 10 (CD10); the epithelial component expressed cytokeratin AE1/AE3 and paired box 8 (PAX8). Both components expressed estrogen receptor (ER), and the Ki-67 labeling index was &lt;5%. These findings supported a diagnosis of M&#xfc;llerian adenosarcoma and illustrate its morphological diversity in cats.",
+      "affiliations": [
+        "North Lab.",
+        "Japan Veterinary Institute of Data and Science, JASMINE Animal Referral Hospital, Japan Animal Specialty Medical Institute Inc."
+      ],
+      "keywords": [
+        "biphasic tumor",
+        "cat",
+        "immunohistochemistry",
+        "m&#xfc;llerian adenosarcoma",
+        "uterus"
+      ],
+      "mesh": [],
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43144965",
+      "title": "Aonchotheca putorii infection in two domestic cats exhibiting vomiting.",
+      "authors": "Sim JJ, Koga Y, Uchimura Y, Matsuo T, Takahashi M, Endo Y",
+      "journal": "J Vet Med Sci",
+      "date": "2026 Dec 07",
+      "sortdate": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144965/",
+      "abstract": "Aonchotheca putorii is a nematode rarely reported in cats. Here, we report on two domestic cats presenting with vomiting in Kyushu Island, Japan. The cats showed thickening of the gastric wall ultrasonographically and nodular gastric lesions endoscopically. We detected capillarid-like worms (in the stomach) and eggs (fecal examination), whose morphotypes were consistent with A. putorii. BLAST analysis targeting the nematode 18S rRNA gene revealed high similarity (97.95-98.42%) to a previously deposited A. putorii sequence. The cats were treated with an oral anthelmintic and ivermectin, but treatment outcomes were inconclusive. A. putorii infection should be considered as differential diagnosis for cats presenting with vomiting.",
+      "affiliations": [
+        "Laboratory of Small Animal Internal Medicine, Joint Graduate School of Veterinary Medicine, Kagoshima University.",
+        "Veterinary Teaching Hospital, Kagoshima University.",
+        "Laboratory of Veterinary Parasitology, Joint Graduate School of Veterinary Medicine, Kagoshima University."
+      ],
+      "keywords": [
+        "endoscopy",
+        "gastric worm",
+        "nematode",
+        "sequencing",
+        "vomiting"
+      ],
+      "mesh": [],
+      "category": "imaging",
+      "summary_ko": ""
+    },
     {
       "id": "43140172",
       "title": "Retraction Note: Characterizing circulating nucleosomes in the plasma of dogs with hemangiosarcoma.",
@@ -4158,7 +4207,17 @@
         "liquid biopsy",
         "urothelial carcinoma"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Proto-Oncogene Proteins B-raf",
+        "Female",
+        "Male",
+        "Mutation",
+        "Prospective Studies",
+        "Urinary Bladder Neoplasms"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -4207,7 +4266,21 @@
         "phenobarbital",
         "status epilepticus"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Phenobarbital",
+        "Retrospective Studies",
+        "Seizures",
+        "Dog Diseases",
+        "Anticonvulsants",
+        "Injections, Intramuscular",
+        "Female",
+        "Male",
+        "Injections, Intravenous",
+        "Treatment Outcome",
+        "Drug Therapy, Combination"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
