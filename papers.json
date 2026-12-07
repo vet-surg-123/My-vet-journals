@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06 07:58 UTC",
-  "total": 12440,
+  "updated": "2026-12-07 03:45 UTC",
+  "total": 12442,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -4118,7 +4118,20 @@
         "prognosis",
         "survival"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Renal Insufficiency, Chronic",
+        "Neutrophils",
+        "Female",
+        "Retrospective Studies",
+        "Male",
+        "Azotemia",
+        "Prognosis",
+        "Lymphocytes",
+        "Proportional Hazards Models"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -4147,6 +4160,55 @@
       ],
       "mesh": [],
       "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43144579",
+      "title": "Mirror-image congenitally corrected transposition of the great arteries in a cat.",
+      "authors": "Hiramoto M, Shiozawa N, Ishikawa C, Tanaka K, Sekiguchi N, Goya S",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144579/",
+      "abstract": "A 7-month-old intact female American shorthair cat was referred for dyspnea and regurgitation. Echocardiography and cardiac computed tomography (CT) with electrocardiography (ECG) gating demonstrated atrial situs inversus, with the left-sided atrium receiving the cranial and caudal vena cavae and the right-sided atrium receiving the pulmonary veins. The left-sided morphologic right atrium was connected to the morphologic left ventricle (LV), whereas the right-sided morphologic left atrium was connected to the morphologic right ventricle (RV), indicating atrioventricular discordance. The pulmonary artery originated from the morphologic LV, whereas the aorta arose from the morphologic RV, indicating ventriculoarterial discordance. Moreover, pulmonary stenosis was also observed. Consequently, the cat was diagnosed with mirror-image congenitally corrected transposition of the great arteries (ccTGA) with pulmonary stenosis. CT further demonstrated esophageal stenosis associated with an aberrant right subclavian artery, asplenia, and heterotaxy. Multimodal imaging using echocardiography and cardiac CT with ECG gating facilitated antemortem diagnosis of mirror-image ccTGA.",
+      "affiliations": [
+        "Laboratory of Veterinary Radiology, Department of Veterinary Medicine, College of Bioresource Sciences, Nihon University, Fujisawa, Kanagawa 252-0880, Japan.",
+        "Nihon University Animal Medical Center, College of Bioresource Sciences, Nihon University, Fujisawa, Kanagawa 252-0813, Japan.",
+        "Tanaka Animal Hospital, Ayase, Kanagawa 252-1107, Japan.",
+        "Laboratory of Veterinary Internal Medicine, Department of Veterinary Medicine, College of Bioresource Sciences, Nihon University, Fujisawa, Kanagawa 252-0880, Japan."
+      ],
+      "keywords": [
+        "cardiovascular disease",
+        "computed tomography",
+        "echocardiography",
+        "feline",
+        "heart disease"
+      ],
+      "mesh": [],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43144578",
+      "title": "Efficacy of combined intravenous and intramuscular phenobarbital for the control of cluster seizures in dogs: a retrospective study of 53 cases.",
+      "authors": "Mielke JFDS, Chaves JNF, Sekita AMT, Mangini LT, Freisleben P, Rosa BC, Pozzolo AAD, Malvessi VC, Beckmann DV, Mazzanti A",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144578/",
+      "abstract": "BACKGROUND: Cluster seizures (CS) are a common neurologic emergency in dogs and may require additional antiseizure treatment after benzodiazepine administration. Clinical outcomes associated with combined intravenous (IV) and intramuscular (IM) phenobarbital (PB) administration have not been well characterized. HYPOTHESIS/OBJECTIVES: Describe clinical outcomes associated with a PB loading regimen combining IV and IM administration in dogs with CS. ANIMALS: Fifty-three client-owned dogs with CS. METHODS: Retrospective study of dogs treated for CS between 2020 and 2025. Dogs received benzodiazepines when required, followed by PB 12&#xa0;mg/kg (6&#xa0;mg/kg IV followed by 6&#xa0;mg/kg IM). Dogs experiencing an additional seizure received a 6&#xa0;mg/kg IM rescue dose. The primary outcome was absence of additional clinically observable seizures during the 24-hour hospitalization after initial loading. The secondary outcome was seizure cessation after rescue PB. RESULTS: After initial loading, 43/53 dogs (81.1%; 95% CI, 68.6%-89.4%) experienced no additional seizures during hospitalization. Eight dogs (15.1%; 95% confidence interval [CI], 7.8%-27.1%) experienced an additional seizure and received rescue PB; all subsequently experienced no further seizures during hospitalization. Two dogs (3.8%; 95% CI, 1.0%-13.0%) continued to experience 12seizures despite rescue treatment. No clinically relevant adverse effects were documented. CONCLUSIONS AND CLINICAL IMPORTANCE: Most dogs experienced no additional seizures during hospitalization after combined IV and IM PB administration. However, the absence of a comparator group precludes conclusions regarding efficacy or superiority over other treatment strategies. Prospective controlled studies are warranted. Cluster seizures (CS) are repeated seizures occurring over a short period and represent a common neurologic emergency in dogs. Benzodiazepines are commonly used as first-line treatment, but additional antiseizure medications may be required to prevent further seizures. Our retrospective study described the clinical outcomes of 53 dogs with CS treated with a phenobarbital (PB) loading regimen consisting of a total dose of 12&#xa0;mg/kg, divided between intravenous (6&#xa0;mg/kg) and intramuscular (6&#xa0;mg/kg) administration. After this loading regimen, 43 of 53 dogs (81%) had no additional clinically observable seizures during the 24-hour hospitalization period. Eight dogs experienced another seizure and received an additional 6&#xa0;mg/kg intramuscular PB dose; no further seizures were observed in these dogs during the remaining hospitalization period. Two dogs continued to experience seizures despite the additional dose. No clinically relevant adverse effects attributed to PB were documented during hospitalization. Because there was no comparison group, the specific contribution of PB to the observed outcomes cannot be determined, and our study cannot establish whether combined intravenous and intramuscular administration is more effective than other treatment approaches. These findings provide descriptive clinical information on the outcomes observed after combined intravenous and intramuscular PB administration and support the need for prospective controlled studies.",
+      "affiliations": [
+        "Veterinary Neurology and Neurosurgery Service, University Veterinary Hospital, Universidade Federal de Santa Maria, Santa Maria, RS 97105900, Brazil."
+      ],
+      "keywords": [
+        "Benzodiazepines",
+        "cluster seizures",
+        "epilepsy",
+        "phenobarbital",
+        "status epilepticus"
+      ],
+      "mesh": [],
+      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
