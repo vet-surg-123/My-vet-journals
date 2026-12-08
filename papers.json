@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07 08:44 UTC",
-  "total": 12444,
+  "updated": "2026-12-08 07:52 UTC",
+  "total": 12447,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -63,6 +63,73 @@
       ],
       "mesh": [],
       "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "42901211",
+      "title": "Target-controlled infusion of propofol induces rapid hypertriglyceridemia in healthy cats.",
+      "authors": "Arboit F, Mangini LT, Gasparotto JC, Griebeler LB, Oliveira JO, Vieira LS, Ohashi GS, Cadiñanos VDS, Paraguassú AO, Oberbeck EV",
+      "journal": "Am J Vet Res",
+      "date": "2026 Dec 07",
+      "sortdate": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42901211/",
+      "abstract": "OBJECTIVE: To evaluate serum triglyceride concentrations during target-controlled infusion (TCI) of propofol in healthy cats undergoing elective orchiectomy and to investigate the relationship between cumulative propofol dose and triglyceride concentrations. METHODS: 8 healthy male cats were anesthetized using propofol administered via a TCI system targeting a plasma concentration of 7 &#xb5;g/mL for 45 minutes. Blood samples were collected at baseline, after premedication, immediately after induction, and at 20 and 40 minutes of infusion for determination of serum triglyceride concentrations. RESULTS: Serum triglycerides increased significantly following propofol administration, with elevations detectable immediately after induction. Median concentrations were 41 mg/dL (range, 31 to 75) at baseline, 32 mg/dL (range, 20 to 99) after premedication, 128 mg/dL (range, 72 to 215) immediately after induction, 132 mg/dL (range, 106 to 227) at 20 minutes of infusion, and 143 mg/dL (range, 57 to 230) at 40 minutes of infusion. During anesthesia, 75% of the animals exceeded the reference interval for triglycerides. No significant correlation was observed between propofol cumulative doses and triglyceride concentrations. CONCLUSIONS: Target-controlled propofol infusion is associated with a rapid increase in serum triglyceride concentrations in cats even during short anesthetic procedures. CLINICAL RELEVANCE: Given the use of prolonged propofol infusions in veterinary anesthesia, these findings highlight the importance of considering potential changes in serum triglyceride concentrations, particularly in patients with underlying lipid or metabolic dysfunction.",
+      "affiliations": [
+        "Center of Rural Sciences, Federal University of Santa Maria, Santa Maria, Brazil.",
+        "Undergraduate Program in Veterinary Medicine, Federal University of Santa Maria, Santa Maria, Brazil.",
+        "Department of Veterinary Medicine, Center of Rural Sciences, Federal University of Santa Maria, Santa Maria, Brazil."
+      ],
+      "keywords": [
+        "cats",
+        "propofol",
+        "target-controlled infusion",
+        "total intravenous anesthesia",
+        "triglycerides"
+      ],
+      "mesh": [],
+      "category": "anesthesia",
+      "summary_ko": ""
+    },
+    {
+      "id": "43146742",
+      "title": "Reirradiation in Canine and Feline Oncology: A Systematic Review of Clinical Outcomes, Toxicity and Cumulative Dose Reporting.",
+      "authors": "Oliveira WDS",
+      "journal": "Vet Comp Oncol",
+      "date": "2026 Dec 07",
+      "sortdate": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146742/",
+      "abstract": "Reirradiation may provide further local treatment for recurrent veterinary tumours, but its benefits and cumulative normal-tissue risks are uncertain. This systematic review examined outcomes, toxicity and dose reporting after second or later radiotherapy courses in dogs and cats. Five databases were first searched on 5 January 2026 and updated through 22 August 2026; supplementary sensitivity searches were performed on 25 September 2026. Fifty-seven reports were assessed and 44 primary reports were included. Among 43 reports with interpretable retreatment denominators, the median was two animals; 19 described one animal. Five canine nasal datasets reported different response or benefit endpoints and were presented separately. In one series, clinical benefit followed a second radiotherapy course (RT2) in 5/11 dogs, while adverse events occurred in 8/11. Other reported harms included severe late blindness in 2/9 dogs and Grade 3 fistulas in 2/11 cats. Five reports explicitly evaluated cumulative dose or plan sums; none reported a numerical cumulative EQD2 endpoint. Reirradiation may offer additional local control or palliation in carefully selected patients, but the literature cannot estimate an average treatment effect, establish an optimal interval or define generalisable cumulative tissue-tolerance limits. One historical mixed-species series reported fewer complications beyond 5 months, without adjustment for confounding. A minimum dataset covering patient selection, prior and repeat treatment, spatial overlap, cumulative organ dose, outcome definitions, follow-up and toxicity would make future evidence more clinically interpretable.",
+      "affiliations": [
+        "Instituto de Pesquisas Energ&#xe9;ticas e Nucleares (IPEN-CNEN), S&#xe3;o Paulo, Brazil."
+      ],
+      "keywords": [
+        "dose&#x2013;response relationship",
+        "neoplasms",
+        "radiation",
+        "radiation injuries",
+        "radiotherapy",
+        "treatment outcome"
+      ],
+      "mesh": [],
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43146637",
+      "title": "Prompt detection and neutralization of occult gastroesophageal acidic reflux reduces postoperative regurgitation in dogs.",
+      "authors": "Bray J, Stonebrook C, Lyons B, Lawrence A, Burns M, Maris E",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 07",
+      "sortdate": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146637/",
+      "abstract": "OBJECTIVE: To investigate the incidence of occult gastroesophageal reflux (GER) during anesthesia and assess whether intraoperative detection and neutralization could reduce post anesthetic regurgitation. STUDY DESIGN: Clinical prospective study. ANIMALS OR SAMPLE POPULATION: A total of 66 monitored; 364 controls. METHODS: All dogs undergoing anesthesia with an anticipated anesthesia time&#x2009;&#x2265;30&#x2009;min were eligible. Anesthesia protocols were assigned independently by the anesthesia team. For monitored dogs, esophageal pH was continuously recorded with a calibrated impedance catheter; saline irrigation of the esophagus was initiated when pH&#x2009;&lt;4, until neutrality was achieved. All dogs were observed for 48&#x2009;h postoperatively for regurgitation, nausea, and inappetence. All dogs who refluxed or regurgitated received omeprazole for 5&#x2009;days. RESULTS: Occult GER was detected in 17% (11/66) of monitored dogs. Postoperative regurgitation occurred in 9% of controls but only 1.5% of monitored dogs (p&#x2009;=&#x2009;.04). No dog that developed occult GER regurgitated postoperatively. Factors that had an influence on regurgitation included being brachycephalic (p&#x2009;=&#x2009;.0005); BW (p&#x2009;=&#x2009;.0001); duration of anesthesia (p&#x2009;=&#x2009;.04), episodes of regurgitation before anesthesia (p&#x2009;=&#x2009;.0004); use of gastroprotectants (p&#x2009;=&#x2009;.00001) and antiemetics (p&#x2009;=&#x2009;.0004); dorsal recumbency during the anesthesia (p&#x2009;=&#x2009;.04). CONCLUSION: Occult GER occurs in approximately one in six anesthetized dogs. Real-time pH monitoring and prompt intraoperative neutralization of refluxate significantly reduced post anesthetic regurgitation. Routine prophylactic gastroprotectant use may paradoxically increase reflux risk. However, this study is underpowered and the actual benefits may not be as pronounced as currently reported. CLINICAL SIGNIFICANCE: Incorporating esophageal pH monitoring during anesthesia may enhance dog safety and reduce perioperative morbidity.",
+      "affiliations": [
+        "AURA Veterinary, Guildford, Surrey, UK.",
+        "University of Surrey, Guildford, Surrey, UK."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "anesthesia",
       "summary_ko": ""
     },
     {
@@ -4243,7 +4310,18 @@
         "feline",
         "heart disease"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Female",
+        "Cat Diseases",
+        "Echocardiography",
+        "Transposition of Great Vessels",
+        "Tomography, X-Ray Computed",
+        "Pulmonary Valve Stenosis",
+        "Electrocardiography",
+        "Congenitally Corrected Transposition of the Great Arteries"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -4255,7 +4333,7 @@
       "date": "2026 Nov 02",
       "sortdate": "2026-11-02",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43144578/",
-      "abstract": "BACKGROUND: Cluster seizures (CS) are a common neurologic emergency in dogs and may require additional antiseizure treatment after benzodiazepine administration. Clinical outcomes associated with combined intravenous (IV) and intramuscular (IM) phenobarbital (PB) administration have not been well characterized. HYPOTHESIS/OBJECTIVES: Describe clinical outcomes associated with a PB loading regimen combining IV and IM administration in dogs with CS. ANIMALS: Fifty-three client-owned dogs with CS. METHODS: Retrospective study of dogs treated for CS between 2020 and 2025. Dogs received benzodiazepines when required, followed by PB 12&#xa0;mg/kg (6&#xa0;mg/kg IV followed by 6&#xa0;mg/kg IM). Dogs experiencing an additional seizure received a 6&#xa0;mg/kg IM rescue dose. The primary outcome was absence of additional clinically observable seizures during the 24-hour hospitalization after initial loading. The secondary outcome was seizure cessation after rescue PB. RESULTS: After initial loading, 43/53 dogs (81.1%; 95% CI, 68.6%-89.4%) experienced no additional seizures during hospitalization. Eight dogs (15.1%; 95% confidence interval [CI], 7.8%-27.1%) experienced an additional seizure and received rescue PB; all subsequently experienced no further seizures during hospitalization. Two dogs (3.8%; 95% CI, 1.0%-13.0%) continued to experience 12seizures despite rescue treatment. No clinically relevant adverse effects were documented. CONCLUSIONS AND CLINICAL IMPORTANCE: Most dogs experienced no additional seizures during hospitalization after combined IV and IM PB administration. However, the absence of a comparator group precludes conclusions regarding efficacy or superiority over other treatment strategies. Prospective controlled studies are warranted. Cluster seizures (CS) are repeated seizures occurring over a short period and represent a common neurologic emergency in dogs. Benzodiazepines are commonly used as first-line treatment, but additional antiseizure medications may be required to prevent further seizures. Our retrospective study described the clinical outcomes of 53 dogs with CS treated with a phenobarbital (PB) loading regimen consisting of a total dose of 12&#xa0;mg/kg, divided between intravenous (6&#xa0;mg/kg) and intramuscular (6&#xa0;mg/kg) administration. After this loading regimen, 43 of 53 dogs (81%) had no additional clinically observable seizures during the 24-hour hospitalization period. Eight dogs experienced another seizure and received an additional 6&#xa0;mg/kg intramuscular PB dose; no further seizures were observed in these dogs during the remaining hospitalization period. Two dogs continued to experience seizures despite the additional dose. No clinically relevant adverse effects attributed to PB were documented during hospitalization. Because there was no comparison group, the specific contribution of PB to the observed outcomes cannot be determined, and our study cannot establish whether combined intravenous and intramuscular administration is more effective than other treatment approaches. These findings provide descriptive clinical information on the outcomes observed after combined intravenous and intramuscular PB administration and support the need for prospective controlled studies.",
+      "abstract": "BACKGROUND: Cluster seizures (CS) are a common neurologic emergency in dogs and may require additional antiseizure treatment after benzodiazepine administration. Clinical outcomes associated with combined intravenous (IV) and intramuscular (IM) phenobarbital (PB) administration have not been well characterized. HYPOTHESIS/OBJECTIVES: Describe clinical outcomes associated with a PB loading regimen combining IV and IM administration in dogs with CS. ANIMALS: Fifty-three client-owned dogs with CS. METHODS: Retrospective study of dogs treated for CS between 2020 and 2025. Dogs received benzodiazepines when required, followed by PB 12&#xa0;mg/kg (6&#xa0;mg/kg IV followed by 6&#xa0;mg/kg IM). Dogs experiencing an additional seizure received a 6&#xa0;mg/kg IM rescue dose. The primary outcome was absence of additional clinically observable seizures during the 24-hour hospitalization after initial loading. The secondary outcome was seizure cessation after rescue PB. RESULTS: After initial loading, 43/53 dogs (81.1%; 95% CI, 68.6%-89.4%) experienced no additional seizures during hospitalization. Eight dogs (15.1%; 95% confidence interval [CI], 7.8%-27.1%) experienced an additional seizure and received rescue PB; all subsequently experienced no further seizures during hospitalization. Two dogs (3.8%; 95% CI, 1.0%-13.0%) continued to experience 12seizures despite rescue treatment. No clinically relevant adverse effects were documented. CONCLUSIONS AND CLINICAL IMPORTANCE: Most dogs experienced no additional seizures during hospitalization after combined IV and IM PB administration. However, the absence of a comparator group precludes conclusions regarding efficacy or superiority over other treatment strategies. Prospective controlled studies are warranted. Cluster seizures (CS) are repeated seizures occurring over a short period and represent a common neurologic emergency in dogs. Benzodiazepines are commonly used as first-line treatment, but additional antiseizure medications may be required to prevent further seizures. Our retrospective study described the clinical outcomes of 53 dogs with CS treated with a phenobarbital (PB) loading regimen consisting of a total dose of 12&#xa0;mg/kg, divided between intravenous (6&#xa0;mg/kg) and intramuscular (6&#xa0;mg/kg) administration. After this loading regimen, 43 of 53 dogs (81%) had no additional clinically observable seizures during the 24-hour hospitalization period. Eight dogs experienced another seizure and received an additional 6&#xa0;mg/kg intramuscular PB dose; no further seizures were observed in these dogs during the remaining hospitalization period. Two dogs continued to experience seizures despite the additional dose. No clinically relevant adverse effects attributed to PB were documented during hospitalization. Because there was no comparison group, the specific contribution of PB to the observed outcomes cannot be determined, and our study cannot establish whether combined intravenous and intramuscular administration is more effective than other treatment approaches. These findings provide descriptive clinical information on the outcomes observed after combined intravenous and intramuscular PB administration and support the need for prospective controlled studies. ANTECEDENTES: Las crisis epil&#xe9;pticas en racimo (CS) son una urgencia neurol&#xf3;gica frecuente en perros y, a menudo, requieren tratamiento anticonvulsivante adicional despu&#xe9;s de la administraci&#xf3;n inicial de benzodiacepinas para prevenir la recurrencia de las crisis. El fenobarbital se utiliza ampliamente en el manejo de urgencia de las crisis epil&#xe9;pticas; sin embargo, los resultados cl&#xed;nicos asociados con la administraci&#xf3;n combinada intravenosa (IV) e intramuscular (IM) no han sido bien caracterizados. OBJETIVOS: Describir los resultados cl&#xed;nicos asociados con un protocolo estandarizado de carga de fenobarbital que combina la administraci&#xf3;n IV e IM en perros con CS. ANIMALES: Cincuenta y tres perros de propietarios particulares que se presentaron con crisis epil&#xe9;pticas en racimo. M&#xc9;TODOS: Estudio retrospectivo de perros tratados por CS entre 2020 y 2025. Los perros recibieron benzodiacepinas para la interrupci&#xf3;n aguda de las crisis cuando fue necesario, seguidas de fenobarbital a una dosis total de carga de 12&#xa0;mg/kg (6&#xa0;mg/kg IV seguidos de 6&#xa0;mg/kg IM). Los perros que presentaron una crisis adicional despu&#xe9;s del protocolo inicial de carga recibieron una dosis de rescate de 6&#xa0;mg/kg IM. El desenlace primario fue la ausencia de crisis epil&#xe9;pticas cl&#xed;nicamente observables adicionales durante el per&#xed;odo de hospitalizaci&#xf3;n de 24 horas posterior al protocolo inicial de carga. El desenlace secundario fue el cese de las crisis despu&#xe9;s de la administraci&#xf3;n de fenobarbital de rescate. RESULTADOS: Despu&#xe9;s del protocolo inicial de carga de 12&#xa0;mg/kg, 43/53 perros (81,1%; IC del 95%, 68,6%-89,4%) no presentaron crisis adicionales durante el per&#xed;odo de hospitalizaci&#xf3;n de 24 horas. Ocho perros (15,1%; IC del 95%, 7,8%-27,1%) presentaron una crisis adicional y recibieron una dosis de rescate de 6&#xa0;mg/kg IM; posteriormente, ninguno de estos 8 perros present&#xf3; nuevas crisis durante la hospitalizaci&#xf3;n. Dos perros (3,8%; IC del 95%, 1,0%-13,0%) continuaron presentando crisis a pesar tanto del protocolo inicial de carga como de la dosis de rescate. No se documentaron efectos adversos cl&#xed;nicamente relevantes durante la hospitalizaci&#xf3;n. CONCLUSIONES E IMPORTANCIA CL&#xcd;NICA: En esta cohorte retrospectiva, el 81,1% de los perros no present&#xf3; crisis adicionales durante el per&#xed;odo de hospitalizaci&#xf3;n de 24 horas despu&#xe9;s de recibir el protocolo combinado de carga de fenobarbital IV e IM, y un 15,1% adicional present&#xf3; cese de las crisis despu&#xe9;s de la administraci&#xf3;n de fenobarbital de rescate. Estos hallazgos describen los resultados cl&#xed;nicos asociados con este protocolo de tratamiento, pero no permiten establecer su eficacia ni su superioridad frente a otras estrategias terap&#xe9;uticas debido a la ausencia de un grupo comparador. Se justifican estudios prospectivos y controlados para determinar la contribuci&#xf3;n de la administraci&#xf3;n combinada IV e IM de fenobarbital al control de las crisis epil&#xe9;pticas. HINTERGRUND: Cluster-Anf&#xe4;lle (CS) sind ein h&#xe4;ufiger neurologischer Notfall bei Hunden und erfordern nach der initialen Gabe von Benzodiazepinen h&#xe4;ufig eine zus&#xe4;tzliche antikonvulsive Behandlung, um das Wiederauftreten von Anf&#xe4;llen zu verhindern. Phenobarbital wird h&#xe4;ufig zur Notfallbehandlung epileptischer Anf&#xe4;lle eingesetzt; die klinischen Ergebnisse einer kombinierten intraven&#xf6;sen (IV) und intramuskul&#xe4;ren (IM) Verabreichung sind jedoch bislang nur unzureichend charakterisiert. ZIELSETZUNG: Beschreibung der klinischen Ergebnisse eines standardisierten Phenobarbital-Aufdosierungsprotokolls mit kombinierter IV- und IM-Verabreichung bei Hunden mit CS. TIERE: Dreiundf&#xfc;nfzig Hunde in Privatbesitz, die mit Cluster-Anf&#xe4;llen vorgestellt wurden. METHODEN: Retrospektive Studie an Hunden, die zwischen 2020 und 2025 aufgrund von CS behandelt wurden. Bei Bedarf erhielten die Hunde Benzodiazepine zur akuten Beendigung der Anf&#xe4;lle, gefolgt von Phenobarbital in einer Gesamtdosis von 12&#xa0;mg/kg (6&#xa0;mg/kg IV, gefolgt von 6&#xa0;mg/kg IM). Hunde, bei denen nach dem initialen Aufdosierungsprotokoll ein weiterer Anfall auftrat, erhielten eine zus&#xe4;tzliche IM-Rescue-Dosis von 6&#xa0;mg/kg. Der prim&#xe4;re Endpunkt war das Ausbleiben weiterer klinisch beobachtbarer Anf&#xe4;lle w&#xe4;hrend des 24-st&#xfc;ndigen station&#xe4;ren Beobachtungszeitraums nach dem initialen Aufdosierungsprotokoll. Der sekund&#xe4;re Endpunkt war das Ausbleiben weiterer Anf&#xe4;lle nach der Rescue-Gabe von Phenobarbital. ERGEBNISSE: Nach dem initialen Aufdosierungsprotokoll mit 12&#xa0;mg/kg traten bei 43/53 Hunden (81,1 %; 95 %-KI, 68,6 %&#x2013;89,4 %) w&#xe4;hrend des 24-st&#xfc;ndigen station&#xe4;ren Beobachtungszeitraums keine weiteren Anf&#xe4;lle auf. Bei 8 Hunden (15,1 %; 95 %-KI, 7,8 %&#x2013;27,1 %) trat ein weiterer Anfall auf, woraufhin sie eine zus&#xe4;tzliche IM-Rescue-Dosis von 6&#xa0;mg/kg erhielten; bei allen 8 Hunden wurden anschlie&#xdf;end w&#xe4;hrend des weiteren station&#xe4;ren Aufenthalts keine weiteren Anf&#xe4;lle beobachtet. Zwei Hunde (3,8 %; 95 %-KI, 1,0 %&#x2013;13,0 %) zeigten trotz des initialen Aufdosierungsprotokolls und der Rescue-Dosis weiterhin Anf&#xe4;lle. W&#xe4;hrend des station&#xe4;ren Aufenthalts wurden keine klinisch relevanten unerw&#xfc;nschten Wirkungen dokumentiert. SCHLUSSFOLGERUNGEN UND KLINISCHE BEDEUTUNG: In dieser retrospektiven Kohorte traten bei 81,1 % der Hunde nach dem kombinierten IV- und IM-Phenobarbital-Aufdosierungsprotokoll w&#xe4;hrend des 24-st&#xfc;ndigen station&#xe4;ren Beobachtungszeitraums keine weiteren Anf&#xe4;lle auf. Bei weiteren 15,1 % kam es nach der zus&#xe4;tzlichen Rescue-Gabe von Phenobarbital zum Ausbleiben weiterer Anf&#xe4;lle. Diese Ergebnisse beschreiben die klinischen Verl&#xe4;ufe im Zusammenhang mit diesem Behandlungsprotokoll, erlauben jedoch aufgrund des Fehlens einer Vergleichsgruppe keine Aussage &#xfc;ber dessen Wirksamkeit oder &#xdc;berlegenheit gegen&#xfc;ber anderen Behandlungsstrategien. Prospektive kontrollierte Studien sind erforderlich, um den Beitrag der kombinierten IV- und IM-Verabreichung von Phenobarbital zur Anfallskontrolle zu untersuchen.",
       "affiliations": [
         "Veterinary Neurology and Neurosurgery Service, University Veterinary Hospital, Universidade Federal de Santa Maria, Santa Maria, RS 97105900, Brazil."
       ],
@@ -6232,31 +6310,6 @@
       "date": "2026 Oct 19",
       "sortdate": "2026-10-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42896600/",
-      "abstract": "OBJECTIVE: To evaluate serum triglyceride concentrations during target-controlled infusion (TCI) of propofol in healthy cats undergoing elective orchiectomy and to investigate the relationship between cumulative propofol dose and triglyceride concentrations. METHODS: 8 healthy male cats were anesthetized using propofol administered via a TCI system targeting a plasma concentration of 7 &#xb5;g/mL for 45 minutes. Blood samples were collected at baseline, after premedication, immediately after induction, and at 20 and 40 minutes of infusion for determination of serum triglyceride concentrations. RESULTS: Serum triglycerides increased significantly following propofol administration, with elevations detectable immediately after induction. Median concentrations were 41 mg/dL (range, 31 to 75) at baseline, 32 mg/dL (range, 20 to 99) after premedication, 128 mg/dL (range, 72 to 215) immediately after induction, 132 mg/dL (range, 106 to 227) at 20 minutes of infusion, and 143 mg/dL (range, 57 to 230) at 40 minutes of infusion. During anesthesia, 75% of the animals exceeded the reference interval for triglycerides. No significant correlation was observed between propofol cumulative doses and triglyceride concentrations. CONCLUSIONS: Target-controlled propofol infusion is associated with a rapid increase in serum triglyceride concentrations in cats even during short anesthetic procedures. CLINICAL RELEVANCE: Given the use of prolonged propofol infusions in veterinary anesthesia, these findings highlight the importance of considering potential changes in serum triglyceride concentrations, particularly in patients with underlying lipid or metabolic dysfunction.",
-      "affiliations": [
-        "Center of Rural Sciences, Federal University of Santa Maria, Santa Maria, Brazil.",
-        "Undergraduate Program in Veterinary Medicine, Federal University of Santa Maria, Santa Maria, Brazil.",
-        "Department of Veterinary Medicine, Center of Rural Sciences, Federal University of Santa Maria, Santa Maria, Brazil."
-      ],
-      "keywords": [
-        "cats",
-        "propofol",
-        "target-controlled infusion",
-        "total intravenous anesthesia",
-        "triglycerides"
-      ],
-      "mesh": [],
-      "category": "anesthesia",
-      "summary_ko": ""
-    },
-    {
-      "id": "42901211",
-      "title": "Target-controlled infusion of propofol induces rapid hypertriglyceridemia in healthy cats.",
-      "authors": "Arboit F, Mangini LT, Gasparotto JC, Griebeler LB, Oliveira JO, Vieira LS, Ohashi GS, Cadiñanos VDS, Paraguassú AO, Oberbeck EV",
-      "journal": "Am J Vet Res",
-      "date": "2026 Oct 19",
-      "sortdate": "2026-10-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42901211/",
       "abstract": "OBJECTIVE: To evaluate serum triglyceride concentrations during target-controlled infusion (TCI) of propofol in healthy cats undergoing elective orchiectomy and to investigate the relationship between cumulative propofol dose and triglyceride concentrations. METHODS: 8 healthy male cats were anesthetized using propofol administered via a TCI system targeting a plasma concentration of 7 &#xb5;g/mL for 45 minutes. Blood samples were collected at baseline, after premedication, immediately after induction, and at 20 and 40 minutes of infusion for determination of serum triglyceride concentrations. RESULTS: Serum triglycerides increased significantly following propofol administration, with elevations detectable immediately after induction. Median concentrations were 41 mg/dL (range, 31 to 75) at baseline, 32 mg/dL (range, 20 to 99) after premedication, 128 mg/dL (range, 72 to 215) immediately after induction, 132 mg/dL (range, 106 to 227) at 20 minutes of infusion, and 143 mg/dL (range, 57 to 230) at 40 minutes of infusion. During anesthesia, 75% of the animals exceeded the reference interval for triglycerides. No significant correlation was observed between propofol cumulative doses and triglyceride concentrations. CONCLUSIONS: Target-controlled propofol infusion is associated with a rapid increase in serum triglyceride concentrations in cats even during short anesthetic procedures. CLINICAL RELEVANCE: Given the use of prolonged propofol infusions in veterinary anesthesia, these findings highlight the importance of considering potential changes in serum triglyceride concentrations, particularly in patients with underlying lipid or metabolic dysfunction.",
       "affiliations": [
         "Center of Rural Sciences, Federal University of Santa Maria, Santa Maria, Brazil.",
@@ -11827,6 +11880,52 @@
       "summary_ko": ""
     },
     {
+      "id": "43145446",
+      "title": "Dual inhibition of PLK1 and CDK1/2 selectively suppresses the growth of canine squamous cell carcinoma cell lines with truncating TP53 mutations.",
+      "authors": "Miyamoto R, Tamura K, Bonkobara M",
+      "journal": "BMC Vet Res",
+      "date": "2026 Sep 16",
+      "sortdate": "2026-09-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145446/",
+      "abstract": "BACKGROUND: Canine squamous cell carcinoma (SCC) remains a clinically challenging malignancy with limited therapeutic options for advanced or non-resectable cases. In this study, canine SCC cell lines harboring truncating TP53 mutations were identified, and TP53-associated therapeutic vulnerabilities were investigated. RESULTS: Genetic analysis of TP53 in five canine SCC cell lines revealed premature termination codon-generating mutations in two lines: c.207_208insC (p.Thr70Hisfs*82) and c.234_235delinsA (p.Trp78*). TP53 protein could not be detected in western blot analysis of cell lines carrying these mutations. Although treatment with polo-like kinase 1 (PLK1) inhibitors alone (volasertib, BI2536, or GSK461364) did not induce selective growth inhibition, combined treatment with volasertib and the cyclin-dependent kinase (CDK)1/2 inhibitor BMS-265246 resulted in selective and synergistic growth suppression in TP53-mutant cell lines. CONCLUSIONS: PLK1 and CDK1/2 cooperatively regulate G2/M progression via interconnected signaling pathways negatively regulated by TP53. Loss of TP53 may therefore increase cellular dependence on PLK1-CDK1/2 signaling, providing a potential mechanistic basis for the observed selective sensitivity to dual inhibition. These findings highlight the potential for exploiting TP53 loss-associated vulnerabilities in canine SCC and suggest further investigation into PLK1-CDK1/2 co-targeting strategies is warranted.",
+      "affiliations": [
+        "Laboratory of Veterinary Small Animal Internal Medicine, Iwate University, 3-18-8, Ueda, Morioka, Iwate, 020-8550, Japan.",
+        "Laboratory of Veterinary Clinical Pathology, Nippon Veterinary and Life Science University, 1-7-1 Kyonan-Cho, Musashino-Shi, Tokyo, 180-8602, Japan.",
+        "Research Center for Animal Life Science, Nippon Veterinary and Life Science University, 1-7-1 Kyonan-Cho, Musashino-Shi, Tokyo, 180-8602, Japan.",
+        "Laboratory of Veterinary Clinical Pathology, Nippon Veterinary and Life Science University, 1-7-1 Kyonan-Cho, Musashino-Shi, Tokyo, 180-8602, Japan. bonkobara@nvlu.ac.jp.",
+        "Research Center for Animal Life Science, Nippon Veterinary and Life Science University, 1-7-1 Kyonan-Cho, Musashino-Shi, Tokyo, 180-8602, Japan. bonkobara@nvlu.ac.jp."
+      ],
+      "keywords": [
+        "TP53",
+        "CDK1/2",
+        "Canine squamous cell carcinoma",
+        "Cell line",
+        "PLK1",
+        "PTC-generating mutation"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Carcinoma, Squamous Cell",
+        "Proto-Oncogene Proteins",
+        "Protein Serine-Threonine Kinases",
+        "Polo-Like Kinase 1",
+        "Cell Line, Tumor",
+        "Cell Cycle Proteins",
+        "Pteridines",
+        "Tumor Suppressor Protein p53",
+        "CDC2 Protein Kinase",
+        "Dog Diseases",
+        "Mutation",
+        "Cyclin-Dependent Kinase 2",
+        "Protein Kinase Inhibitors",
+        "Benzimidazoles",
+        "Thiophenes"
+      ],
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
       "id": "42744760",
       "title": "A retrospective multicenter study of outcomes and complications in dogs undergoing total hip replacement with a BFX collared stem.",
       "authors": "Brandstetter V, Matis U, Schuenemann R, Arndt C, Pozzi A, Natsios P, Haimel G",
@@ -11971,27 +12070,38 @@
     },
     {
       "id": "42736627",
-      "title": "EXPRESS: Beyond the bowl: behavioural, sensory and environmental strategies to support healthy ageing in cats.",
-      "authors": "Hoummady S, Schoeman T, Bermingham E, Goyon A, Dowgray NJ",
+      "title": "Beyond the bowl: behavioural, sensory and environmental strategies to support healthy ageing in cats.",
+      "authors": "Hoummady S, Schoeman T, Bermingham E, Goyon A, Dowgray N",
       "journal": "J Feline Med Surg",
       "date": "2026 Sep 14",
       "sortdate": "2026-09-14",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42736627/",
-      "abstract": "Ageing in cats brings a shift in clinical priorities: While extending lifespan remains a primary concern for many owners, the clinical goal moves toward safeguarding healthspan, ensuring that added years are accompanied by maintained function and quality of life. With increasing numbers of aged cats, veterinarians face a growing incidence of dysrexia situations that markedly worsen prognosis, especially in the presence of comorbidities such as chronic kidney disease. Feeding difficulties in older cats rarely originate from the composition of the diet alone. Instead, they arise from a multifactorial interplay of sensory decline, chronic pain, cognitive decline, mobility impairment, and environmental or social stressors that disrupt the expression of normal feeding behaviour.Cats are carnivores with distinct feeding behaviour characteristics that must be understood in order to provide appropriate nutritional recommendations, extending beyond the simple selection of a diet that meets nutrient requirements. Feeding strategies must take into account food distribution (spatial and temporal organisation of food presentation), the surrounding environment, and the species' natural activity patterns. Ageing further increases the need to adapt the behavioural component of nutritional management. Ageing affects olfaction, gustation, vision, hearing, circadian feeding rhythms, motor abilities, and socio-cognitive function, all of which influence a cat's capacity to locate, access, evaluate, and consume food. Chronic pain may also reduce meal frequency and size. Cognitive dysfunction may impair spatial navigation, disrupt foraging sequences, or alter appetite, while systemic inflammation may exacerbate muscle loss and reduce behavioural engagement.Beyond diet formulation, clinicians must consider the ways ageing cats interact with their environment and caregivers. Integrating ethology, sensory biology, pain assessment, and environmental management with nutritional strategies is critical to quality of life in older feline patients. This review calls for greater recognition of these intertwined mechanisms and urges clinicians to move \"beyond the bowl\" when supporting ageing cats.",
+      "abstract": "Supporting healthy ageing:Ageing in cats brings a shift in clinical priorities. While extending lifespan remains a primary concern for many owners, the clinical goal moves towards safeguarding health span, ensuring that added years are accompanied by maintained function and quality of life. With increasing numbers of aged cats, veterinarians face a growing incidence of dysrexia situations that markedly worsen prognosis, especially in the presence of comorbidities such as chronic kidney disease. Feeding difficulties in older cats rarely originate from the composition of the diet alone, however, and clinicians must therefore consider beyond diet formulations to the ways ageing cats interact with their environment and caregivers. Integrating ethology, sensory biology, pain assessment and environmental management with nutritional strategies is critical to quality of life in older feline patients.Thinking beyond nutritional composition:Cats are carnivores with distinct feeding behaviour characteristics that must be understood to provide appropriate nutritional recommendations, extending beyond the simple selection of a diet that meets nutrient requirements. Feeding strategies must take into account food distribution (spatial and temporal organisation of food presentation), the surrounding environment and the species' natural activity patterns. Ageing further increases the need to adapt the behavioural component of nutritional management. Ageing also affects olfaction, gustation, vision, hearing, circadian feeding rhythms, motor abilities and socio-cognitive function, all of which influence a cat's capacity to locate, access, evaluate and consume food. In addition, chronic pain may also reduce meal frequency and size, cognitive dysfunction may impair spatial navigation, disrupt foraging sequences or alter appetite, and systemic inflammation may exacerbate muscle loss and reduce behavioural engagement.Aims:This review calls for greater recognition of these intertwined mechanisms that affect a cat's dietary intake and urges clinicians to move 'beyond the bowl' when supporting ageing cats.Audience:This review is aimed at veterinary clinicians, nurses, technicians and feline behaviourists.",
       "affiliations": [
-        "UniLaSalle, Universit&#xe9; d'Artois, IDEALISS, ULR 7519, Mont-Saint-Aignan 76130, France.",
-        "Royal Canin SAS, Mars Petcare, 650 avenue de la Petite Camargue,30470 Aimargues, France.",
-        "EmBer Pet Nutrition, Palmerston North, 4470, New Zealand.",
-        "Feline Healthy Ageing Clinic, Institute of Life Course and Medical Sciences, University of Liverpool, Liverpool, UK.",
-        "School of Veterinary Medicine, St. George's University, True Blue, Grenada."
+        "DVM, MSc, PhD UniLaSalle, Universit&#xe9; d'Artois, Mont-Saint-Aignan, France.",
+        "BVSc(Hons), MMedVet(Med), ECVIM(CA) Royal Canin Research Centre, Aimargues, France.",
+        "PhD EmBer Pet Nutrition, Palmerston North, New Zealand.",
+        "Current address: Waltham Petcare Science Institute, Mars Petcare, UK.",
+        "PhD Royal Canin Research Centre, Aimargues, France.",
+        "BVSc, MRCVS, MANZCVS (feline), PGDip IAWEL, PhD Feline Healthy Ageing Clinic, Institute of Life Course and Medical Sciences, University of Liverpool, UK; School of Veterinary Medicine, St George's University, True Blue, Grenada.",
+        "Current address: Royal Canin Research Centre, Aimargues, France."
       ],
       "keywords": [
         "Ageing",
-        "Feeding",
         "behaviour",
+        "feeding",
         "pain"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Aging",
+        "Feeding Behavior",
+        "Behavior, Animal",
+        "Healthy Aging",
+        "Animal Nutritional Physiological Phenomena",
+        "Diet"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
