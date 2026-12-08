@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08 07:52 UTC",
-  "total": 12447,
+  "updated": "2026-12-08 11:16 UTC",
+  "total": 12448,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -811,6 +811,32 @@
       ],
       "mesh": [],
       "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43151069",
+      "title": "Case Report: Change in the (18)F-fluorodeoxyglucose avidity of the pituitary lesion following trilostane treatment in a dog with presumptive pituitary-dependent hypercortisolism.",
+      "authors": "Lee Y, Koo Y, Chae Y, Hyun SH, Yun T, Kim H, Kang BT",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 23",
+      "sortdate": "2026-11-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151069/",
+      "abstract": "A 6-year-old spayed female Maltese dog was presented with an 11-month history of polyuria and polydipsia and four seizure episodes within 24&#x202f;h before referral. The clinical presentation, adrenocorticotropic hormone-stimulation test results, clinicopathological findings, and abdominal ultrasonography were consistent with pituitary-dependent hypercortisolism (PDH). Magnetic resonance imaging (MRI) revealed a pituitary microtumor, measuring 5.25&#x202f;&#xd7;&#x202f;3.88&#x202f;&#xd7;&#x202f;9.1&#x202f;mm, supporting a presumptive diagnosis of PDH. At diagnosis, initial 18F-fluorodeoxyglucose positron emission tomography/computed tomography (FDG-PET/CT) demonstrated a contrast-enhancing pituitary mass measuring 4.66&#x202f;&#xd7;&#x202f;3.75&#x202f;&#xd7;&#x202f;8.02&#x202f;mm with increased FDG uptake, a mean standardized uptake value (SUVmean) of 2.73, a maximum SUV (SUVmax) of 2.81, and a tumor-to-brain ratio (TBR) of 1.28. No other intracranial lesions with abnormal FDG uptake were identified. Trilostane and zonisamide were initiated for PDH management and seizure control, respectively. To monitor structural changes and measured FDG uptake in the pituitary lesion during trilostane therapy, follow-up FDG-PET/CT was performed on day 127. Contrast-enhanced CT demonstrated the interval enlargement of the pituitary mass to 11.2&#x202f;&#xd7;&#x202f;6.65&#x202f;&#xd7;&#x202f;8.7&#x202f;mm, which was consistent with progression from a microtumor to a macrotumor; the lesion showed increased measured FDG uptake, with an SUVmean of 3.45, an SUVmax of 3.49, and a TBR of 1.37. In summary, this report presents serial FDG-PET/CT findings demonstrating progressive pituitary tumor enlargement with a concurrent increase in measured FDG uptake in a dog with presumptive PDH undergoing trilostane treatment.",
+      "affiliations": [
+        "Laboratory of Veterinary Internal Medicine, College of Veterinary Medicine, Chungbuk National University, Cheongju, Republic of Korea.",
+        "Laboratory of Veterinary Emergency and Critical Care, College of Veterinary Medicine, Kyungpook National University, Daegu, Republic of Korea.",
+        "Laboratory of Veterinary Embryology and Biotechnology (VETEMBIO), Veterinary Medical Center and College of Veterinary Medicine, Chungbuk National University, Cheongju, Republic of Korea.",
+        "Vet-ICT Convergence Education and Research Center (VICERC), Chungbuk National University, Cheongju, Republic of Korea."
+      ],
+      "keywords": [
+        "18F-fluorodeoxyglucose",
+        "dog",
+        "pituitary-dependent hypercortisolism",
+        "positron emission tomography",
+        "trilostane"
+      ],
+      "mesh": [],
+      "category": "neurooncology",
       "summary_ko": ""
     },
     {
