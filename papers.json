@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08 11:16 UTC",
+  "updated": "2026-12-09 07:00 UTC",
   "total": 12448,
   "categories": {
     "neurooncology": "신경종양",
@@ -8190,26 +8190,37 @@
     },
     {
       "id": "42844719",
-      "title": "EXPRESS: Assessment of caregiver burden in feline chronic kidney disease.",
-      "authors": "Lim L, Quimby JM, Caney S",
+      "title": "Assessment of caregiver burden in feline chronic kidney disease.",
+      "authors": "Lim L, Quimby JM, Caney SMA",
       "journal": "J Feline Med Surg",
       "date": "2026 Oct 07",
       "sortdate": "2026-10-07",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42844719/",
-      "abstract": "ObjectivesThe aim of this study was to investigate caregiver burden associated with management of cats with chronic kidney disease (CKD).MethodsCaregivers who had experience managing a cat with CKD were recruited through social media to anonymously participate in an online Qualtrics survey. The modified Zarit Burden Interview (mZBI) was incorporated into the survey to objectively assess caregiver burden. An mZBI score of &#x2265; 18 represents clinically significant burden.ResultsA total of 339 surveys were completed. 46% of caregivers reported an mZBI score of &#x2265; 18. Caregivers of cats with IRIS stages 3/4 had significantly higher mZBI scores (median 20.0, range 3 - 50) than caregivers of cats with IRIS stages 1/2 (median 14.5, range 0 - 58; P = 0.0007). Caregivers who reported never to rarely sharing care responsibilities had significantly higher mZBI scores (median 20.0; range 0 - 50) than those who reported sometimes to always sharing care responsibilities (median 15.0; range 2 - 58) (P = 0.0007). Caregivers who reported the need to coax their cat to eat on a daily basis had higher mZBI scores (median 22.8, range 2 - 50) than those who never coaxed their cat to eat (median 14.5, range 0-49) or coaxed their cat 1-2 days/week (median 19.2, range 3 - 42) (both P &lt; 0.001). Caregivers who always felt supported by the veterinary care team had lower mZBI scores (median 13; range 0-58) than those that only felt supported sometimes to never (median 23; range 5-45) (P &lt; 0.001).Conclusions and clinical importanceSignificant caregiver burden is present in feline CKD, emphasizing the need to for clinicians to provide empathetic advice and practical support.",
+      "abstract": "OBJECTIVES: The aim of this study was to investigate caregiver burden associated with the management of cats with chronic kidney disease (CKD). METHODS: Caregivers who had experience of managing a cat with CKD were recruited through social media to anonymously participate in an online Qualtrics survey. The modified Zarit Burden Interview (mZBI) was incorporated into the survey to objectively assess caregiver burden. An mZBI score of &#x2a7e;18 represents a clinically significant burden. RESULTS: A total of 339 surveys were completed, with 46% of caregivers reporting an mZBI score of &#x2a7e;18. Caregivers of cats with International Renal Interest Society (IRIS) stages 3/4 had significantly higher mZBI scores (median 20.0, range 3-50) than caregivers of cats with IRIS stages 1/2 (median 14.5, range 0-58; P&#x2009;=&#x2009;0.0007). Caregivers who reported never to rarely sharing care responsibilities had significantly higher mZBI scores (median 20.0, range 0-50) than those who reported sometimes to always sharing care responsibilities (median 15.0, range 2-58; P&#x2009;=&#x2009;0.0007). Caregivers who reported the need to coax their cat to eat on a daily basis had higher mZBI scores (median 22.8, range 2-50) than those who never coaxed their cat to eat (median 14.5, range 0-49) or coaxed their cat 1-2 days/week (median 19.2, range 3-42; both P&#x2009;&lt;0.001). Caregivers who always felt supported by the veterinary care team had lower mZBI scores (median 13, range 0-58) than those that only felt supported sometimes to never (median 23, range 5-45; P&#x2009;&lt;0.001). CONCLUSIONS AND RELEVANCE: Significant caregiver burden is present in feline CKD, emphasizing the need for clinicians to provide empathetic advice and practical support.",
       "affiliations": [
         "Department of Veterinary Clinical Sciences, College of Veterinary Medicine, The Ohio State University, Columbus, OH, USA.",
-        "Vet Professionals Ltd, Midlothian Innovation Centre, Roslin, UK."
+        "Vet Professionals, Midlothian Innovation Centre, Roslin, UK."
       ],
       "keywords": [
         "ZBI",
+        "Zarit Burden Interview",
         "caregiver experience",
         "chronic disease management",
-        "modified zarit burden interview",
-        "quality of life",
-        "zarit burden interview"
+        "modified ZBI",
+        "quality of life"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Cat Diseases",
+        "Renal Insufficiency, Chronic",
+        "Caregivers",
+        "Female",
+        "Male",
+        "Humans",
+        "Surveys and Questionnaires",
+        "Cost of Illness"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -36476,18 +36487,18 @@
         "Speckle-tracking echocardiography"
       ],
       "mesh": [
+        "Male",
+        "Female",
         "Animals",
         "Cats",
-        "Cat Diseases",
+        "Retrospective Studies",
         "Cardiomyopathy, Restrictive",
-        "Female",
+        "Cat Diseases",
         "Global Longitudinal Strain",
         "Echocardiography",
-        "Male",
         "Ventricular Dysfunction, Left",
         "Systole",
-        "Retrospective Studies",
-        "Case-Control Studies"
+        "Electrocardiography"
       ],
       "category": "cardiac",
       "summary_ko": ""
