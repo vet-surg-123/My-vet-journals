@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10 10:39 UTC",
-  "total": 12453,
+  "updated": "2026-12-10 14:43 UTC",
+  "total": 12454,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,23 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43162350",
+      "title": "Maxillary transfacial approach with an upper buccolabial flap for caudal maxillectomy and ventral orbitectomy in dogs: 51 cases.",
+      "authors": "Seki M, Asano K, Ishigaki K, Yoshida O, Hayakawa T",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 10",
+      "sortdate": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162350/",
+      "abstract": "OBJECTIVE: To report the clinical application and perioperative complications of a maxillary transfacial approach with an upper buccolabial flap for caudal maxillectomy with ventral orbitectomy in dogs. STUDY DESIGN: Retrospective case series. ANIMALS: A total of 51 client-owned dogs. METHODS: Records from June 2013 to July 2025 were reviewed for signalment, lesion features, resection extent, operative time, packed cell volume (PCV), transfusion, complications, and margin status. RESULTS: The approach was completed in 51/51 dogs (100%). Median operative time was 90&#x2009;min (range: 53-145). Intraoperative hypotension occurred in 23/51 dogs (45.1%). No dog required intraoperative transfusion for surgical hemorrhage. In 49/51 dogs (96.1%) without perioperative transfusion, PCV decreased from a median of 45% preoperatively to 38% postoperatively (p&#x2009;&lt;&#x2009;.001). Immediate complications were facial swelling (15/51 [29.4%]), mild epistaxis (14/51 [27.5%]), subcutaneous emphysema (2/51 [3.9%]), and conjunctival edema (2/51 [3.9%]). Early complications included intraoral dehiscence (17/51 [33.3%]), nasal skin or upper-lip dehiscence (5/51 [9.8%]), and flap-tip necrosis (2/51 [3.9%]); concomitant intraoral and cutaneous/upper-lip dehiscence occurred in 4/51 dogs (7.8%), including two secondary to flap-tip necrosis. Histologically lesion-free margins were achieved in 41/51 dogs (80.4%). CONCLUSION: The upper buccolabial flap modification of the maxillary transfacial approach provided the intended surgical exposure for caudal maxillectomy with ventral orbitectomy in this cohort. No intraoperative transfusion for surgical hemorrhage was required, although postoperative wound complications occurred. CLINICAL SIGNIFICANCE: The upper buccolabial flap approach provides excellent exposure for caudal maxillofacial resections with acceptable morbidity. Anatomical preservation of the superior labial vasculature may help minimize flap-associated complications.",
+      "affiliations": [
+        "Laboratory of Veterinary Surgery, Department of Veterinary Medicine, College of Bioresource Sciences, Nihon University, Fujisawa, Japan."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "surgery",
+      "summary_ko": ""
+    },
     {
       "id": "43154270",
       "title": "Sex, age and ancestral genomic lineage as independent predictors of tumor malignancy and anatomical distribution in dogs: a hospital-based retrospective study in Mexico.",
