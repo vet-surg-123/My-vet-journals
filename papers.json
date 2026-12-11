@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10 14:43 UTC",
-  "total": 12454,
+  "updated": "2026-12-11 11:43 UTC",
+  "total": 12462,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -17,6 +17,23 @@
   },
   "papers": [
     {
+      "id": "43168493",
+      "title": "Outcomes for ventral atlantoaxial stabilization with self-drilling screws and PMMA managed postoperatively with cervical coaptation: A retrospective study in 30 dogs (2015-2024).",
+      "authors": "Becker KM, Taylor AR",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 11",
+      "sortdate": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168493/",
+      "abstract": "OBJECTIVE: To determine outcomes in dogs with atlantoaxial subluxation treated with ventral stabilization with self-drilling screws and polymethylmethacrylate (PMMA) between 2015 and 2024. STUDY DESIGN: Observational clinical retrospective study. SAMPLE POPULATION: A total of 30 client-owned dogs diagnosed with atlantoaxial subluxation. METHODS: Medical records of dogs with atlantoaxial subluxation that underwent ventral stabilization with self-drilling screws and PMMA were reviewed. Data on signalment, pre- and postoperative neurologic status (modified Frankel score [MFS]), history, magnetic resonance imaging (MRI) findings, duration of surgery, coaptation, outcomes, and adverse events were retrieved. Follow-up included a 6-12-week postoperative examination and 6-month examination or telephone update, when available. RESULTS: Treatment success occurred in 27/30 dogs (90%). Unsuccessful outcomes included mortality from respiratory complications (1/30), implant failure requiring revision surgery (1/30), and implant failure requiring additional postoperative coaptation (1/30). 28/29 surviving dogs were ambulatory within 6-month follow-up, with a median time to recovery of ambulation of 2.5&#x2009;weeks. The total rate of postoperative adverse events was 23%, with 10% of patients experiencing a major event (spine adverse events severity system [SAVES] G3-G6). The most common types of complications were respiratory (5 dogs) and implant migration or failure (3 dogs). CONCLUSION: These constructs were associated with a high rate of success and a low rate of major postoperative complications. CLINICAL SIGNIFICANCE: This surgical technique is an appropriate, relatively safe treatment for atlantoaxial instability.",
+      "affiliations": [
+        "Southeast Veterinary Neurology, Miami, Florida, USA."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
       "id": "43162350",
       "title": "Maxillary transfacial approach with an upper buccolabial flap for caudal maxillectomy and ventral orbitectomy in dogs: 51 cases.",
       "authors": "Seki M, Asano K, Ishigaki K, Yoshida O, Hayakawa T",
@@ -29,6 +46,102 @@
         "Laboratory of Veterinary Surgery, Department of Veterinary Medicine, College of Bioresource Sciences, Nihon University, Fujisawa, Japan."
       ],
       "keywords": [],
+      "mesh": [],
+      "category": "surgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43167265",
+      "title": "EXPRESS: Right ventricular longitudinal systolic function in cats with restrictive versus obstructive respiratory disease.",
+      "authors": "Shimizu K, Saito C, Fujita M",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 10",
+      "sortdate": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167265/",
+      "abstract": "ObjectivesRespiratory diseases may increase pulmonary vascular resistance through hypoxic pulmonary vasoconstriction and affect right ventricular (RV) function. However, the association between respiratory disease subtype and RV systolic function in cats is unclear. This study evaluated echocardiographic findings suggestive of overt pulmonary hypertension (PH) and compared longitudinal RV systolic function between cats with restrictive lung disease (RLD) and obstructive airway/lung disease (OALD).MethodsFourteen healthy cats and 16 cats with respiratory disease (6 RLD, 10 OALD) were evaluated. All cats underwent physical examination and transthoracic echocardiography, and indirect blood pressure measurement was attempted in all cats. Cats with respiratory disease additionally underwent thoracic radiography, pulse oximetry and venous blood gas analysis. Longitudinal RV systolic function was assessed using tricuspid annular systolic velocity (RVs') and tricuspid annular plane systolic excursion (TAPSE).ResultsNone of the cats showed a combination of echocardiographic findings suggestive of overt PH. Venous blood gas parameters and SpO2 did not differ significantly between RLD and OALD groups. RVs' differed among the three groups (Welch's one-way ANOVA, p &lt; 0.001) and was lower in RLD cats than in healthy cats (p = 0.001). TAPSE also differed among the three groups (one-way ANOVA, p = 0.033) and was lower in RLD cats than in healthy cats (p = 0.026). No significant differences in RVs' or TAPSE were observed between the RLD and OALD groups. No significant differences were observed among groups in right atrial diameter, RV outflow tract acceleration time, acceleration time-to-ejection time ratio or RV velocity time integral.Conclusions and relevanceIn the absence of echocardiographic findings suggestive of overt PH, cats with RLD had lower RVs' and TAPSE than healthy cats. Subtle alterations in longitudinal RV systolic function may occur in cats with RLD even without overt PH, although their clinical significance remains uncertain.",
+      "affiliations": [
+        "Veterinary Medical Teaching Hospital, Nippon Veterinary and Life Science University, 1-7-1 Kyonan-cho, Musashino-shi, Tokyo 184-8602, Japan.",
+        "Laboratory of Veterinary Radiology, School of Veterinary Medicine, Faculty of Veterinary Medicine, Nippon Veterinary and Life Science University, 1-7-1 Kyonan-cho, Musashino-shi, Tokyo 184-8602, Japan."
+      ],
+      "keywords": [
+        "obstructive airway/lung disease",
+        "pulmonary hypertension",
+        "restrictive lung disease",
+        "right ventricular function"
+      ],
+      "mesh": [],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43166664",
+      "title": "The Use of Interlocking Nail for Revision of Failed Tibial and Femoral Diaphyseal Fracture Repair.",
+      "authors": "Ben-Amotz R, Yair N, Milgram J, von Pfeil DJF, Rochat M, Dyce J",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Dec 10",
+      "sortdate": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166664/",
+      "abstract": "OBJECTIVE: This study describes the perioperative outcomes associated with the use of interlocking nails (ILN) as a revision strategy for failed diaphyseal fracture repairs in dogs. STUDY DESIGN: This is a retrospective case series. RESULTS: Fourteen diaphyseal fracture repair failures in 13 dogs were identified. The failed implants included bone plates and screws (n&#x2009;=&#x2009;13) and an intramedullary pin with cerclage wires (n&#x2009;=&#x2009;1). Recovery was uneventful in 8 fractures revised with ILN. Major complications, defined as any complication that required further medical or surgical treatment were recorded in the remaining 6 fractures. Peri-bolt bone resorption was documented in 2/6 fractures, and concurrent peri-bolt bone resorption and surgical site infection were diagnosed in 1/6 revisions. ILN explantation was performed on all these three affected femurs, with a secondary femoral fracture occurring in one of these three cases in the 12-week follow-up period. Other complications included dehiscence of the overlying skin with exposure of the distal bolt in 1/6 revised fractures, and superficial SSI in additional 2/6 fracture repairs. These complications were effectively treated with bolt removal and antibiotic therapy, respectively. Final limb function at a mean of 8.6 weeks (range: 8-12) was assessed as full (n&#x2009;=&#x2009;7) and acceptable (n&#x2009;=&#x2009;7). CONCLUSION: Revision with ILN fixation was effective in dogs with failed diaphyseal fracture repair.",
+      "affiliations": [
+        "Hebrew University of Jerusalem, The Koret School of Veterinary Medicine, Department of Orthopedic, Small Animal Surgery, Israel, Rehovot.",
+        "Koret School of Veterinary Medicine, Hebrew University of Jerusalem Robert H Smith Faculty of Agriculture Food and Environment, Laboratory of Bone Biomechanics, Israel, Rehovot.",
+        "Small Animal Surgery Locum PLLC, Department of Orthopedic, Texas, United States, Dallas.",
+        "College of Veterinary Medicine, Purdue University, Department of Veterinary Clinical Sciences, Indiana, United States, West Lafayette.",
+        "College of Veterinary Medicine, Veterinary Teaching Hospital, The Ohio State University, Columbus, Ohio, United States, Columbus."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43164235",
+      "title": "Effect of pretreatment with antiseizure medication on the incidence of postattenuation neurologic signs in cats undergoing surgical attenuation of single congenital portosystemic shunts: 121 cases (2007-2023).",
+      "authors": "Otero Balda I, Selmic LE, Stamenova P, Simpson M, Lipscomb VJ, Devriendt N, de Rooster H, Chanoit G, Kummeling A, Maggiar A",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 10",
+      "sortdate": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164235/",
+      "abstract": "OBJECTIVE: To report incidence of postattenuation neurologic signs (PANS) in cats undergoing surgical attenuation of congenital portosystemic shunts (CPSS) and compare incidence between cats with and without antiseizure pretreatment. STUDY DESIGN: Multi-institutional retrospective study. SAMPLE POPULATION: A total of 121 cats. METHODS: Medical records from 10 institutions were searched for cats that underwent surgical attenuation of a single CPSS between January 1, 2007, and June 30, 2023. Exclusion criteria included arteriovenous malformation, death or euthanasia within 24&#x2009;h postoperatively unrelated to PANS, and incomplete records preventing pretreatment group classification. Regression analyses were used to investigate factors associated with PANS and postattenuation seizures (PAS). RESULTS: A total of 59 (48.8%) cats developed PANS, with 26 (21.5%) developing PAS (16 generalized). A total of 57 (47.1%) cats received levetiracetam (LEV); however, only 30 (24.8%) received appropriate pre- and postoperative protocols. A total of 14 (46.7%) of these 30 cats developed PANS, compared with 34 (53.1%) of 64 cats that did not receive LEV (p&#x2009;=&#x2009;.56). Preoperative antimicrobial administration for &#x2265;1&#x2009;week and female sex were associated with lower odds of PANS (OR 0.27, 95% CI: 0.10-0.77; p&#x2009;=&#x2009;.01) and PAS (OR 0.32, 95% CI: 0.12-0.90; p&#x2009;=&#x2009;.03), respectively, in multivariable analyses. CONCLUSION: Overall incidence of PANS was high but within previously reported ranges. Exploratory associations between antimicrobial administration and PANS, and between female sex and PAS, require investigation in larger studies to determine whether genuine or artefactual. CLINICAL SIGNIFICANCE: Pretreatment with LEV was not associated with reduced occurrence of PANS or PAS in this cohort. Exploratory associations with antimicrobial administration and female sex require further investigation.",
+      "affiliations": [
+        "Section of Veterinary Clinical Sciences, University College Dublin, Belfield, Ireland.",
+        "Department of Veterinary Clinical Sciences, The Ohio State University, Columbus, Ohio, USA.",
+        "Department of Clinical Science and Services, Royal Veterinary College, Hatfield, UK.",
+        "Small Animal Department, Faculty of Veterinary Medicine, Ghent University, Merelbeke, Belgium.",
+        "Langford Vets, Langford, UK.",
+        "Department of Clinical Sciences, Faculty of Veterinary Medicine, Utrecht University, Utrecht, The Netherlands.",
+        "Centre Hospitalier V&#xe9;t&#xe9;rinaire Atlantia, Nantes, France.",
+        "Department of Small Animal Clinical Sciences, College of Veterinary Medicine, University of Florida, Gainesville, Florida, USA.",
+        "Department of Clinical Studies, Ontario Veterinary College, University of Guelph, Guelph, Ontario, Canada.",
+        "Paragon Veterinary Referrals, Wakefield, UK.",
+        "Veterinary Specialists Ireland, Clonmahon, Ireland."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43165968",
+      "title": "Outpatient perineal urethrostomy surgeries performed in a nonspecialized setting have good clinical outcomes for cats suffering from urethral obstruction.",
+      "authors": "Whitaker D, Smith A, Lesnikowski S, Gayle J, Slater M",
+      "journal": "J Am Vet Med Assoc",
+      "date": "2026 Dec 09",
+      "sortdate": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165968/",
+      "abstract": "OBJECTIVE: To determine the survival rate and identify any prognostic indicators for feline perineal urethrostomy (PU) surgeries performed on an outpatient basis in a nonspecialized setting focused on spectrum of care. METHODS: In this retrospective observational cohort study, electronic medical records were searched for cats undergoing PU surgery from January 1, 2022, to December 31, 2023, at the Humane Colorado Veterinary Hospital. Variables of interest were compared between cats that survived to 14 days postoperatively (survivors) and cats that did not survive to 14 days postoperatively (nonsurvivors). For cats that did not present for a 14-day recheck, a phone survey was conducted. RESULTS: 115 cats received PU surgery and were eligible for inclusion in the study. The 14-day survival rate was 92% (95% CI, 86% to 96%), not including 8 cats lost to follow-up. No preoperative factors were found to differ significantly between groups, and 108 cats received no postoperative hospitalization, with a survival rate of 94% (95% CI, 87% to 97%). Postsurgical complications were reported in 27% of survivors, with 1 cat requiring surgical revision and 6 cats having unresolved urinary symptoms at the 14-day recheck. CONCLUSIONS: The survival rate for cats receiving PU surgeries in a nonspecialized setting as an outpatient procedure is high and comparable to that reported for PU surgery as an inpatient procedure. CLINICAL RELEVANCE: Outpatient PU surgery should be considered as a treatment option for cats with urethral obstruction (UO) as part of the spectrum of care and can be offered in a nonspecialized setting.",
+      "affiliations": [
+        "1Humane Colorado Veterinary Hospital, Denver, CO.",
+        "2Animal Hospital, American Society for the Prevention of Cruelty to Animals, New York, NY.",
+        "3Department of Research, American Society for the Prevention of Cruelty to Animals, New York, NY."
+      ],
+      "keywords": [
+        "nonspecialized",
+        "outpatient",
+        "perineal urethrostomy",
+        "spectrum of care",
+        "urethral obstruction"
+      ],
       "mesh": [],
       "category": "surgery",
       "summary_ko": ""
@@ -753,6 +866,56 @@
       "keywords": [],
       "mesh": [],
       "category": "surgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43162711",
+      "title": "From One Health policy to operational action: strengthening rabies elimination governance in Ghana.",
+      "authors": "Danquah JB, Yamoah JAA, Ohene-Asa H, Kwara LK, Ababio PT",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 25",
+      "sortdate": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162711/",
+      "abstract": "Dog-mediated human rabies deaths are preventable, but achieving the global target of zero deaths by 2030 depends on translating One Health commitments into sustained operational action. This Perspective examines the gap between Ghana's One Health policy architecture and the delivery of routine rabies prevention. It draws on an online recorded World Rabies Day meeting convened by the Council for Scientific and Industrial Research - Animal Research Institute (CSIR - ARI) on 23rd October 2023 and published studies. Participants described fragmented surveillance, inadequate resources and diagnostic capacity, imbalance in public awareness, and weak intersectoral data sharing. Recent studies and available national reports provide useful context but do not establish nationally representative estimates of rabies burden, dog-vaccination coverage, surveillance completeness and access to post-exposure prophylaxis (PEP). Our perspective argues that these accounts point to a substantial implementation gap, and that the central challenge is not simply the absence of policy or technical interventions, but the difficulty of converting the shared priorities into well-coordinated, measurable and accountable actions. We propose four linked governance mechanisms to close this namely, shared indicators, clear institutional responsibilities, resource pooling and joint performance review. Our proposed framework is a practical proposition grounded partly in a single stakeholder meeting; its feasibility and performance will require testing through wider stakeholder consultations and baseline assessments.",
+      "affiliations": [
+        "Animal Health Division, Animal Research Institute, Council for Scientific and Industrial Research, Ministry of Environment, Science and Technology, Accra, Ghana.",
+        "Environmental Health Department, La-Nkwantanang-Madina Municipal Assembly, Ministry of Local Government, Chieftaincy and Religious Affairs, Accra, Ghana.",
+        "Accra Veterinary Laboratory, Veterinary Services Directorate, Ministry of Food and Agriculture, Accra, Ghana."
+      ],
+      "keywords": [
+        "One Health",
+        "dog vaccination",
+        "elimination",
+        "governance",
+        "rabies",
+        "sectoral collaboration",
+        "surveillance"
+      ],
+      "mesh": [],
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43162709",
+      "title": "Spontaneous resolution of traumatic chylothorax managed conservatively in a dog: a case report.",
+      "authors": "Saengsawang P, Bordelon JT, Smith MR, Lee JA",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 25",
+      "sortdate": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162709/",
+      "abstract": "A 7-year-old intact male German Shepherd mix was presented for treatment of injuries suspected to be caused by vehicular trauma. The identified injuries included non-ambulatory paraparesis, hypovolemic shock, urethral rupture, and pelvic fractures. Four days after the trauma and the day following exploratory laparotomy and cystostomy tube placement, pleural effusion was noted. Diagnostic imaging confirmed pleural effusion, and fluid analysis was consistent with chylous effusion. The suspected traumatic chylothorax was managed through pleural evacuation with the placement of an indwelling thoracostomy tube and dietary modifications. At the 2-month follow-up, the patient had no recurrence of pleural effusion. This case highlights a potential conservative treatment approach for traumatic chylothorax secondary to blunt force trauma. It describes the first report of resolution of blunt traumatic chylothorax in a dog following conservative management.",
+      "affiliations": [
+        "Department of Veterinary Clinical Science, School of Veterinary Medicine, Louisiana State University, Baton Rouge, LA, United States."
+      ],
+      "keywords": [
+        "chylothorax",
+        "conservative",
+        "diet",
+        "dog",
+        "trauma"
+      ],
+      "mesh": [],
+      "category": "orthopedics",
       "summary_ko": ""
     },
     {
@@ -4475,6 +4638,41 @@
       "summary_ko": ""
     },
     {
+      "id": "43165587",
+      "title": "Severe pain associated with intracranial and spinal subarachnoid hemorrhage in a dog with acute leukemia.",
+      "authors": "Lee HS, Yun G, Hong HK, Kwon NH, Ko BG, Kim SH, Kim YB, Choi JH, Seo KW, Ryu MO",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165587/",
+      "abstract": "A 15-year-old neutered male Shih Tzu with previously diagnosed acute leukemia was presented with acute, severe cervical pain. Thrombocytopenia had progressively worsened during the 17&#xa0;days before presentation and was severe on admission (platelet count, 16&#xa0;K/&#x3bc;L). Neurological examination revealed marked cervical hyperesthesia, with no abnormalities in mentation, gait, postural reactions, spinal reflexes, or cranial nerve assessment. Paroxysmal pain episodes subsequently developed, and the pain worsened despite multimodal analgesic therapy. Magnetic resonance imaging revealed diffuse hyperintensity on T2-weighted, T1-weighted, and T2 fluid-attenuated inversion recovery images, with prominent T2* signal voids throughout the intracranial and cervical subarachnoid spaces. These findings were most consistent with subarachnoid hemorrhage. Because of ongoing clinical deterioration, the owner elected euthanasia. This case represents a report of concurrent intracranial and cervical spinal subarachnoid hemorrhage associated with acute leukemia in a dog, in which severe pain was the predominant clinical manifestation.",
+      "affiliations": [
+        "Laboratory of Veterinary Internal Medicine, Department of Veterinary Clinical Sciences, College of Veterinary Medicine, Seoul National University, Seoul, Republic of Korea.",
+        "Laboratory of Clinical Pathology, Department of Veterinary Clinical Sciences, College of Veterinary Medicine, Seoul National University, Seoul, Republic of Korea.",
+        "Laboratory of Veterinary Medical Imaging, Department of Veterinary Clinical Sciences, College of Veterinary Medicine, Seoul National University, Seoul, Republic of Korea."
+      ],
+      "keywords": [
+        "cervical pain",
+        "intracranial hemorrhage",
+        "leukemia",
+        "paroxysmal pain",
+        "thrombocytopenia"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Male",
+        "Dog Diseases",
+        "Subarachnoid Hemorrhage",
+        "Magnetic Resonance Imaging",
+        "Leukemia",
+        "Intracranial Hemorrhages",
+        "Pain"
+      ],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
       "id": "42929748",
       "title": "Imaging Features of Adrenal Glands Infiltration by Multicentric Lymphoma in Dogs and Cats.",
       "authors": "Negro L, Pey P, Specchi S, Penninck D, Diana A, Linta N, Nanni C, Baldinetti M, Morabito S",
@@ -7621,7 +7819,18 @@
         "Echocardiography",
         "Electrocardiography"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Heart Neoplasms",
+        "Atrioventricular Block",
+        "Paraganglioma",
+        "Fatal Outcome",
+        "Echocardiography",
+        "Electrocardiography",
+        "Male"
+      ],
       "category": "neurooncology",
       "summary_ko": ""
     },
@@ -7654,7 +7863,20 @@
         "Intimal tear",
         "Pulmonic"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Retrospective Studies",
+        "Male",
+        "Pulmonary Valve Stenosis",
+        "Balloon Valvuloplasty",
+        "Dog Diseases",
+        "Female",
+        "Pulmonary Artery",
+        "Dissection, Blood Vessel",
+        "Aortic Dissection",
+        "Echocardiography"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -8407,7 +8629,20 @@
         "Open-heart surgery",
         "Supraventricular tachycardia"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Male",
+        "Female",
+        "Atrial Fibrillation",
+        "Dog Diseases",
+        "Risk Factors",
+        "Postoperative Complications",
+        "Incidence",
+        "Mitral Valve",
+        "Mitral Valve Insufficiency",
+        "Retrospective Studies"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -8671,9 +8906,19 @@
         "Reliability",
         "Repeatability",
         "Reproducibility",
-        "Wall Thickness"
+        "Wall thickness"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Echocardiography",
+        "Contrast Media",
+        "Heart Ventricles",
+        "Reproducibility of Results",
+        "Female",
+        "Male",
+        "Prospective Studies"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -8685,7 +8930,7 @@
       "date": "2026 Oct 06",
       "sortdate": "2026-10-06",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42925801/",
-      "abstract": "INTRODUCTION/OBJECTIVES: Hypertrophic cardiomyopathy (HCM) is defined by increased left ventricular wall thickness (LVWT), making accurate measurement essential. Contrast-enhanced echocardiography (C-ECHO) improves myocardial border delineation. We aimed to evaluate whether C-ECHO provides more reliable LVWT measurements in cats than standard echocardiography (S-ECHO). ANIMALS, MATERIALS AND METHODS: Forty-five cats (32 with an LVWT &lt;6 mm and 13 with an LVWT &#x2265;6 mm) were prospectively enrolled in the study. Two-dimensional right parasternal short-axis images were acquired before and after contrast administration (SonoVue: 0.05 mL/kg [0.04-0.14 mL/kg]). Septal and posterior wall thickness values were measured using both modalities. Agreement and reliability were assessed using Bland-Altman analysis, Kappa statistics, and intraclass correlation coefficients. RESULTS: Left ventricular wall thickness was greater with S-ECHO than C-ECHO (maximal LVWT: 5.0 mm [2.8-9.5 mm] vs. 4.2 mm [2.5-8.9 mm], P &lt; 0.0001). On average, the LVWT measured by S-ECHO was 0.61 mm greater than that obtained by C-ECHO. Agreement between S-ECHO and C-ECHO for HCM diagnosis was only moderate (Kappa: 0.50). The Bland-Altman analysis showed fixed biases and wide 95% limits of agreement (LoA) for LVWT (septum: bias: 0.8 mm, LoA: -0.7-2.3 mm; posterior wall: bias: 0.4 mm, LoA: -1.1-2.0 mm). Contrast-enhanced echocardiography demonstrated higher measurement reliability (intraclass correlation coefficient: 0.99 vs. 0.96). STUDY LIMITATIONS: A low-mechanical index preset was not used, and measurements were not timed using an electrocardiogram (ECG). CONCLUSIONS: Standard echocardiography seems to overestimate LVWT compared to C-ECHO, consistent with findings reported in human studies. Contrast-enhanced echocardiography improves measurement reliability. These findings support its use to enhance HCM assessment in cats.",
+      "abstract": "INTRODUCTION/OBJECTIVES: Hypertrophic cardiomyopathy (HCM) is defined by increased left ventricular wall thickness (LVWT), making accurate measurement essential. Contrast-enhanced echocardiography (C-ECHO) improves myocardial border delineation. We aimed to evaluate whether C-ECHO provides more reliable LVWT measurements in cats than standard echocardiography (S-ECHO). ANIMALS, MATERIALS AND METHODS: Forty-five cats (32 with an LVWT &lt;6 mm and 13 with an LVWT &#x2265;6 mm) were prospectively enrolled in the study. Two-dimensional right parasternal short-axis images were acquired before and after contrast administration (SonoVue: 0.05 mL/kg [0.04-0.14 mL/kg]). Septal and posterior wall thickness values were measured using both modalities. Agreement and reliability were assessed using Bland-Altman analysis, Kappa statistics, and intraclass correlation coefficients. RESULTS: Left ventricular wall thickness was greater with S-ECHO than C-ECHO (maximal LVWT: 5.0 mm [2.8-9.5 mm] vs. 4.2 mm [2.5-8.9 mm], P&lt;0.0001). On average, the LVWT measured by S-ECHO was 0.61 mm greater than that obtained by C-ECHO. Agreement between S-ECHO and C-ECHO for HCM diagnosis was only moderate (Kappa: 0.50). The Bland-Altman analysis showed fixed biases and wide 95% limits of agreement (LoA) for LVWT (septum: bias: 0.8 mm, LoA: -0.7-2.3 mm; posterior wall: bias: 0.4 mm, LoA: -1.1-2.0 mm). Contrast-enhanced echocardiography demonstrated higher measurement reliability (intraclass correlation coefficient: 0.99 vs. 0.96). STUDY LIMITATIONS: A low-mechanical index preset was not used, and measurements were not timed using an electrocardiogram (ECG). CONCLUSIONS: Standard echocardiography seems to overestimate LVWT compared to C-ECHO, consistent with findings reported in human studies. Contrast-enhanced echocardiography improves measurement reliability. These findings support its use to enhance HCM assessment in cats.",
       "affiliations": [
         "Department of Veterinary Medicine, University of Cambridge, Madingley Road, Cambridge CB3 0ES, England, United Kingdom. Electronic address: jms330@cam.ac.uk.",
         "Department of Veterinary Medicine, University of Cambridge, Madingley Road, Cambridge CB3 0ES, England, United Kingdom."
@@ -10114,7 +10359,18 @@
         "Time-dependent",
         "Valvular surgery"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Retrospective Studies",
+        "Female",
+        "Male",
+        "Mitral Valve Insufficiency",
+        "Mitral Valve",
+        "Treatment Outcome",
+        "Mitral Valve Prolapse"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -11077,7 +11333,7 @@
       "date": "2026 Sep 21",
       "sortdate": "2026-09-21",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42854588/",
-      "abstract": "Three dogs with advanced myxomatous mitral valve disease underwent left atrial decompression (LAD) via transseptal puncture and balloon atrial septostomy as a palliative treatment for refractory left-sided congestive heart failure. Variable degrees of pulmonary hypertension were present at the time of LAD. Each dog initially exhibited predominantly left-to-right shunting across the iatrogenic atrial septal defect but subsequently developed clinically relevant right-to-left shunting in the postoperative period. Progressive hypoxaemia, haemodynamic instability and clinical deterioration occurred in all cases, culminating in death or euthanasia. Right-to-left shunting following LAD has not been previously reported in dogs. These cases illustrate the potential for adverse shunt reversal in dogs with and emphasize the importance of careful case selection and postprocedural monitoring.",
+      "abstract": "Three dogs with advanced myxomatous mitral valve disease underwent left atrial decompression (LAD) via trans-septal puncture and balloon atrial septostomy as a palliative treatment for refractory left-sided congestive heart failure. Variable degrees of pulmonary hypertension were present at the time of LAD. Each dog initially exhibited predominantly left-to-right shunting across the iatrogenic atrial septal defect but subsequently developed clinically relevant right-to-left shunting in the postoperative period. Progressive hypoxaemia, haemodynamic instability and clinical deterioration occurred in all cases, culminating in death or euthanasia. Right-to-left shunting following LAD has not been previously reported in dogs. These cases illustrate the potential for adverse shunt reversal in dogs with and emphasize the importance of careful case selection and postprocedural monitoring.",
       "affiliations": [
         "Cardiology Department, ACCESS Pasadena, 2570 East Foothill Blvd, Pasadena, CA 91107, USA.",
         "Cardiology Department, ACCESS Pasadena, 2570 East Foothill Blvd, Pasadena, CA 91107, USA. Electronic address: Evan.ross@accessvet.com."
@@ -11088,7 +11344,15 @@
         "Myxomatous mitral valve disease",
         "Pulmonary hypertension"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Female",
+        "Male",
+        "Heart Atria",
+        "Decompression, Surgical"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -11929,7 +12193,18 @@
         "Pulmonary vein embolism",
         "Septic embolism"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Female",
+        "Cats",
+        "Cat Diseases",
+        "Myocardial Infarction",
+        "Fatal Outcome",
+        "Heart Atria",
+        "Endocarditis",
+        "Echocardiography",
+        "Endocarditis, Bacterial"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -12669,7 +12944,7 @@
     },
     {
       "id": "42843176",
-      "title": "Rapid arteriotomy or venotomy site closure using a pre-placed purse-string suture technique in dogs.",
+      "title": "Rapid arteriotomy or venotomy site closure using a preplaced purse-string suture technique in dogs.",
       "authors": "Pierce KV, Scansen BA, English Z, Potter BM, Orton EC",
       "journal": "J Vet Cardiol",
       "date": "2026 Sep 12",
@@ -13750,7 +14025,17 @@
         "Echocardiography",
         "Transesophageal echocardiography"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Male",
+        "Dog Diseases",
+        "Dogs",
+        "Coronary Vessel Anomalies",
+        "Echocardiography, Transesophageal",
+        "Multimodal Imaging",
+        "Computed Tomography Angiography",
+        "Vascular Fistula"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -13953,7 +14238,17 @@
         "Prolonged time-to-peak interval",
         "Systolic dysfunction"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Cardiomyopathy, Dilated",
+        "Female",
+        "Male",
+        "Dog Diseases",
+        "Prospective Studies",
+        "Echocardiography, Doppler, Color",
+        "Case-Control Studies"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -14129,7 +14424,14 @@
         "Canine",
         "Electrocardiography"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Female",
+        "Dog Diseases",
+        "Electrocardiography",
+        "Pre-Excitation Syndromes"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -15876,7 +16178,15 @@
         "Tricuspid regurgitation",
         "Tricuspid valve repair"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Female",
+        "Dog Diseases",
+        "Tricuspid Valve",
+        "Tricuspid Valve Insufficiency",
+        "Echocardiography"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -18661,7 +18971,18 @@
         "Interventional cardiology",
         "Myxomatous mitral valve disease"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Heart Failure",
+        "Female",
+        "Male",
+        "Punctures",
+        "Needles",
+        "Decompression, Surgical",
+        "Heart Atria"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -21250,7 +21571,20 @@
         "Intervention",
         "Sick sinus syndrome"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Pacemaker, Artificial",
+        "Female",
+        "Dog Diseases",
+        "Retrospective Studies",
+        "Male",
+        "Arrhythmias, Cardiac",
+        "Postoperative Complications",
+        "Bradycardia",
+        "Sick Sinus Syndrome",
+        "Atrioventricular Block"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -21276,7 +21610,19 @@
         "Ultrasonography",
         "Viscosity"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Elasticity Imaging Techniques",
+        "Dog Diseases",
+        "Female",
+        "Male",
+        "Liver Diseases",
+        "Heart Failure",
+        "Echocardiography",
+        "Prospective Studies",
+        "Liver"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -23069,7 +23415,19 @@
         "Event recording",
         "Loop recorder"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Cats",
+        "Arrhythmias, Cardiac",
+        "Cat Diseases",
+        "Female",
+        "Dog Diseases",
+        "Male",
+        "Electrocardiography, Ambulatory",
+        "Prospective Studies",
+        "Heart Rate"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -23093,7 +23451,18 @@
         "Radiology",
         "Vertebral left atrial size"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Heart Atria",
+        "Retrospective Studies",
+        "Female",
+        "Dog Diseases",
+        "Male",
+        "Echocardiography",
+        "Cardiomegaly",
+        "Radiography"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -25047,7 +25416,18 @@
         "Congenital",
         "Interventional"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Balloon Valvuloplasty",
+        "Pulmonary Valve Stenosis",
+        "Dog Diseases",
+        "Retrospective Studies",
+        "Female",
+        "Male",
+        "Treatment Outcome",
+        "Echocardiography"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
