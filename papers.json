@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 15:33 UTC",
-  "total": 12462,
+  "updated": "2026-12-12 11:59 UTC",
+  "total": 12480,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -29,6 +29,122 @@
         "Southeast Veterinary Neurology, Miami, Florida, USA."
       ],
       "keywords": [],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43172684",
+      "title": "Femoral Torsion Differs Between Bull-Type and Non-Bull-Type Dog Breeds Undergoing Femoral Corrective Osteotomy for Medial Patellar Luxation.",
+      "authors": "Oxley B, Serck B, Keeley B, Bright S",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Dec 11",
+      "sortdate": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172684/",
+      "abstract": "OBJECTIVE: To investigate whether French Bulldogs with medial patellar luxation (MPL) treated with femoral corrective osteotomy have significantly different femoral torsion values compared to other breeds with MPL. STUDY DESIGN: Retrospective review and analysis of dogs undergoing femoral corrective osteotomy for the treatment of MPL from a single institution. Femoral torsion (FT) and anatomical lateral distal femoral angle (aLDFA) were measured on computed tomography images of the femurs. A statistical comparison was made between French Bulldogs (FB), non-FB bull breeds, and all other breeds. RESULTS: The overall mean FT angle was 5.77 degrees (SD: 11.94). FB mean FT angle was -&#x2009;2.47 degrees (SD: 7.98). Non-FB bull-breeds' mean FT angle was 2.14 degrees (SD: 9.63). Other breeds' mean FT angle was 16.26 degrees (SD: 8.66 ). Overall mean aLDFA was 102.63 degrees (SD: 3.66). FB mean aLDFA was 99.86 degrees (SD: 2.97). Non-FB bull breeds had a mean aLDFA of 103.64 degrees (SD: 3.63). Other breeds' mean aLDFA was 104.50 degrees (SD: 2.69). CONCLUSION: In this cohort of dogs undergoing corrective femoral osteotomy, French Bulldogs and other bull-breeds with MPL are predisposed to clinically significant femoral external torsion, and French Bulldogs are more likely than other breeds to have torsion-only femoral deformity without a varus component.",
+      "affiliations": [
+        "vet3D, Department of Surgery, United Kingdom, Staveley.",
+        "Dierenkliniek Orion, Department of Surgery, Belgium, Herentals.",
+        "Manchester Veterinary Specialists, Department of Surgery, United Kingdom, Worsley."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43172320",
+      "title": "Feline renal fusion (horseshoe kidney) with ureteral obstruction: CT and intraoperative findings.",
+      "authors": "Myung H, Son S, Yun I, Lee J, Im D, Kim K",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 11",
+      "sortdate": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172320/",
+      "abstract": "",
+      "affiliations": [
+        "NEL Animal Medical Center, Anyang, South Korea.",
+        "College of Veterinary Medicine, Kangwon National University, Chuncheon, South Korea."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43171743",
+      "title": "Carbapenem-resistant Enterobacterales infections in 6 dogs at a tertiary veterinary teaching hospital.",
+      "authors": "Brookshire WC, Hellmann KT, Robinson DA, Ferdous KA, Mackin A, Park JY, Antunes TPB, Seo KS",
+      "journal": "Am J Vet Res",
+      "date": "2026 Dec 11",
+      "sortdate": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171743/",
+      "abstract": "OBJECTIVE: To describe the clinical, epidemiologic, antimicrobial susceptibility, and targeted molecular characteristics of carbapenem-resistant Enterobacterales (CRE) recovered from dogs at a tertiary veterinary teaching hospital. ANIMALS: 6 client-owned dogs identified retrospectively from records from 2021 through 2023. Inclusion required clinically relevant Enterobacterales recovery and confirmatory meropenem MIC &#x2265; 4 &#x3bc;g/mL by gradient diffusion. CLINICAL PRESENTATION: Median age was 9.7 years (range, 0.6 to 14.2 years), median body weight was 11.9 kg (range, 3.4 to 35.0 kg), and 5 dogs were female. Presentations included urinary tract infection (n = 3), aspiration pneumonia, necrotic skin infection, and gastrointestinal disease with postmortem CRE recovery. Physical examination abnormalities reflected the concurrent neurologic, respiratory, cutaneous, or systemic disease. RESULTS: 7 CRE isolates were recovered: 3 Klebsiella pneumoniae, 3 Enterobacter cloacae complex, and 1 Escherichia coli. Five dogs had documented exposure to both enrofloxacin and a potentiated aminopenicillin; no carbapenem use was documented. Six of 7 isolates were susceptible to amikacin; all were resistant to enrofloxacin, marbofloxacin, and gentamicin. Active infection was supported in 5 dogs but remained uncertain in the postmortem case. Five dogs were euthanized, including 4 before CRE-directed therapy could be initiated. The only dog alive at 30-day follow-up had a urinary tract infection treated with trimethoprim-sulfamethoxazole and improved clinically. Six isolates were sequenced; all carried blaNDM-5, with ST307 K pneumoniae and ST171 E cloacae complex. CLINICAL RELEVANCE: Carbapenem-resistant Enterobacterales in dogs can retain susceptibility to conventional veterinary antimicrobials despite extensive resistance. Confirmed CRE should prompt laboratory-clinician communication, susceptibility-guided treatment, stewardship review, and infection-control measures.",
+      "affiliations": [
+        "Department of Clinical Sciences, College of Veterinary Medicine, Mississippi State University, Mississippi State, MS.",
+        "Department of Cell and Molecular Biology, Center for Immunology and Microbial Research, School of Graduate Studies in the Health Sciences, University of Mississippi Medical Center, Jackson, MS.",
+        "Department of Comparative Biomedical Sciences, College of Veterinary Medicine,Mississippi State University, Mississippi State, MS.",
+        "Department of Population Medicine and Pathobiology, College of Veterinary Medicine, Mississippi State University, Mississippi State, MS."
+      ],
+      "keywords": [
+        "NDM-5",
+        "antimicrobial resistance",
+        "carbapenem-resistant Enterobacterales",
+        "dogs",
+        "healthcare-associated infection"
+      ],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43171735",
+      "title": "Population pharmacokinetic modeling shows markedly reduced ampicillin clearance in dogs with oliguric acute kidney injury given ampicillin-sulbactam.",
+      "authors": "André A, Ferran A, Espana B, Nectoux A, Pouzot-Nevoret C, Kohlhauer M, Kim MW",
+      "journal": "Am J Vet Res",
+      "date": "2026 Dec 11",
+      "sortdate": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171735/",
+      "abstract": "OBJECTIVE: To characterize the population pharmacokinetics (PK) of IV ampicillin, administered as ampicillin-sulbactam (Unacim; 2:1; 22 mg/kg of ampicillin, q 8 h), in dogs with oliguric acute kidney injury (OAKI) and to assess pharmacodynamic target attainment of a lower dosage with Monte Carlo simulations. METHODS: In this prospective study, client-owned dogs with OAKI of suspected or confirmed infectious etiology (from February 2024 through December 2025) received ampicillin-sulbactam IV every 8 hours, and plasma ampicillin concentrations were measured over 16 hours. Plasma creatinine was measured the same day. Data were pooled with those from nonazotemic dogs without AKI (NAKI) in a population pharmacokinetic model, and Monte Carlo simulations assessed pharmacodynamic target attainment for 10 mg/kg IV every 24 hours. RESULTS: 15 OAKI and 20 NAKI dogs were included. Ampicillin clearance was markedly reduced in OAKI compared with NAKI dogs (median, 31.4 mL/kg/h [IQR, 22.0 to 40.4] vs 212.4 mL/kg/h [IQR, 167.7 to 320.3]), with prolonged elimination half-life (median, 13.5 hours [IQR, 8.7 to 15.9]). Same-day plasma creatinine was the only covariate of clearance. Ampicillin concentrations remained above 8 &#xb5;g/mL throughout the dosing interval. Simulated 10 mg/kg every 24 hours maintained free concentrations above an MIC of 0.25 &#xb5;g/mL throughout the dosing interval. CONCLUSIONS: Standard dosing (22 mg/kg, IV, q 8 h) in OAKI results in potentially toxic exposure. Simulations of 10 mg/kg IV every 24 hours attained pharmacodynamic targets with minimal accumulation. CLINICAL RELEVANCE: In dogs with OAKI, 10 mg/kg IV ampicillin every 24 hours may maintain target attainment for susceptible pathogens while minimizing supratherapeutic exposure.",
+      "affiliations": [
+        "Small Animal Emergency and Critical Care, VetAgro Sup, Marcy l'&#xc9;toile, France.",
+        "Universit&#xe9; de Toulouse, ENVT, INRAE, INTHERES, Toulouse, France.",
+        "D&#xe9;partement de Pharmacologie, VetAgro Sup Campus V&#xe9;t&#xe9;rinaire, Marcy l'&#xc9;toile, France.",
+        "Ecole Nationale V&#xe9;t&#xe9;rinaire d'Alfort, IMRB, AfterROSC Network, Maisons-Alfort, France.",
+        "Universit&#xe9; de Lyon, VetAgro Sup, APCSe, Marcy l'&#xc9;toile, France."
+      ],
+      "keywords": [
+        "acute kidney injury",
+        "ampicillin",
+        "antimicrobial stewardship",
+        "dose optimization",
+        "population pharmacokinetics"
+      ],
+      "mesh": [],
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43171724",
+      "title": "Congenital vertebral malformations in French Bulldogs without owner-recognized neurologic abnormalities are not associated with reduced paraspinal mechanical sensory thresholds.",
+      "authors": "Pinal K, Cameron S, Zhao Q, Guevar J, Zidan N",
+      "journal": "Am J Vet Res",
+      "date": "2026 Dec 11",
+      "sortdate": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171724/",
+      "abstract": "OBJECTIVE: To evaluate paraspinal mechanical sensory thresholds (MSTs) in French Bulldogs with radiographic congenital vertebral malformations (CVMs) and no owner-recognized neurologic abnormalities compared with controls without CVMs. We hypothesized that French Bulldogs would have lower MSTs than controls. METHODS: This prospective observational study included French Bulldogs and controls enrolled at the University of Wisconsin Veterinary Care from June through November 2024. Dogs were 1 to 7 years old without owner-recognized or previously documented neurologic disease. French Bulldogs had radiographic CVMs; controls weighed 8 to 15 kg and had no spinal malformations. Paraspinal MSTs were measured at 3 regions using a pressure algometer (maximum force, 11 lbs) and compared between groups. Radiographs were obtained under sedation after MST testing. RESULTS: 25 French Bulldogs and 12 controls were included. Median MSTs (pounds) in French Bulldogs versus controls were 11.0 versus 11.0 at the cranial-thoracic, 11.0 versus 10.9 at the caudal-thoracic, and 11.0 versus 10.8 at the mid-lumbar region. MSTs did not differ at the cranial-thoracic region (P = .058) but were higher in French Bulldogs at the caudalthoracic (P = .018) and mid-lumbar (P = .039) regions. No sedation-related adverse effects requiring intervention were observed. CONCLUSIONS: French Bulldogs with CVMs did not have lower paraspinal MSTs than controls. Interpretation was limited by a substantial ceiling effect at 11 lb and lack of advanced imaging to exclude concurrent spinal pathology. CLINICAL RELEVANCE: In French Bulldogs without owner-recognized neurologic abnormalities, CVMs were not associated with increased paraspinal mechanical sensitivity as assessed by pressure algometry.",
+      "affiliations": [
+        "Department of Medical Sciences, School of Veterinary Medicine, University of Wisconsin-Madison, Madison, WI.",
+        "Department of Biostatistics and Medical Informatics, School of Medicine and Public Health, University of Wisconsin-Madison, Madison, WI.",
+        "Section of Clinical and Comparative Neuropathology, Institute of Veterinary Pathology, Centre for Clinical Veterinary Medicine, Ludwig-Maximilians-Universit&#xe4;t, Munich, Germany.",
+        "Vetelys, Vernier, Switzerland."
+      ],
+      "keywords": [
+        "algometry",
+        "brachycephalic",
+        "mechanical sensory threshold (MST)",
+        "neuropathic pain",
+        "vertebral malformation"
+      ],
       "mesh": [],
       "category": "neurosurgery",
       "summary_ko": ""
@@ -148,13 +264,13 @@
     },
     {
       "id": "43154270",
-      "title": "Sex, age and ancestral genomic lineage as independent predictors of tumor malignancy and anatomical distribution in dogs: a hospital-based retrospective study in Mexico.",
+      "title": "Sex, age and ancestral genomic lineage as independent predictors of tumor malignancy and anatomical distribution in dogs: A hospital-based retrospective study in Mexico.",
       "authors": "Espino-Moreno G, Ramírez-Chequer JA, Alvarado-Aguilar DM, Castrellón-Ahumada VE, López-Carlos MA",
       "journal": "Vet J",
       "date": "2026 Dec 08",
       "sortdate": "2026-12-08",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43154270/",
-      "abstract": "Neoplastic disease is a major cause of death in companion animals worldwide. While breed-specific cancer predispositions have been studied extensively, the role of broader ancestral genomic clusters and baseline clinical-demographic variables remains poorly defined. We conducted a single-center, hospital-based retrospective, observational study of 1,273 histopathological records from dogs in west-central Mexico (2001-2010) to identify factors associated with tumor malignancy, histological tissue of origin and anatomical location. Dogs were assigned to ancestral genomic clusters (Hunting, Lupoid, Molossoid, Shepherd and Mixed-breed) and analyzed with univariable methods and Firth's penalized multivariable logistic regression. Neoplasia was confirmed in 1,120 cases, with malignant tumors outnumbering benign ones (66.3% vs. 33.7%; chi-square test, P &lt; 0.0001). Females were more likely than males to present a malignant tumor (OR = 2.21; 95% CI: 1.69-2.88; P &lt; 0.0001), an association driven in large part by the near-exclusive occurrence of mammary tumors in females, and malignancy risk increased with age (P = 0.0446). Epithelial tumors (50.6%) and the integumentary system (68.4%) were the most common categories. The mammary gland was the most frequent anatomical site of presumptive diagnosis (39.4%) and carried a malignancy proportion of 85.1%. Within genomic clusters, the Shepherd (OR = 0.15; P = 0.0075) and Hunting (OR = 0.66; P = 0.0332) lineages had significantly lower odds of malignancy than mixed-breed dogs; the Shepherd estimate should be interpreted with caution given the small cluster size (n = 10) and wide confidence interval (0.04-0.60). Age, sex and genomic lineage were all independently associated with tumor location and malignant behavior, and together offer a practical framework for predictive oncology and clinical screening in small-animal practice, although referral bias inherent to a single academic pathology center limits direct extrapolation of the overall malignancy proportion to the general small-animal population.",
+      "abstract": "Neoplastic disease is a major cause of death in companion animals worldwide. While breed-specific cancer predispositions have been studied extensively, the role of broader ancestral genomic clusters and baseline clinical-demographic variables remains poorly defined. We conducted a single-center, hospital-based retrospective, observational study of 1273 histopathological records from dogs in west-central Mexico (2001-2010) to identify factors associated with tumor malignancy, histological tissue of origin and anatomical location. Dogs were assigned to ancestral genomic clusters (Hunting, Lupoid, Molossoid, Shepherd and Mixed-breed) and analyzed with univariable methods and Firth's penalized multivariable logistic regression. Neoplasia was confirmed in 1120 cases, with malignant tumors outnumbering benign ones (66.3% vs. 33.7%; chi-square test, P&#x202f;&lt;&#x202f;0.0001). Females were more likely than males to present a malignant tumor (OR = 2.21; 95% CI: 1.69-2.88; P&#x202f;&lt;&#x202f;0.0001), an association driven in large part by the near-exclusive occurrence of mammary tumors in females, and malignancy risk increased with age (P&#x202f;=&#x202f;0.0446). Epithelial tumors (50.6%) and the integumentary system (68.4%) were the most common categories. The mammary gland was the most frequent anatomical site of presumptive diagnosis (39.4%) and carried a malignancy proportion of 85.1%. Within genomic clusters, the Shepherd (OR = 0.15; P&#x202f;=&#x202f;0.0075) and Hunting (OR = 0.66; P&#x202f;=&#x202f;0.0332) lineages had significantly lower odds of malignancy than mixed-breed dogs; the Shepherd estimate should be interpreted with caution given the small cluster size (n&#x202f;=&#x202f;10) and wide confidence interval (0.04-0.60). Age, sex and genomic lineage were all independently associated with tumor location and malignant behavior, and together offer a practical framework for predictive oncology and clinical screening in small-animal practice, although referral bias inherent to a single academic pathology center limits direct extrapolation of the overall malignancy proportion to the general small-animal population.",
       "affiliations": [
         "Unidad Acad&#xe9;mica de Medicina Veterinaria y Zootecnia, Universidad Aut&#xf3;noma de Zacatecas, Carretera Panamericana Zacatecas-Fresnillo km 31.5, General Enrique Estrada, Zacatecas 98500, Mexico.",
         "Unidad Acad&#xe9;mica de Medicina Veterinaria y Zootecnia, Universidad Aut&#xf3;noma de Zacatecas, Carretera Panamericana Zacatecas-Fresnillo km 31.5, General Enrique Estrada, Zacatecas 98500, Mexico. Electronic address: lopcarmarco@uaz.edu.mx."
@@ -302,6 +418,30 @@
       "keywords": [],
       "mesh": [],
       "category": "anesthesia",
+      "summary_ko": ""
+    },
+    {
+      "id": "43175934",
+      "title": "Clinical Feasibility of Low-Volume Indirect Iohexol Lymphography for Preoperative Lymphatic Mapping in Dogs with Suspected Mast Cell Tumors.",
+      "authors": "Romańska M, Frymus J, Czopowicz M, Kiełbowicz M, Galanty M, Trębacz P",
+      "journal": "Animals (Basel)",
+      "date": "2026 Dec 07",
+      "sortdate": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175934/",
+      "abstract": "Accurate assessment of lymphatic drainage is important in canine oncology, as drainage may differ from anatomical predictions. This prospective study evaluated the clinical feasibility of low-volume indirect iohexol lymphography (IIL) for preoperative lymphatic mapping in dogs with suspected mast cell tumours (MCTs). Iohexol was administered peritumorally using four-quadrant injection in 42 dogs (including injection around a postoperative scar in one case) and intratumorally in two dogs, followed by digital radiography. Lymphographic findings were compared with anatomically predicted drainage patterns and excised lymph nodes underwent histopathological examination. IIL yielded diagnostic or partially diagnostic findings in 50% of cases (22/44; 95% confidence interval [CI]: 36%-64%), with significantly higher rates in dogs weighing &#x2264;12 kg (p = 0.002). Concordance between IIL-mapped drainage and anatomically predicted lymph node locations was 86% (19/22; 95% CI: 67%-95%). Although visualization rates were lower than those reported with larger contrast volumes, low-volume IIL may offer potential advantages, including reduced iodine exposure, less peritumoral tissue distension, and a lower risk of contrast extravasation at the injection site. However, these potential benefits were not directly evaluated and must be weighed against the relatively low visualization yield, which limits the reliability of the technique for surgical planning. Further studies comparing different contrast volumes and using an independent reference mapping method are needed to establish the optimal protocol and accuracy of sentinel lymph node identification.",
+      "affiliations": [
+        "Department of Small Animal Diseases with Clinic, Faculty of Veterinary Medicine, Warsaw University of Life Sciences-SGGW, Nowoursynowska 159 C, 02-776 Warsaw, Poland.",
+        "Department of Preclinical Sciences, Faculty of Veterinary Medicine, Warsaw University of Life Sciences-SGGW, Nowoursynowska 159 C, 02-776 Warsaw, Poland."
+      ],
+      "keywords": [
+        "canine neoplasm",
+        "indirect lymphography",
+        "lymphadenectomy",
+        "lymphatic drainage",
+        "water-soluble contrast agent"
+      ],
+      "mesh": [],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -476,6 +616,34 @@
       "keywords": [],
       "mesh": [],
       "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43175869",
+      "title": "Fatal Canine Leptospirosis in Korea: Partial hap1 and rpoB Sequences Match Strains of Serovars Hardjo and Lai.",
+      "authors": "Choi WY, Choi CH, Park HA, Kim JO, Kang MK, Lee JH, Ro WB, Lee CM",
+      "journal": "Animals (Basel)",
+      "date": "2026 Dec 01",
+      "sortdate": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175869/",
+      "abstract": "An 11-year-old male German Shorthaired Pointer in Korea presented with inappetence, lethargy, vomiting, diarrhea, and anuria. Laboratory abnormalities included severe azotemia, hyperbilirubinemia, leukocytosis, and thrombocytopenia. Despite antimicrobial treatment and one session of prolonged intermittent renal replacement therapy, the dog died three days after admission. Whole blood, serum, and catheterized urine were collected before antimicrobial administration. Urine real-time PCR was positive for Leptospira DNA during hospitalization and supported the clinical diagnosis of leptospirosis. Subsequent analysis of the pretreatment blood specimen by laboratory-developed multiplex real-time PCR provided confirmatory evidence retrospectively. Separate nested PCR assays generated hap1 and rpoB amplicons, yielding 814-nt and 942-nt consensus sequences, respectively (GenBank PZ980053 and PZ980054). Displayed highest-scoring BLASTn matches for both loci included Hardjo- and Lai-annotated L. interrogans records with 100% identity and full query coverage. The sequences were therefore most consistent with L. interrogans, but did not establish the infecting serogroup or serovar. A single acute-phase microscopic agglutination test was reported negative at 1:100 against all seven antigens, including Hardjo; convalescent testing was unavailable. This report describes a fatal case of canine leptospirosis and the limitations of partial-gene sequence identity for serovar assignment.",
+      "affiliations": [
+        "College of Veterinary Medicine, BK21 four Project Team and Animal Medical Institute, Chonnam National University, Gwangju 61186, Republic of Korea."
+      ],
+      "keywords": [
+        "BLASTn",
+        "Hardjo",
+        "Lai",
+        "Leptospira interrogans",
+        "acute kidney injury",
+        "diagnostic challenges",
+        "dog",
+        "leptospirosis",
+        "microscopic agglutination test",
+        "partial gene sequencing"
+      ],
+      "mesh": [],
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -693,6 +861,85 @@
       "summary_ko": ""
     },
     {
+      "id": "43175837",
+      "title": "Longitudinal Plasma cfDNA and Genomic Profiling During Chemotherapy in Canine Multicentric Lymphoma: A Pilot Study.",
+      "authors": "Lin FM, Lin JH, Lu SH, Hsieh FC, Chen K, Ku YC, Wang SL",
+      "journal": "Animals (Basel)",
+      "date": "2026 Nov 27",
+      "sortdate": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175837/",
+      "abstract": "Serial plasma DNA profiling offers a minimally invasive approach for investigating molecular changes during treatment of canine multicentric lymphoma. In this exploratory pilot study, longitudinal plasma cell-free DNA (cfDNA) concentrations and genomic variants were evaluated in seven dogs with B-cell multicentric lymphoma receiving a vincristine-L-asparaginase-doxorubicin-based chemotherapy protocol. Samples were collected before treatment (T0), approximately 7 days after treatment initiation (T1), and, when available, approximately 30 days after initiation (T2); one dog was additionally sampled at documented relapse (Tx). Targeted sequencing of 140 cancer-related genes was performed with matched buffy coat filtering and a 0.5% variant allele frequency (VAF) inclusion threshold. Longitudinal analysis tracked all eligible T0-defined plasma variants for each dog across subsequent samples. Five dogs contributed T0-T2 comparisons, and plasma cfDNA decreased in all five (10.4-99.9%; median decrease, 64.1%). Longitudinal variant trajectories also changed during treatment, with decreases in mean VAF of the baseline-defined variant set in several responding dogs. In the single relapse-associated sample, cfDNA increased by 755.6% relative to T2, accompanied by increases in several tracked variant signals and clinical progression. These observations support the feasibility of serial plasma genomic profiling and provide preliminary evidence that within-dog molecular changes can accompany clinical disease dynamics. Larger prospective cohorts with additional relapse sampling and tumor-matched or orthogonal molecular confirmation will be needed to determine the clinical monitoring value of these longitudinal molecular changes.",
+      "affiliations": [
+        "PETcision, New Taipei City 221416, Taiwan.",
+        "Graduate Institute of Veterinary Clinical Sciences, School of Veterinary Medicine, National Taiwan University, Taipei 10617, Taiwan.",
+        "National Taiwan University Veterinary Hospital, College of Bioresources and Agriculture, National Taiwan University, Taipei 10672, Taiwan."
+      ],
+      "keywords": [
+        "canine lymphoma",
+        "cell-free DNA",
+        "liquid biopsy",
+        "longitudinal monitoring",
+        "targeted sequencing"
+      ],
+      "mesh": [],
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43175835",
+      "title": "Community Perceptions Surrounding Current and Emerging Canine Fertility Control Practices in Rabies-Endemic and Rabies-Free Environments: Evidence from Zanzibar and Mauritius.",
+      "authors": "Bhawanideen S, Coetzer A, Suleiman TS, Omar KN, Bhoobun H, Genevieve C, Mahadeo I, Beeharry P, Nel L, Wright N",
+      "journal": "Animals (Basel)",
+      "date": "2026 Nov 27",
+      "sortdate": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175835/",
+      "abstract": "Large free-roaming dog populations in low- and middle-income countries (LMICs) present significant challenges for animal welfare and disease control, highlighting the need for effective dog population management (DPM). Immunocontraceptive vaccines (IVs) theoretically offer a humane, cost-effective alternative to surgical sterilization in resource-limited settings. The success of such interventions depends both on biological efficacy and community acceptance. Knowledge, attitudes and practices (KAP) surveys were conducted among dog owners in Zanzibar (n = 414) and Mauritius (n = 587) to assess community perceptions of dog fertility control and potential IV usage. Both islands exhibited large free-roaming dog populations and high fertility control awareness (76.1% in Zanzibar and 84.2% in Mauritius), but acceptance of fertility control differed significantly. Sterilization participation among respondents who did not want puppies was lower in Zanzibar compared to Mauritius (12.1% vs. 56.9%). Willingness to use IVs was 57.5% in Zanzibar and 21.7% in Mauritius, with limited knowledge and safety concerns as the main barriers. Our findings suggest IVs could provide a socially acceptable alternative to surgical sterilization where conventional DPM strategies are impractical or unsustainable. Island comparisons highlight the importance of context-specific DPM strategies rather than standardized approaches, aiding policymakers and stakeholders in providing DPM that balances public acceptance, animal welfare and disease prevention.",
+      "affiliations": [
+        "Department of Biochemistry, Genetics and Microbiology, Faculty of Natural and Agricultural Sciences, University of Pretoria, Pretoria 0002, South Africa.",
+        "Global Alliance for Rabies Control, Manhattan, KS 66502, USA.",
+        "Zanzibar Agricultural and Livestock Research Institute, Zanzibar P.O. Box 104, Tanzania.",
+        "Livestock and Veterinary Division, Mauritian Ministry of Agro-Industry and Food Security, R&#xe9;duit 80837, Mauritius."
+      ],
+      "keywords": [
+        "KAP",
+        "animal welfare",
+        "dog",
+        "dog population management",
+        "fertility control",
+        "immunocontraceptive vaccine",
+        "survey"
+      ],
+      "mesh": [],
+      "category": "surgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43175828",
+      "title": "Comparative Effects of Coffee Pulp and Citrus Pectins on Safety, Nutrient Digestibility, and Fecal Microbiota in Adult Dogs.",
+      "authors": "Khamma S, Kovitvadhi A, Patumcharoenpol P, Areerat S, Chundang P, Akrimajirachoote N, Pongchairerk U, Palaseweenun P",
+      "journal": "Animals (Basel)",
+      "date": "2026 Nov 27",
+      "sortdate": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175828/",
+      "abstract": "Coffee pulp, a major by-product of coffee production, is a novel and sustainable source of dietary pectin. This study evaluated the safety of coffee pulp pectin (CP) compared with citrus pectin (CT) based on clinical parameters, nutrient digestibility, and fecal microbiota responses in healthy adult dogs. Thirty-two dogs were randomly assigned to four dietary treatments for 28 days: control, 1%CT, 2%CT, or 2%CP (n = 8/group). No adverse effects were observed following CP or CT supplementation (p &gt; 0.05). Alpha diversity remained unchanged, whereas beta diversity was significantly influenced by treatment (R2 = 0.049, p = 0.006) and sampling time (R2 = 0.066, p = 0.001). Selected bacterial taxa showed source-dependent differences. LEfSe identified Escherichia-Shigella as a bacterial biomarker in the coffee pulp pectin group, with no clinical abnormalities observed; however, its higher abundance at baseline suggests pre-existing differences rather than a supplementation effect. Bifidobacterium was identified as a biomarker in the 1%CT group and at day 14 in the 2%CT group. Despite distinct microbial responses compared with citrus pectin, CP was well tolerated without substantial changes in alpha diversity. These findings support coffee pulp as a promising novel and sustainable source of dietary pectin for canine nutrition.",
+      "affiliations": [
+        "Graduate Student in Animal Health and Biomedical Science Program, Faculty of Veterinary Medicine, Kasetsart University, Bangkok 10900, Thailand.",
+        "Independent Researcher, Pathum Thani 12130, Thailand.",
+        "Division of Medical Bioinformatics, Research Department, Faculty of Medicine, Siriraj Hospital, Mahidol University, Bangkok 10700, Thailand.",
+        "Department of Physiology, Faculty of Veterinary Medicine, Kasetsart University, Bangkok 10900, Thailand.",
+        "Department of Anatomy, Faculty of Veterinary Medicine, Kasetsart University, Bangkok 10900, Thailand."
+      ],
+      "keywords": [
+        "coffee pulp",
+        "dog nutrition",
+        "pectin",
+        "prebiotic"
+      ],
+      "mesh": [],
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
       "id": "43098659",
       "title": "Computed tomographic features and clinical outcome of a presumed subconjunctival hibernoma in a dog.",
       "authors": "Maloney SM, Walker MA, Wustefeld-Janssens BG",
@@ -774,6 +1021,32 @@
       "keywords": [],
       "mesh": [],
       "category": "anatomy",
+      "summary_ko": ""
+    },
+    {
+      "id": "43169894",
+      "title": "Protecting cat welfare and owner wellbeing: a qualitative study informing a neuroinclusive support framework for behaviour-related relinquishment risk.",
+      "authors": "Kargas N, Hatam EV, Mills DS, Barcelos AM",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 26",
+      "sortdate": "2026-11-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43169894/",
+      "abstract": "INTRODUCTION: Cat behavioural issues can place considerable strain on human-cat relationships, with potential consequences for owner wellbeing, household safety, cat welfare, and retention. Although previous research has identified behavioural problems, owner circumstances, housing, finances, and household composition as factors associated with companion animal relinquishment, little is known about cat owners' perceptions of the relationship between behavioural strain, relinquishment risk, and the forms of support they perceive as helpful, or how these might vary with neurodiversity. METHODS: This qualitative study aimed to examine cat owners' accounts of behaviour-related relinquishment pressure and perceived support needs and to integrate these accounts into a neuroinclusive cat welfare-support framework. The study analysed open-ended survey responses from a larger online survey of 1,942 cat owners, of whom 183 and 1,602, respectively, responded to the relinquishment-related and support/intervention-related open-ended questions. Participants were assigned to six analytical groups based on self-reported diagnostic or identity status, including autistic, attention deficit hyperactivity disorder (ADHD), co-occurring autism and ADHD, other neurodivergent, mental-health-condition, and non-neurodivergent groups. Using reflexive thematic analysis informed by a critical realist orientation, we examined participants' accounts of why behavioural problems might lead to relinquishment consideration and what forms of support could improve owner wellbeing and reduce relinquishment risk. Group patterns were interpreted cautiously as exploratory and descriptive, with emphasis on shared cross-group pressures and accessibility considerations rather than diagnostic differences. RESULTS: Themes suggested that relinquishment pressure emerged through intersecting concerns about owner and household wellbeing, cat welfare, safety and risk of harm, financial and practical limitations, and environmental mismatch or unresolved behavioural problems. Support needs appeared to cluster around accessible professional behavioural support, peer and community support, education and early intervention, digital and technological resources, home-based guidance, and financial or structural support. Cross-cutting patterns highlighted ethical responsibility towards cats, reciprocal links between owner mental health and cat behaviour, and moral expectations of responsible cat ownership. DISCUSSION: The findings support a neuroinclusive cat welfare-support framework in which veterinarians, behaviourists, shelters, rescues, and other cat welfare organisations provide accessible, affordable, non-judgemental, and behaviourally informed support while recognising that ethical rehoming may sometimes be necessary when welfare or safety cannot be protected.",
+      "affiliations": [
+        "Department of Cognitive Sciences, United Arab Emirates University, Al Ain, United Arab Emirates.",
+        "School of Natural Sciences, University of Lincoln, Lincoln, United Kingdom."
+      ],
+      "keywords": [
+        "cat behaviour",
+        "cat welfare",
+        "human&#x2013;animal bond",
+        "neurodiversity",
+        "owner wellbeing",
+        "relinquishment",
+        "veterinary social science"
+      ],
+      "mesh": [],
+      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
@@ -919,6 +1192,58 @@
       "summary_ko": ""
     },
     {
+      "id": "43175790",
+      "title": "Prevalence and Clinical Associations of Precontrast Renal Crest Hyperattenuation on Computed Tomography in Cats.",
+      "authors": "Bielawiec L, Saunders J, Kromhout K, Duchateau L, Bolen G, Stock E",
+      "journal": "Animals (Basel)",
+      "date": "2026 Nov 25",
+      "sortdate": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175790/",
+      "abstract": "Precontrast renal crest hyperattenuation (RCH) on computed tomography (CT) has been documented in dogs but not in cats. This retrospective study aimed to determine the prevalence of RCH in cats undergoing abdominal CT and to assess its association with urine specific gravity (USG), urinary pH, proteinuria, nephrolithiasis, and chronic kidney disease (CKD) status. Precontrast abdominal CT images of 59 cats from two referral hospitals were reviewed. RCH was defined as increased precontrast attenuation of the renal crest in at least one kidney and was evaluated subjectively and by Hounsfield unit measurements. RCH was present in 61.0% of cats (36/59; 95% CI, 48.3-72.4), bilaterally in 29 and unilaterally in 7. Cats with RCH had a higher median USG than cats without RCH (1.042 [IQR, 1.022-1.050] vs. 1.023 [IQR, 1.018-1.035]; p = 0.003), and CKD was less frequent in RCH-positive (4/36; 11.1%) than in RCH-negative cats (10/23; 43.5%) (OR = 0.17; 95% CI, 0.03-0.71; p = 0.010); both variables remained associated with RCH after mutual adjustment in a multivariable model. RCH was not significantly associated with nephrolithiasis, urinary pH, or proteinuria. RCH is a common finding in cats, associated with higher USG and less frequent in cats with CKD, suggesting a possible relationship with urine concentration; however, it should not be interpreted as an independent indicator of normal renal function.",
+      "affiliations": [
+        "Department of Morphology, Imaging, Orthopedics, Rehabilitation and Nutrition, Faculty of Veterinary Medicine, Ghent University, Salisburylaan 133, 9820 Merelbeke, Belgium.",
+        "Department of Nutrition, Genetics and Ethology, Faculty of Veterinary Medicine, Ghent University, Salisburylaan 133, 9820 Merelbeke, Belgium.",
+        "Teaching and Clinical Department of Companion Animals, Faculty of Veterinary Medicine, University of Li&#xe8;ge, Quartier Vall&#xe9;e 2, Avenue de Cureghem 3, 4000 Li&#xe8;ge, Belgium."
+      ],
+      "keywords": [
+        "cat",
+        "chronic kidney disease",
+        "computed tomography",
+        "hyperattenuation",
+        "kidney",
+        "renal crest",
+        "urine specific gravity"
+      ],
+      "mesh": [],
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43175789",
+      "title": "Acid-Base, Electrolyte, and Echocardiographic Profiles in Cats with Stage C Hypertrophic Cardiomyopathy and Their Association with Cardiac Mortality.",
+      "authors": "Naseri A, Ider M, Sahin HB, Ozvar SS, Durgut MK, Iyigun SS, Balci B, Akyuz E",
+      "journal": "Animals (Basel)",
+      "date": "2026 Nov 25",
+      "sortdate": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175789/",
+      "abstract": "This study compared venous blood gas, lactate, and electrolyte profiles between healthy cats and cats with Stage C hypertrophic cardiomyopathy (HCM) and investigated their relationships with echocardiographic findings and three-month cardiac mortality. Fifty client-owned cats (40 with Stage C HCM and cardiogenic pulmonary edema; 10 healthy controls) were prospectively enrolled. Laboratory and echocardiographic variables were compared between groups, and factors associated with mortality were evaluated. Cats with HCM had lower venous pH and higher PvCO2 than controls, whereas other laboratory variables did not differ significantly. Left atrial enlargement, impaired diastolic indices, and higher LVOT Vmax were observed in HCM cats, while no laboratory-echocardiographic correlations remained significant after correction for multiple comparisons. Fourteen cats died of cardiac causes during follow-up, and arterial thromboembolism (ATE) was associated with higher mortality (OR, 7.56; p = 0.007). In the primary multivariable model, lower HCO3- and higher LVOT Vmax were associated with mortality. After adjustment for concurrent ATE, LVOT Vmax remained associated with mortality (p = 0.007), whereas the association with HCO3- was attenuated (p = 0.067). Cats with Stage C HCM exhibited altered venous pH and PvCO2, while HCO3- showed an ATE-dependent association with mortality and LVOT Vmax remained a potentially useful prognostic indicator.",
+      "affiliations": [
+        "Department of Internal Medicine, Faculty of Veterinary Medicine, Selcuk University, Konya 42250, T&#xfc;rkiye.",
+        "Department of Internal Medicine, Faculty of Veterinary Medicine, Kafkas University, Kars 36100, T&#xfc;rkiye."
+      ],
+      "keywords": [
+        "arterial thromboembolism",
+        "bicarbonate",
+        "cardiogenic pulmonary edema",
+        "echocardiography",
+        "left ventricular outflow tract velocity",
+        "venous blood gas analysis"
+      ],
+      "mesh": [],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
       "id": "43072789",
       "title": "Radiographic vertebral heart size in clinically healthy Shiba Inu dogs.",
       "authors": "Maruyama I, Uemura A, Nakata TM, Yoshida T",
@@ -992,6 +1317,95 @@
       ],
       "mesh": [],
       "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43175777",
+      "title": "Radiographic Features of Feline Pericardial Effusion: Qualitative Characterization and Quantitative Assessment.",
+      "authors": "Guglielmini C, Perfetti S, Romito G, Arcuri G, Poser H, Piroli F, Valente C, Linta N, Diana A",
+      "journal": "Animals (Basel)",
+      "date": "2026 Nov 24",
+      "sortdate": "2026-11-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175777/",
+      "abstract": "Pericardial effusion (PE) is uncommon in cats, and its thoracic radiographic manifestations are poorly characterized. This retrospective multicenter study described qualitative and quantitative radiographic features in cats with echocardiographically confirmed PE and assessed their diagnostic performance. Seventy-five cats were eligible for qualitative assessment; 44 had complete measurements and were compared with 22 healthy cats and 58 cats with cardiac disease without PE. Cardiomyopathies were identified in 49/75 cats (65.3%), and 74/75 (98.7%) had mild PE. Cardiomegaly occurred in 64/75 (85.3%); a rounded silhouette was present in 41/75 (54.7%) and partially present in another 14/75 (18.7%). For distinguishing PE from cardiac disease without PE, the lateral sphericity index had an area under the receiver operating characteristic curve (AUC) of 0.72 (95% confidence interval [CI], 0.62-0.82), and the global sphericity index had an AUC of 0.72 (95% CI, 0.61-0.82). These indices showed only moderate discrimination and require external validation. In this predominantly mild PE population with assessable radiographs, radiography may contribute to clinical suspicion but cannot replace echocardiography.",
+      "affiliations": [
+        "Department of Animal Medicine, Production and Health, University of Padova, Viale dell'Universit&#xe0; 16, 35020 Legnaro, PD, Italy.",
+        "Department of Veterinary Medical Sciences, Alma Mater Studiorum-Universit&#xe0; di Bologna, Via Tolara di Sopra 50, 40064 Ozzano Emilia, BO, Italy."
+      ],
+      "keywords": [
+        "cardiac disease",
+        "cardiomyopathy",
+        "echocardiography",
+        "feline",
+        "pericardial disorders",
+        "thoracic radiography"
+      ],
+      "mesh": [],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43175769",
+      "title": "Anaesthetic Management and 48-Hour Outcomes in Dogs with Gastric Dilatation-Volvulus: A Multicentre Cohort Study.",
+      "authors": "Redondo JI, Otero PE, Viscasillas J, Belda E, Martínez-Taboada F",
+      "journal": "Animals (Basel)",
+      "date": "2026 Nov 24",
+      "sortdate": "2026-11-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175769/",
+      "abstract": "This secondary analysis of the prospective COMPLRED cohort describes anaesthetic management and outcomes in 185 dogs with confirmed gastric dilatation-volvulus from 50 centres in nine countries. The study protocol specified outcome recording from premedication until 48 h after extubation. Partial intravenous anaesthesia (PIVA) was used in 129 dogs, inhalational maintenance without a continuous intravenous adjunct (INH) in 51 and parenteral-only anaesthesia in five. Mechanical ventilation was used in 112 dogs and locoregional anaesthesia in 49. Outcomes were ALIVE (n = 159), anaesthesia-related or potentially related death (DEAD; n = 11), euthanasia (EUT; n = 14) and surgery- or disease-attributed death (SURG; n = 1). All-cause non-survival was 26/185 (14.1%; exact 95% CI, 9.4-19.9%), and the full-cohort DEAD proportion was 11/185 (5.9%; exact 95% CI, 3.0-10.4%). The conditional DEAD-versus-ALIVE comparison excluded EUT and SURG and included 170 dogs. Associations for both outcome definitions were explored using Firth logistic regression with ordinal ASA physical status adjustment and nominal 95% confidence intervals. Nine DEAD outcomes informed the INH/PIVA comparison and five the within-PIVA comparison. Sparse events, treatment selection, uncertain exposure timing and limited within-centre overlap restricted interpretation of these associations. The study provides a multicentre description of anaesthetic practice and 48 h outcomes in dogs with gastric dilatation-volvulus.",
+      "affiliations": [
+        "Departamento Medicina y Cirug&#xed;a Animal, Facultad de Veterinaria, Universidad Cardenal Herrera-CEU, CEU Universities, 46115 Valencia, Spain.",
+        "Department of Anaesthesiology and Pain Management, Facultad de Ciencias Veterinarias, Universidad de Buenos Aires, Buenos Aires C1427CWN CABA, Argentina.",
+        "Escuela de Medicina Veterinaria, Facultad de Ciencias de la Vida, Universidad Andr&#xe9;s Bello, Santiago 8370000, Chile.",
+        "Anicura Valencia Sur Hospital Veterinario, Picassent 28, 46460 Silla Valencia, Spain.",
+        "Departamento de Medicina y Cirug&#xed;a Animal, Facultad de Veterinaria, Universidad de Murcia, 30100 Murcia, Spain.",
+        "Sydney School of Veterinary Science, University of Sydney, Sydney, NSW 2050, Australia."
+      ],
+      "keywords": [
+        "anaesthesia",
+        "canine",
+        "gastric dilatation-volvulus",
+        "lidocaine",
+        "multicentre study",
+        "partial intravenous anaesthesia",
+        "perioperative mortality"
+      ],
+      "mesh": [],
+      "category": "anesthesia",
+      "summary_ko": ""
+    },
+    {
+      "id": "43173051",
+      "title": "Prediction of stage B2 myxomatous mitral valve disease without an echocardiogram in dogs using a combination of clinical and radiographic variables: a retrospective multicenter study.",
+      "authors": "Gordon SG, Wilson BF, Vitt JP, Saunders AB, Wesselowski S, Achen SE, Fries RC, Winter RL, Rhinehart JD, Samper IS",
+      "journal": "J Vet Cardiol",
+      "date": "2026 Nov 24",
+      "sortdate": "2026-11-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173051/",
+      "abstract": "INTRODUCTION/OBJECTIVES: Pimobendan prolongs the preclinical period of myxomatous mitral valve disease (MMVD) in dogs with cardiomegaly consistent with stage B2. Echocardiography is the gold standard for staging but is not always available. We aimed to identify vertebral heart size (VHS) and vertebral left atrial size (VLAS) cutoffs and develop multivariable models to predict echocardiographic cardiomegaly consistent with stage B2. ANIMALS, MATERIALS AND METHODS: Physical examination and demographic data and clinical stage of MMVD (B1, B2, C, D) were extracted from electronic medical records of 896 client-owned dogs diagnosed with MMVD by echocardiography. Dogs were classified as group 1 (short-axis left atrial-to-aortic ratio [LA:Ao] &lt;1.6 or normalized left ventricular internal dimension in diastole [LVIDDn] &lt;1.7) or group 2 (LA:Ao &#x2265; 1.6 and LVIDDn &#x2265; 1.7). Right lateral radiographs were used to measure VHS and VLAS. Receiver operating characteristic, multivariable logistic regression, and decision tree analysis were performed. RESULTS: Vertebral heart size, VLAS, and their sum (VHS+VLAS) discriminated between group 1 and group 2, with areas under the curve of 0.815, 0.823, and 0.847 respectively. Murmur grade, VLAS, VHS, and age were retained in the multivariable models. STUDY LIMITATIONS: Because this retrospective study included only dogs evaluated in referral hospitals, findings may not fully generalize to primary care settings. CONCLUSIONS: Vertebral heart size and VLAS can help identify dogs with echocardiographic cardiomegaly consistent with stage B2 MMVD stage assignment, and combining these measurements with murmur grade and age improves predictive accuracy.",
+      "affiliations": [
+        "Department of Small Animal Clinical Sciences, College of Veterinary Medicine &amp; Biomedical Sciences, Texas A&amp;M University, 4474 TAMU, College Station, TX 77843-4474, USA. Electronic address: sgordon@cvm.tamu.edu.",
+        "VCA South Shore Weymouth Animal Hospital in Boston, MA, USA.",
+        "Heart of Veterinary Cardiology PLLC, LAASER, Friendship Hospital for Animals, USA.",
+        "Department of Small Animal Clinical Sciences, College of Veterinary Medicine &amp; Biomedical Sciences, Texas A&amp;M University, 4474 TAMU, College Station, TX 77843-4474, USA.",
+        "Blue Pearl Specialty and Emergency Pet Hospital, Southfield, MI, USA.",
+        "College of Veterinary Medicine, University of Illinois, Urbana and Champaign, IL, USA.",
+        "Department of Clinical Sciences, College of Veterinary Medicine, Auburn University Auburn, AL, USA.",
+        "Department of Veterinary Clinical Sciences, College of Veterinary Medicine, The Ohio State University, Columbus, OH, USA.",
+        "Massachusetts Veterinary Referral Hospital, Woburn, MA, USA.",
+        "Cardiovetcare, PLLC, Boston, MADepartment of Small Animal Clinical Sciences, College of Veterinary Medicine, University of Florida, Gainesville, FL, USA.",
+        "The Animal Cardiology Center, Brooklyn NY, USA.",
+        "Thrive Pet Healthcare Specialists North Scottsdale, Scottsdale, AZ, USA."
+      ],
+      "keywords": [
+        "Canine",
+        "Degenerative",
+        "Heart failure",
+        "Vertebral heart size",
+        "Vertebral left atrial size"
+      ],
+      "mesh": [],
+      "category": "cardiac",
       "summary_ko": ""
     },
     {
@@ -5241,6 +5655,36 @@
       "summary_ko": ""
     },
     {
+      "id": "43172950",
+      "title": "Infective Endocarditis of the Tricuspid Valve in a Dog: A Case Report.",
+      "authors": "Fukai Y, Komiya T, Katada A, Nakamura K, Mori T",
+      "journal": "J Am Anim Hosp Assoc",
+      "date": "2026 Nov 01",
+      "sortdate": "2026-11-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172950/",
+      "abstract": "We report a case of an 8 yr old Cavalier King Charles spaniel that developed infective endocarditis (IE) of the tricuspid valve. The dog presented with lethargy and decreased appetite. Ten months before presentation, the dog had been diagnosed with Dirofilaria immitis infection and stage B2 myxomatous mitral valve degeneration at a previous hospital, and treatment with doxycycline and pimobendan had been initiated. Two months later, the dog was presented to our hospital, where adult heartworms were identified in the pulmonary artery and right ventricle. The tricuspid regurgitation velocity was 2.7 m/s. Six months after the initial diagnosis, adult heartworms were no longer detected, and pulmonary hypertension was absent. At presentation, the dog's body temperature was 39.7&#xb0;C, and an oscillating mass was identified on the right atrial side of the tricuspid valve. A tricuspid regurgitation velocity of 4.0 m/s and anatomical findings indicated pulmonary hypertension (group 4 acute pulmonary thromboembolism). Blood cultures yielded Group G Streptococcus, and the mass was identified as a vegetation, confirming IE. Antibiotic and antithrombotic therapy resulted in complete resolution of the vegetation by day 72. The dog survived &gt;1000 days, suggesting that previous D immitis infection may have predisposed the dog to tricuspid IE.",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43172893",
+      "title": "Hematogenous Polyostotic Bacterial Osteomyelitis in Two Juvenile Dogs.",
+      "authors": "Schlachet A, Burg-Personnaz J, Saint-Maxent M, Barge-Carmona P, Lutz B",
+      "journal": "J Am Anim Hosp Assoc",
+      "date": "2026 Nov 01",
+      "sortdate": "2026-11-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172893/",
+      "abstract": "Polyostotic osteomyelitis is a rare condition in dogs, and identification of the primary cause is challenging. Two young dogs were presented with acute bone pain and elevated body temperature. Advanced imaging, including computed tomography and MRI, revealed aggressive polyostotic bone lesions involving both the axial and the appendicular skeleton, consistent with osteomyelitis. Hematogenous bacterial spread was suspected in both cases. In the first case, a urinary tract infection was considered the primary source of infection, with Staphylococcus aureus identified from urine, blood, and bone biopsy cultures. In the second case, a traumatic rectal lesion with secondary abscesses was identified as the primary site of infection; Staphylococcus pseudintermedius was cultured from both the abscesses and blood cultures. These cases highlight the favorable outcome of hematogenous bacterial polyostotic osteomyelitis in two dogs managed with prolonged antibiotic therapy. Early implementation of advanced imaging and targeted sampling is recommended to facilitate timely and effective therapy.",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
       "id": "43085194",
       "title": "Pharmacological cardioversion of atrial flutter with oral sotalol in a dog.",
       "authors": "Cavalleri G, Oricco S, Quintavalla C, Apolloni I, Crosara S",
@@ -7900,7 +8344,18 @@
         "Vagal",
         "Vagus"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Sotalol",
+        "Flecainide",
+        "Dog Diseases",
+        "Atrial Fibrillation",
+        "Anti-Arrhythmia Agents",
+        "Male",
+        "Drug Therapy, Combination",
+        "Electrocardiography"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -8942,7 +9397,21 @@
         "SonoVue",
         "Variability"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Echocardiography",
+        "Heart Ventricles",
+        "Female",
+        "Contrast Media",
+        "Cardiomyopathy, Hypertrophic",
+        "Male",
+        "Cat Diseases",
+        "Reproducibility of Results",
+        "Sulfur Hexafluoride",
+        "Prospective Studies",
+        "Phospholipids"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -12964,7 +13433,17 @@
         "Interventional",
         "Vascular"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Suture Techniques",
+        "Femoral Artery",
+        "Female",
+        "Male",
+        "Femoral Vein",
+        "Prospective Studies",
+        "Carotid Arteries"
+      ],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -13542,19 +14021,19 @@
       "mesh": [
         "Animals",
         "Cats",
-        "Anti-Bacterial Agents",
-        "Escherichia coli",
-        "Amoxicillin-Potassium Clavulanate Combination",
-        "Cat Diseases",
-        "Longitudinal Studies",
-        "Cephalosporins",
-        "Escherichia coli Infections",
         "Female",
         "Male",
+        "Amoxicillin-Potassium Clavulanate Combination",
+        "Anti-Bacterial Agents",
+        "Cat Diseases",
+        "Cephalosporins",
         "Drug Resistance, Bacterial",
-        "Third Generation Cephalosporins",
+        "Escherichia coli",
+        "Escherichia coli Infections",
         "Feces",
-        "Second Generation Cephalosporins"
+        "Longitudinal Studies",
+        "Second Generation Cephalosporins",
+        "Third Generation Cephalosporins"
       ],
       "category": "internal",
       "summary_ko": ""
