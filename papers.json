@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 14:41 UTC",
-  "total": 12491,
+  "updated": "2026-12-15 16:12 UTC",
+  "total": 12500,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,148 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43189069",
+      "title": "Urinary biomarkers for assessing renal damage and fibrosis severity in cats with different stages of chronic kidney disease.",
+      "authors": "Maden M, Ider M, Gulersoy E, Or ME, Dokuzeylul B, Durgut MK, Bilgic B, Iyigun SS",
+      "journal": "Vet Rec",
+      "date": "2026 Dec 15",
+      "sortdate": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189069/",
+      "abstract": "BACKGROUND: Fibroblast growth factor-23 (FGF-23), together with the transforming growth factor-&#x3b2;1 (TGF-&#x3b2;)/Smad signalling pathway, plays a crucial role in renal fibrosis. This study aimed to evaluate the relationship between serum and urine biomarkers in cats with different stages of chronic kidney disease (CKD) and investigate the roles of FGF-23, TGF-&#x3b2; and peroxisome proliferator-activated receptor gamma coactivator-1 alpha (PGC-1&#x3b1;) in the assessment of renal damage and fibrosis. METHODS: Thirty-four cats were enrolled: eight healthy controls and 26 with CKD (IRIS Stage 2: n = 8; Stage 3: n = 9; Stage 4: n = 9). Serum and urinary concentrations of blood urea nitrogen, creatinine, symmetric dimethylarginine, phosphorus, urine protein-to-creatinine ratio and biomarkers (FGF-23, TGF-&#x3b2;1, PGC-1&#x3b1;, nitric oxide [NO], malondialdehyde [MDA]) were measured. RESULTS: Urinary biomarkers were higher in CKD cats than controls (p = 0.0001). In Stage 2 CKD, urinary TGF-&#x3b2;1, FGF-23, NO and MDA showed outstanding discrimination (AUC &gt; 0.900), while PGC-1&#x3b1; performed excellently (AUC: 0.861). In CKD Stages 3 and 4, all urinary biomarkers showed outstanding discriminatory ability (AUC &gt; 0.900). Urinary biomarkers demonstrated excellent-outstanding diagnostic performance (AUC: 0.861-1.000), whereas serum biomarkers performed poorly (AUC &lt; 0.700). LIMITATIONS: The study is limited by the small number of cats in each CKD stage group and the lack of histopathological confirmation of fibrosis. CONCLUSION: Urinary FGF-23, TGF-&#x3b2; and PGC-1&#x3b1; may provide insights into CKD-related pathophysiological processes, including alterations in phosphorus metabolism and fibrotic signalling pathways, in cats with CKD.",
+      "affiliations": [
+        "Department of Internal Medicine, Faculty of Veterinary Medicine, Selcuk University, Konya, Turkey.",
+        "Department of Internal Medicine, Faculty of Veterinary Medicine, Harran University, &#x15e;anl&#x131;urfa, Turkey.",
+        "Internal Medicine Department, Faculty of Veterinary Medicine, Istanbul University-Cerrahpasa, Istanbul, Turkey."
+      ],
+      "keywords": [
+        "CKD",
+        "TGF&#x2010;&#x3b2;/Smad signalling",
+        "feline",
+        "renal fibrosis",
+        "urinary biomarker"
+      ],
+      "mesh": [],
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189048",
+      "title": "The role of fenestration in acute canine thoracolumbar intervertebral disc extrusion: Part 1-Surgical approaches, clinical evidence and controversies.",
+      "authors": "Crowley JD, Freeman P, Walsh WR",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 15",
+      "sortdate": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189048/",
+      "abstract": "Intervertebral disc fenestration is widely performed as an adjunctive surgical procedure in canine acute thoracolumbar intervertebral disc extrusion (IVDE) to mitigate recurrence risk. However, substantial clinical variability persists regarding when, where, and how the procedure should be performed. This review presents an updated perspective on fenestration in acute canine thoracolumbar IVDE, synthesizing current evidence for fenestration of the affected disc space versus adjacent or distant disc spaces, variations in surgical technique, and the lack of standardization in clinical practice. Evidence supporting fenestration of the affected disc space, although derived from few direct studies, consistently supports its role in mitigating same-site re-extrusion. In contrast, for prophylactic fenestration of adjacent or distant, clinically unaffected disc spaces to prevent new-site extrusions, overall evidence remains low to moderate despite multiple retrospective studies and a single randomized controlled trial. A lack of consensus persists regarding which additional discs to target, whether based on radiographic calcification, magnetic resonance imaging (MRI) appearance, or anatomical proximity, and procedural definitions, which range from simple annulotomy to extensive nucleus pulposus removal. The clinical rationale and evidence base for same-site fenestration must be distinguished from prophylactic fenestration of adjacent or distant disc spaces to prevent new-site extrusion. Heterogeneity in definitions and techniques across the veterinary literature limits definitive conclusions regarding prophylactic efficacy. While same-site fenestration is supported by clinical consensus, multi-site prophylactic decisions remain largely guided by surgeon preference. Future research must prioritize standardized procedural definitions and prospective study designs to clarify optimal indications and techniques.",
+      "affiliations": [
+        "Surgical and Orthopedic Research Laboratories (SORL), Prince of Wales Clinical School, Faculty of Medicine, University of New South Wales (UNSW), Sydney, New South Wales, Australia.",
+        "Queensland Veterinary Specialists - Sunshine Coast, Warana, Queensland, Australia.",
+        "Department of Clinical Veterinary Medicine, Queen's Veterinary School Hospital, University of Cambridge, Cambridge, UK."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189032",
+      "title": "Prospective evaluation of thoracoscopic placement of ameroid ring constrictors for the attenuation of portoazygos shunts in dogs.",
+      "authors": "Carroll KA, McNamara KL, Fox-Alvarez WA, Nelson N, Scharf VF",
+      "journal": "Vet Surg",
+      "date": "2026 Dec 15",
+      "sortdate": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189032/",
+      "abstract": "OBJECTIVE: To evaluate the safety and feasibility of thoracoscopic ameroid ring constrictor (ARC) attenuation of portazygos (PA) shunts in dogs. STUDY DESIGN: Prospective clinical trial. ANIMALS: Eight client-owned dogs were prospectively enrolled at two university teaching hospitals. METHODS: Preoperative computed tomography angiography (CTA) and bloodwork were performed. Thoracoscopic PA shunt attenuation was performed in all dogs. Postoperative rechecks were performed at 3-month intervals until no persistent flow was seen on CTA and serum bile acids were within normal limits. RESULTS: Thoracoscopic ARC placement was successfully performed in all eight dogs without conversion or major intraoperative adverse events. Shunt attenuation was achieved in four of eight dogs by 3-months postoperatively and in five of eight dogs of dogs by 6 months postoperatively. Persistent shunting was observed in three of eight dogs at 3-months postoperatively due to portal hypertension and multiple acquired shunts (1), an additional anomalous vessel identified on CTA (1), and incomplete ARC attenuation of the PA shunt (1). Two dogs with persistent shunting underwent revision surgery via celiotomy and thoracotomy, respectively. CONCLUSION: Thoracoscopic PA shunt attenuation with an ARC is safe and feasible in dogs. CLINICAL SIGNIFICANCE: This minimally invasive approach allows for excellent visualization and surgical access of PA shunts in the right hemithorax. While the procedure is associated with a low risk of conversion, complex PA shunt morphology may be associated with persistent shunting.",
+      "affiliations": [
+        "Department of Clinical Sciences, College of Veterinary Medicine, North Carolina State University, Raleigh, North Carolina, USA.",
+        "Department of Small Animal Clinical Studies, College of Veterinary Medicine, University of Florida, Gainesville, Florida, USA.",
+        "Department of Molecular Biomedical Sciences, College of Veterinary Medicine, North Carolina State University, Raleigh, North Carolina, USA."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "surgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43188360",
+      "title": "Development and Clinical Validation of a Deep Learning-Based Auto-Segmentation Model for Target and Organ-at-Risk Delineation in Radiotherapy Planning of Canine and Feline Nasal Carcinoma.",
+      "authors": "Aumarm W, Theerapan W, Wattanagul N, Suntiwong S, Dechaworakul K, Wibulchan W, Thongsawad S",
+      "journal": "Vet Comp Oncol",
+      "date": "2026 Dec 14",
+      "sortdate": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188360/",
+      "abstract": "This study aimed to develop and evaluate a two-dimensional (2D) U-Net-based auto-segmentation model for delineating the gross tumour volume (GTV) and organs at risk (OARs) in canine and feline nasal tumours using computed tomography (CT) images. The model was trained using 56 CT datasets with expert-defined contours and fivefold cross-validation, and was evaluated on an independent hold-out test set of 13 datasets. Model performance was assessed using the Dice Similarity Coefficient (DSC), 95th percentile Hausdorff Distance (HD95) and Average Surface Distance (ASD), comparing automated contours with manual delineations by an experienced veterinary radiation oncologist. For GTV delineation, the model achieved a DSC of 0.72&#x2009;&#xb1;&#x2009;0.10 (95% CI, 0.66-0.79), HD95 of 3.67&#x2009;&#xb1;&#x2009;1.80&#x2009;mm (95% CI, 2.58-4.76) and ASD of 1.01&#x2009;&#xb1;&#x2009;0.48&#x2009;mm (95% CI, 0.72-1.30). For OAR segmentation, the model achieved a DSC of 0.92&#x2009;&#xb1;&#x2009;0.03 (95% CI, 0.90-0.94), HD95 of 1.33&#x2009;&#xb1;&#x2009;0.57&#x2009;mm (95% CI, 0.99-1.68) and ASD of 0.37&#x2009;&#xb1;&#x2009;0.17&#x2009;mm (95% CI, 0.26-0.47) for the brain and a DSC of 0.83&#x2009;&#xb1;&#x2009;0.07 (95% CI, 0.79-0.87), HD95 of 3.71&#x2009;&#xb1;&#x2009;1.84&#x2009;mm (95% CI, 2.59-4.82) and ASD of 1.22&#x2009;&#xb1;&#x2009;0.85&#x2009;mm (95% CI, 0.71-1.74) for the eyes. These results demonstrate good agreement between automated and manual delineations. The models generated contours for the GTV, brain and eyes in approximately 30&#x2009;s per case, which represents a potential for substantial time savings compared with manual delineation. In conclusion, the proposed U-Net auto-segmentation model demonstrates promising performance in delineating GTV and OARs in canine and feline nasal tumours, with predicted contours requiring review and editing by a radiation oncologist before clinical use. Its integration into clinical workflows has the potential to reduce contouring time, improve consistency and enhance the efficiency of radiation treatment planning in veterinary oncology.",
+      "affiliations": [
+        "Department of Companion Animals Clinical Sciences, Faculty of Veterinary Medicine, Kasetsart University, Bangkok, Thailand.",
+        "School of Radiological Technology, Faculty of Health Science Technology, Chulabhorn Royal Academy, Bangkok, Thailand.",
+        "Personalized Radiotherapy and Imaging in Medicine (PRIME) Research Center, Chulabhorn Royal Academy, Bangkok, Thailand.",
+        "Department of Radiation Oncology, Chulabhorn Hospital, Bangkok, Thailand.",
+        "Thainakarin Precision Oncology Center, Thainakarin Hospital, Bangkok, Thailand.",
+        "Medical Physics Program, Princess Srisavangavadhana Faculty of Medicine, Chulabhorn Royal Academy, Bangkok, Thailand."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43187967",
+      "title": "HSP90AA1 Expression and HSP90α Immunoreactivity in Canine Mammary Tumours.",
+      "authors": "Bhardwaj H, Kumar BVS, Singh C, Gupta K, Kashyap N, Kumar A",
+      "journal": "Vet Comp Oncol",
+      "date": "2026 Dec 14",
+      "sortdate": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187967/",
+      "abstract": "Canine mammary tumours (CMTs) are among the most common neoplasms in female dogs and exhibit considerable heterogeneity in their biological behaviour. Heat shock protein 90&#x3b1; (HSP90&#x3b1;), encoded by HSP90AA1, is a molecular chaperone implicated in tumour development and progression in several human cancers; however, its role in CMTs remains poorly understood. This study evaluated HSP90AA1 mRNA expression and HSP90&#x3b1; protein immunoreactivity in CMTs and examined the relationship between transcript and protein expression levels. Tumour (n&#x2009;=&#x2009;20) and healthy mammary gland tissues (n&#x2009;=&#x2009;20) from female dogs were subjected to histopathological examination, quantitative real-time PCR (qRT-PCR) and immunohistochemical analysis. Histopathological evaluation identified complex carcinoma as the predominant tumour type (40%), followed by anaplastic and papillary carcinomas (20% each). Relative expression analysis demonstrated a significant 4.61-fold upregulation of HSP90AA1 mRNA in CMT tissues compared to healthy mammary tissues (p&#x2009;&#x2264;&#x2009;0.05). Immunohistochemical evaluation revealed enhanced cytoplasmic HSP90&#x3b1; immunoreactivity in CMTs, with stronger staining generally observed in higher-grade lesions than in lower-grade lesions. A significant positive correlation was observed between HSP90AA1 transcript abundance and HSP90&#x3b1; protein immunoreactivity (Spearman's &#x3c1;&#x2009;=&#x2009;0.6970, p&#x2009;&lt;&#x2009;0.005). No significant differences in expression were detected among the tumour histotypes. The present findings demonstrate significant HSP90AA1 overexpression accompanied by enhanced HSP90&#x3b1; immunoreactivity in CMT tissues. To the best of our knowledge, this is the first report describing HSP90AA1/HSP90&#x3b1; expression in canine mammary neoplasia and provides preliminary evidence supporting its potential relevance in CMTs.",
+      "affiliations": [
+        "Department of Veterinary Physiology and Biochemistry, Guru Angad Dev Veterinary and Animal Sciences University, Ludhiana, India.",
+        "College of Animal Biotechnology, Guru Angad Dev Veterinary and Animal Sciences University, Ludhiana, India.",
+        "Department of Veterinary Pathology, Guru Angad Dev Veterinary and Animal Sciences University, Ludhiana, India.",
+        "Department of Veterinary Surgery and Radiology, Guru Angad Dev Veterinary and Animal Sciences University, Ludhiana, India."
+      ],
+      "keywords": [
+        "HSP90AA1",
+        "HSP90&#x3b1;",
+        "biomarker",
+        "canine mammary tumour",
+        "gene expression",
+        "immunohistochemistry",
+        "veterinary oncology"
+      ],
+      "mesh": [],
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43187062",
+      "title": "Plasma Metabolomic Profiling of Canine Mammary Tumours: Diagnostic Biomarkers and Metabolic Signatures.",
+      "authors": "Çolakoğlu HE, Reçber T, Nemutlu E, Esen A, Alçığır ME, Anteplioğlu T, Yazlık MO, Özmen Ö, Fidan Ç, Devrim E",
+      "journal": "Vet Comp Oncol",
+      "date": "2026 Dec 14",
+      "sortdate": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187062/",
+      "abstract": "Canine mammary tumours (CMTs) are common neoplasms in intact female dogs and represent a valuable translational model for human breast cancer. This study aimed to identify metabolic alterations associated with tumour presence and metastasis using untargeted metabolomics. Plasma samples from healthy dogs (n&#x2009;=&#x2009;20) and dogs with mammary tumours without (n&#x2009;=&#x2009;20) or with distant metastasis (n&#x2009;=&#x2009;20) were analysed using complementary GC-MS and LC-qTOF-MS platforms. Multivariate statistical analyses and machine-learning-based ROC analyses were performed to evaluate metabolic differences and biomarker potential. A total of 306 metabolites were putatively annotated, of which 79 exhibited nominal between-group differences (p&#x2009;&lt;&#x2009;0.05). Compared with healthy controls, &#x3b1;-linolenic acid, gluconic acid, and trans-4-hydroxy-L-proline levels were increased in the non-metastatic group, whereas benzoic acid and 9-HODE levels were increased in the metastatic group. Tartaric acid, phenylethylamine, and gluconic acid levels were higher in metastatic than in non-metastatic dogs. Internally cross-validated ROC analyses yielded AUC values of 0.917 and 0.912 for healthy versus non-metastatic and healthy versus metastatic comparisons, respectively, whereas discrimination between metastatic and non-metastatic tumours was limited (AUC &lt;&#x2009;0.60). These findings highlight alterations in amino acid, lipid and energy metabolism associated with CMTs and identify potential candidate biomarkers. However, age-related confounding, histopathological heterogeneity, and the absence of external validation warrant cautious interpretation. Further targeted analyses and validation in independent, age-matched cohorts are required to establish their clinical utility.",
+      "affiliations": [
+        "Department of Obstetrics and Gynaecology, Faculty of Veterinary Medicine, Ankara University, Ankara, T&#xfc;rkiye.",
+        "Department of Analytical Chemistry, Faculty of Pharmacy, Hacettepe University, Ankara, T&#xfc;rkiye.",
+        "Department of Pathology, Faculty of Veterinary Medicine, K&#x131;r&#x131;kkale University, K&#x131;r&#x131;kkale, T&#xfc;rkiye.",
+        "Department of Genetics, Faculty of Veterinary Medicine, Ankara University, Ankara, T&#xfc;rkiye.",
+        "Department of Medical Biochemistry, Faculty of Medicine, Nam&#x131;k Kemal University, Tek&#x131;rda&#x11f;, T&#xfc;rkiye.",
+        "Department of Medical Biochemistry, Faculty of Medicine, Ankara University, Ankara, T&#xfc;rkiye.",
+        "Department of Biostatistics, Faculty of Veterinary Medicine, Hatay Mustafa Kemal University, Hatay, T&#xfc;rkiye."
+      ],
+      "keywords": [
+        "canine",
+        "diagnosis",
+        "mammary tumour",
+        "metabolomic",
+        "prognosis"
+      ],
+      "mesh": [],
+      "category": "oncology",
+      "summary_ko": ""
+    },
     {
       "id": "43182092",
       "title": "Mechanical evaluation of tension band wire configuration resistance to fragment distraction in a tibial tuberosity osteotomy model.",
@@ -820,6 +962,87 @@
       ],
       "mesh": [],
       "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189520",
+      "title": "Case Report: Complete reconstruction of extensive traumatic nuchal ligament rupture in a dog using autologous fascia lata graft with suture tape augmentation.",
+      "authors": "Oh J, Yoon J, Bae S, Jeon Y, Kim DH, Jeong SM, Lee H, Jeong J",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 30",
+      "sortdate": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189520/",
+      "abstract": "This case report describes single-stage reconstruction of an extensive traumatic nuchal ligament rupture in an 8-year-old castrated male mixed-breed dog. The dog was referred approximately 2 weeks after a dog-bite injury for persistent cervical ventroflexion unresponsive to wound care and external coaptation. Advanced imaging revealed complete nuchal ligament rupture with tears of the left cervical epaxial muscles. At surgery, approximately 4 weeks after the injury, the retracted stumps left a defect of approximately 4 cm that could not be closed without excessive tension. A folded autologous fascia lata graft was secured to the stumps with bidirectional Krackow sutures in a Giftbox configuration and augmented with a 2 mm suture tape anchored to the C2 spinous process and the T1-T2 supraspinous ligament, with fixation performed in mild cervical extension. A cervicothoracic orthosis was used and gradually discontinued by 5 months postoperatively. Cervical posture improved from the immediate postoperative period, magnetic resonance imaging at 4 months showed an intact reconstruction, and normal head carriage was maintained at 8 months. In this dog, fascia lata graft reconstruction with suture tape augmentation was associated with a favorable outcome and may be an option for nuchal ligament defects that cannot be repaired primarily.",
+      "affiliations": [
+        "College of Veterinary Medicine, Chungnam National University, Daejeon, Republic of Korea.",
+        "Department of Clinical Sciences, Faculty of Veterinary Medicine, Utrecht University, Utrecht, Netherlands."
+      ],
+      "keywords": [
+        "Krackow suture",
+        "cervical reconstruction",
+        "dog",
+        "fascia lata graft",
+        "giftbox technique",
+        "nuchal ligament rupture",
+        "suture tape augmentation"
+      ],
+      "mesh": [],
+      "category": "surgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189330",
+      "title": "Quantitative assessment of anterior segment structures in dogs with primary angle-closure glaucoma using ultrasound biomicroscopy.",
+      "authors": "Kim D, Kim S, Park KM",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 30",
+      "sortdate": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189330/",
+      "abstract": "Primary angle-closure glaucoma (PACG) is the predominant form of primary glaucoma in dogs, yet the structural basis for disease predisposition remains incompletely characterized. This study used ultrasound biomicroscopy (UBM) to compare anterior segment structures across PACG disease stages in dogs and to identify parameters associated with PACG risk. Sixty-two eyes from 41 dogs were prospectively allocated to normal (n&#x202f;=&#x202f;34), PACG-predisposed (n&#x202f;=&#x202f;19), and postcongestive PACG (n&#x202f;=&#x202f;9) groups. Eight UBM parameters of the iridocorneal angle, ciliary cleft, and ciliary body were measured, and inter-eye correlation was accounted for using generalized estimating equations. Compared with normal eyes, both PACG groups showed a larger iridocorneal angle (p&#x202f;&#x2264;&#x202f;0.0065) and a smaller angle-opening distance (p&#x202f;&#x2264;&#x202f;0.0310), and the iridocorneal angle also differed between the two PACG groups (p&#x202f;=&#x202f;0.0375). Ciliary cleft width, length, and area were significantly reduced in PACG-predisposed eyes (all p&#x202f;&#x2264;&#x202f;0.0002) and were absent in postcongestive PACG eyes, differing across all pairwise comparisons (all p&#x202f;&lt;&#x202f;0.0001). Ciliary body thickness was reduced in both PACG groups relative to normal eyes (p&#x202f;&#x2264;&#x202f;0.0004) and was lower in postcongestive PACG than in PACG-predisposed eyes (p&#x202f;=&#x202f;0.0270), whereas ciliary body length and area did not differ among groups. These findings indicate subclinical ciliary cleft narrowing and ciliary body thinning in PACG-predisposed fellow eyes that appeared clinically normal on gonioscopy. Ciliary cleft metrics and ciliary body thickness may serve as imaging indicators of PACG risk, and UBM may provide structural information complementary to gonioscopy.",
+      "affiliations": [
+        "Laboratory of Veterinary Surgery and Ophthalmology, College of Veterinary Medicine, Chungbuk National University, Cheongju, Republic of Korea.",
+        "Department of Surgical and Radiological Sciences, School of Veterinary Medicine, University of California Davis, Davis, CA, United States."
+      ],
+      "keywords": [
+        "anterior chamber",
+        "ciliary body atrophy",
+        "ciliary cleft",
+        "primary angle-closure glaucoma",
+        "ultrasound biomicroscopy"
+      ],
+      "mesh": [],
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43189152",
+      "title": "Development of an anatomical body coding scheme toward automated full-body pose estimation of domestic cats.",
+      "authors": "Farhat N, Bremhorst A, Zamansky A, van der Linden D, Finka L, Waterman J, Barcelos AM, Martvel G",
+      "journal": "Front Vet Sci",
+      "date": "2026 Nov 30",
+      "sortdate": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189152/",
+      "abstract": "Assessing welfare in domestic cats presents significant challenges due to their tendency to exhibit subtle behavioral cues that are difficult for human observers to reliably identify and interpret. This is particularly difficult in shelter settings, where stress and disease risks are high, many cats must be monitored under time constraints, and individual cats may be adversely affected by the observer effect due to fear of unfamiliar humans. Automated camera-based solutions offer a promising direction in animal welfare assessment, helping to obviate some of the core issues of manual approaches. However, realizing this potential requires foundational infrastructure for objective, quantitative measurement of body configuration. While prior work has established anatomy-based facial landmark detection for cats, no equivalent framework exists for whole-body postural analysis, despite the relevance of body posture to welfare-relevant states, including pain, stress, and fear. In the current study, we present the Cat Body Coding Scheme (CatBCS), which was initially defined with 42 anatomically informed keypoints spanning the face, cervical and thoracic spine, forelimbs, hindlimbs, and tail; and subsequently refined to 35 landmarks based on visibility and annotatability in a real-world shelter-based image dataset. The scheme was developed by a behavioral researcher and cat behavior and welfare specialists, with each landmark selected for its anatomical relevance to welfare-related postural features. We annotated 1,500 images of cats in shelter environments with the CatBCS scheme and trained 27 pose estimation models (YOLO, two-stage and DeepLabCut). A fine-tuned SuperAnimal-Quadruped network placed 84.5% of visible landmarks within 10% of the cat's size (72.0% when hidden landmarks were included), ahead of the best YOLO and two-stage models (81.0% each). CatBCS represents the first automated, anatomy-based full-body landmark framework, laying the foundation for future objective, standardized feline welfare assessment and monitoring systems in shelter and clinical settings.",
+      "affiliations": [
+        "Tech4Animals Lab, Faculty of Computer and Information Sciences, University of Haifa, Haifa, Israel.",
+        "Dogs and Science, The Canine Science Institute, Uitikon-Waldegg, Switzerland.",
+        "Department of Clinical Veterinary Science, Clinical Anesthesiology, Vetsuisse Faculty, University of Bern, Bern, Switzerland.",
+        "Department of Computer and Information Sciences, Northumbria University, Newcastle upon Tyne, United Kingdom.",
+        "Cats Protection, National Cat Centre, Chelwood Gate, Sussex, United Kingdom.",
+        "Department of Computing, J&#xf6;nk&#xf6;ping University, J&#xf6;nk&#xf6;ping, Sweden."
+      ],
+      "keywords": [
+        "anatomical landmarks",
+        "animal behavior",
+        "body posture",
+        "cat welfare",
+        "computer vision",
+        "deep learning",
+        "pose estimation",
+        "shelter cats"
+      ],
+      "mesh": [],
+      "category": "anatomy",
       "summary_ko": ""
     },
     {
@@ -5733,7 +5956,22 @@
       "abstract": "We report a case of an 8 yr old Cavalier King Charles spaniel that developed infective endocarditis (IE) of the tricuspid valve. The dog presented with lethargy and decreased appetite. Ten months before presentation, the dog had been diagnosed with Dirofilaria immitis infection and stage B2 myxomatous mitral valve degeneration at a previous hospital, and treatment with doxycycline and pimobendan had been initiated. Two months later, the dog was presented to our hospital, where adult heartworms were identified in the pulmonary artery and right ventricle. The tricuspid regurgitation velocity was 2.7 m/s. Six months after the initial diagnosis, adult heartworms were no longer detected, and pulmonary hypertension was absent. At presentation, the dog's body temperature was 39.7&#xb0;C, and an oscillating mass was identified on the right atrial side of the tricuspid valve. A tricuspid regurgitation velocity of 4.0 m/s and anatomical findings indicated pulmonary hypertension (group 4 acute pulmonary thromboembolism). Blood cultures yielded Group G Streptococcus, and the mass was identified as a vegetation, confirming IE. Antibiotic and antithrombotic therapy resulted in complete resolution of the vegetation by day 72. The dog survived &gt;1000 days, suggesting that previous D immitis infection may have predisposed the dog to tricuspid IE.",
       "affiliations": [],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Dirofilariasis",
+        "Tricuspid Valve",
+        "Anti-Bacterial Agents",
+        "Dirofilaria immitis",
+        "Endocarditis",
+        "Streptococcal Infections",
+        "Male",
+        "Tricuspid Valve Insufficiency",
+        "Doxycycline",
+        "Endocarditis, Bacterial",
+        "Female"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
@@ -5748,7 +5986,17 @@
       "abstract": "Polyostotic osteomyelitis is a rare condition in dogs, and identification of the primary cause is challenging. Two young dogs were presented with acute bone pain and elevated body temperature. Advanced imaging, including computed tomography and MRI, revealed aggressive polyostotic bone lesions involving both the axial and the appendicular skeleton, consistent with osteomyelitis. Hematogenous bacterial spread was suspected in both cases. In the first case, a urinary tract infection was considered the primary source of infection, with Staphylococcus aureus identified from urine, blood, and bone biopsy cultures. In the second case, a traumatic rectal lesion with secondary abscesses was identified as the primary site of infection; Staphylococcus pseudintermedius was cultured from both the abscesses and blood cultures. These cases highlight the favorable outcome of hematogenous bacterial polyostotic osteomyelitis in two dogs managed with prolonged antibiotic therapy. Early implementation of advanced imaging and targeted sampling is recommended to facilitate timely and effective therapy.",
       "affiliations": [],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Osteomyelitis",
+        "Dog Diseases",
+        "Anti-Bacterial Agents",
+        "Staphylococcal Infections",
+        "Male",
+        "Female",
+        "Staphylococcus"
+      ],
       "category": "imaging",
       "summary_ko": ""
     },
