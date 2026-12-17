@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 02:42 UTC",
+  "updated": "2026-12-17 06:19 UTC",
   "total": 12511,
   "categories": {
     "neurooncology": "신경종양",
@@ -80,6 +80,33 @@
       "summary_ko": ""
     },
     {
+      "id": "43192891",
+      "title": "Effect of sedation with dexmedetomidine and methadone on renal resistive and pulsatility indices in non-azotemic healthy dogs.",
+      "authors": "Ortiz-Gutiérrez J, Portero-Fuentes M, Bustamante Domínguez R, Fominaya García H, Daza González MÁ",
+      "journal": "Vet J",
+      "date": "2026 Dec 16",
+      "sortdate": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192891/",
+      "abstract": "The Renal Resistive Index (RRI) and the Renal Pulsatility Index (RPI) are valuable tools for the early diagnosis and monitoring of acute kidney injury and the assessment of chronic kidney disease. They also provide prognostic information in extrarenal conditions such as arterial hypertension. However, measurement of these indices is highly patient-dependent, and sedation is often required to perform the procedure reliably in dogs. However, few studies have investigated the impact of sedation on these parameters. The primary aim of this study was to determine whether RRI and RPI are affected by sedation with a combination of dexmedetomidine (3-5&#x202f;&#xb5;g/kg) and methadone (0.3&#x202f;mg/kg), administered intramuscularly. To this end, measurements were performed on 30 healthy dogs scheduled for elective surgery in a conscious state, and again 15&#x202f;min after sedation. Sedation induced significant increases in both indices, with RRI increasing by 0.018 units (p&#x202f;=&#x202f;0.019) and RPI by 0.138 units (p&#x202f;=&#x202f;0.005). Differences in spectral waveform morphology were also observed between conscious and sedated states. Changes in the indices were not correlated with alterations in heart rate or arterial blood pressure. The success rate of obtaining valid measurements was 73.8% in conscious dogs and 100% in sedated dogs. Measurements were considered valid when obtained from a spectral trace containing at least three cardiac cycles with consistent morphology and blood flow velocities and no artefacts. These results indicate that sedation with dexmedetomidine and methadone might affect RRI and RPI and should therefore be considered when interpreting these indices. Nevertheless, the substantial improvement in the success rate under sedation emphasizes the need to investigate alternative sedation protocols that minimally affect renal Doppler parameters.",
+      "affiliations": [
+        "Animal Medicine and Surgery department, Veterinary Medicine School, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain; Small Animal Emergency and ICU Service, Complutense Veterinary Clinical Teaching Hospital, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain. Electronic address: jorgor01@ucm.es.",
+        "Animal Medicine and Surgery department, Veterinary Medicine School, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain; Small Animal Emergency and ICU Service, Complutense Veterinary Clinical Teaching Hospital, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain.",
+        "Anaesthesiology Service, Veterinary Department, Biomedical and Health Sciences Faculty, Universidad Europea de Madrid, Villaviciosa de Od&#xf3;n, Spain.",
+        "Animal Medicine and Surgery department, Veterinary Medicine School, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain; Diagnostic Imaging Service, Complutense Veterinary Clinical Teaching Hospital, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain; AniCura Vetsia Veterinary Hospital, C Galileo 3, Madrid 28914, Spain.",
+        "Small Animal Emergency and ICU Service, Complutense Veterinary Clinical Teaching Hospital, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain."
+      ],
+      "keywords": [
+        "Dog",
+        "Kidney",
+        "Pulsatility index",
+        "Resistive index",
+        "Sedation"
+      ],
+      "mesh": [],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
       "id": "43189069",
       "title": "Urinary biomarkers for assessing renal damage and fibrosis severity in cats with different stages of chronic kidney disease.",
       "authors": "Maden M, Ider M, Gulersoy E, Or ME, Dokuzeylul B, Durgut MK, Bilgic B, Iyigun SS",
@@ -140,33 +167,6 @@
       "keywords": [],
       "mesh": [],
       "category": "surgery",
-      "summary_ko": ""
-    },
-    {
-      "id": "43192891",
-      "title": "Effect of sedation with dexmedetomidine and methadone on renal resistive and pulsatility indices in non-azotemic healthy dogs.",
-      "authors": "Ortiz-Gutiérrez J, Portero-Fuentes M, Domínguez RB, García HF, González MÁD",
-      "journal": "Vet J",
-      "date": "2026 Dec 15",
-      "sortdate": "2026-12-15",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192891/",
-      "abstract": "The Renal Resistive Index (RRI) and the Renal Pulsatility Index (RPI) are valuable tools for the early diagnosis and monitoring of acute kidney injury and the assessment of chronic kidney disease. They also provide prognostic information in extrarenal conditions such as arterial hypertension. However, measurement of these indices is highly patient-dependent, and sedation is often required to perform the procedure reliably in dogs. However, few studies have investigated the impact of sedation on these parameters. The primary aim of this study was to determine whether RRI and RPI are affected by sedation with a combination of dexmedetomidine (3-5&#xb5;g/kg) and methadone (0.3mg/kg), administered intramuscularly. To this end, measurements were performed on 30 healthy dogs scheduled for elective surgery in a conscious state, and again 15minutes after sedation. Sedation induced significant increases in both indices, with RRI increasing by 0.018 units (p = 0.019) and RPI by 0.138 units (p = 0.005). Differences in spectral waveform morphology were also observed between conscious and sedated states. Changes in the indices were not correlated with alterations in heart rate or arterial blood pressure. The success rate of obtaining valid measurements was 73.8% in conscious dogs and 100% in sedated dogs. Measurements were considered valid when obtained from a spectral trace containing at least three cardiac cycles with consistent morphology and blood flow velocities and no artefacts. These results indicate that sedation with dexmedetomidine and methadone might affect RRI and RPI and should therefore be considered when interpreting these indices. Nevertheless, the substantial improvement in the success rate under sedation emphasizes the need to investigate alternative sedation protocols that minimally affect renal Doppler parameters.",
-      "affiliations": [
-        "Animal Medicine and Surgery department, Veterinary Medicine School, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain; Small Animal Emergency and ICU Service, Complutense Veterinary Clinical Teaching Hospital, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain. Electronic address: jorgor01@ucm.es.",
-        "Animal Medicine and Surgery department, Veterinary Medicine School, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain; Small Animal Emergency and ICU Service, Complutense Veterinary Clinical Teaching Hospital, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain.",
-        "Anaesthesiology Service, Veterinary Department, Biomedical and Health Sciences Faculty, Universidad Europea de Madrid, Villaviciosa de Od&#xf3;n, Spain.",
-        "Animal Medicine and Surgery department, Veterinary Medicine School, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain; Diagnostic Imaging Service, Complutense Veterinary Clinical Teaching Hospital, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain; AniCura Vetsia Veterinary Hospital, C Galileo 3, Madrid 28914, Spain.",
-        "Small Animal Emergency and ICU Service, Complutense Veterinary Clinical Teaching Hospital, Complutense University, Avda Puerta del Hierro sn, Madrid 28040, Spain."
-      ],
-      "keywords": [
-        "dog",
-        "kidney",
-        "pulsatility index",
-        "resistive index",
-        "sedation"
-      ],
-      "mesh": [],
-      "category": "cardiac",
       "summary_ko": ""
     },
     {
