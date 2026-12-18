@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 06:19 UTC",
-  "total": 12511,
+  "updated": "2026-12-18 01:43 UTC",
+  "total": 12516,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -104,6 +104,44 @@
       ],
       "mesh": [],
       "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43200584",
+      "title": "A preliminary evaluation of D-dimer and ferritin concentrations in dogs with non-associative immune-mediated polyarthritis.",
+      "authors": "Black V, Milodowski EJ, Katsikioti P, Packham LAF",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 16",
+      "sortdate": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200584/",
+      "abstract": "OBJECTIVES: D-dimer and ferritin concentrations are increased in humans with systemic juvenile idiopathic arthritis and correlate with disease activity and prognosis. These biomarkers may also be increased in canine immune-mediated polyarthritis and could potentially have prognostic utility in affected dogs. This prospective observational study aimed to evaluate D-dimer and ferritin concentrations in dogs with newly diagnosed non-associative immune-mediated polyarthritis and to assess for associations with C-reactive protein concentration, drug-free remission and relapse. MATERIALS AND METHODS: Seventeen dogs were recruited from a single referral centre in the United Kingdom between December 2021 and June 2023. Dogs were diagnosed based on neutrophilic inflammation in multiple joints following exclusion of erosive disease and putative infectious, neoplastic or inflammatory triggers. Residual blood samples were stored and analysed in batches for D-dimer and ferritin concentrations. RESULTS: D-dimer concentrations exceeded the reference interval in six of 17 dogs (35.3%), while ferritin concentrations exceeded the reference interval in ten of 17 dogs (58.8%). Median D-dimer concentration was 417&#x2009;ng/mL (interquartile range 348 to 616&#x2009;ng/mL; reference interval 0 to 575&#x2009;ng/mL) and median ferritin concentration was 545&#x2009;ng/mL (interquartile range 366 to 706&#x2009;ng/mL; reference interval 89 to 489&#x2009;ng/mL). Neither biomarker correlated significantly with C-reactive protein concentration or was associated with drug-free remission or relapse during follow-up. CLINICAL SIGNIFICANCE: Although ferritin and D-dimer concentrations were increased in some dogs with non-associative immune-mediated polyarthritis which may support some shared immunopathogenesis to human systemic juvenile idiopathic arthritis, neither biomarker predicted remission or relapse and therefore measurement for prognostication cannot currently be recommended.",
+      "affiliations": [
+        "Langford Vets, University of Bristol, Bristol, UK.",
+        "Bristol Veterinary School, University of Bristol, Bristol, UK."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43200184",
+      "title": "Multidrug resistance in canine and feline urinary bacterial isolates in Chile: antimicrobial susceptibility patterns and clinical predictors.",
+      "authors": "Escobar B, Zelaya-Menjívar A, Anticevic S, Ríos MP, Volpi V, Sánchez F, Canales A, Soto G, Galarce N, Lapierre L",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 16",
+      "sortdate": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200184/",
+      "abstract": "OBJECTIVES: To describe the bacterial distribution and antimicrobial susceptibility patterns of canine and feline urinary isolates in Chile and to identify clinical factors associated with multidrug resistance. MATERIALS AND METHODS: A retrospective observational study was conducted on 1150 bacterial isolates recovered from urine samples of 705 dogs and 445 cats submitted to a university reference laboratory between January 2023 and October 2025. Bacterial identification and antimicrobial susceptibility testing were performed using an automated platform. Multidrug resistance was defined as non-susceptibility to at least one antimicrobial in at least three classes, excluding intrinsic resistance. Clinical and microbiological variables associated with multidrug resistance were evaluated using conditional random forest modelling. RESULTS: Escherichia coli was the most frequent isolate (593/1150, 51.6%), followed by Staphylococcus pseudintermedius in dogs and Enterococcus faecalis in cats. Resistance to at least one antimicrobial was identified in 64.0% of canine isolates and 70.1% of feline isolates. Multidrug resistance was present in 32.0% of canine and 42.2% of feline isolates. Among Escherichia coli, resistance to ampicillin, enrofloxacin and cefovecin was common in both species. Hospital-associated procedures were the strongest predictor of multidrug resistance, followed by the number of comorbidities, Gram classification of the isolate and neurological disease. CLINICAL SIGNIFICANCE: Multidrug resistance is common among canine and feline urinary bacterial isolates in Chile, particularly in animals with hospital-associated procedures and concurrent disease. Routine urine culture and susceptibility testing are strongly recommended to guide empirical antimicrobial selection and stewardship in small animal practice.",
+      "affiliations": [
+        "Departamento de Medicina Preventiva Animal, Facultad de Ciencias Veterinarias y Pecuarias, Universidad de Chile, Santiago, Chile.",
+        "Laboratorio de Microbiolog&#xed;a Veterinaria (MICROVET), Facultad de Ciencias Veterinarias y Pecuarias, Universidad de Chile, Santiago, Chile.",
+        "Centro de Bioinform&#xe1;tica y Biolog&#xed;a Integrativa (CBIB), Facultad de Ciencias De La Vida, Universidad Andr&#xe9;s Bello, Santiago, Chile.",
+        "Departamento de Ciencias Cl&#xed;nicas, Facultad de Ciencias Veterinarias y Pecuarias, Universidad de Chile, Santiago, Chile."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
@@ -239,6 +277,35 @@
       ],
       "mesh": [],
       "category": "internal",
+      "summary_ko": ""
+    },
+    {
+      "id": "43200018",
+      "title": "Effect of injectate volume on distribution following ultrasound-guided lateral quadratus lumborum injection in canine cadavers.",
+      "authors": "Abd Elhafiz Abdallah AM, Abdellah BEA, Elrashidy MH, Fahmy EM, Lillo-Araya FJ, Otero PE",
+      "journal": "BMC Vet Res",
+      "date": "2026 Dec 15",
+      "sortdate": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43200018/",
+      "abstract": "BACKGROUND: The quadratus lumborum block (QLB) is an ultrasound-guided regional anaesthetic technique that targets the interfascial plane between the quadratus lumborum and psoas muscles, providing multisegmental somatic and visceral analgesia for abdominal procedures. Injectate volume is a key determinant of the extent of spread. This prospective, bilateral, cadaveric study evaluated the anatomical spread of a high-volume (HV, 0.6 mL/kg) versus low-volume (LV, 0.3 mL/kg) injectate for the ultrasound-guided lateral Quadratus lumborum block (LQLB) described by Garbin et al. (2020) in dogs using gross anatomical dissection and contrast computed tomography (CT). RESULTS: Eight cadavers (16 hemiabdomens) were used for gross dissection and dye staining assessment, and three cadavers (6 hemiabdomens) underwent CT evaluation. All sonoanatomical landmarks were identified in 100% of specimens, and correct injection was confirmed in all cadaver dissections. The total number of stained spinal nerve ventral branches was significantly greater in the HV group [4 (3-5)] than in the LV group [3 (2-4)] (p&#x2009;=&#x2009;0.015). Similarly, the number of stained sympathetic trunk segments was significantly greater in the HV group [3 (1-5)] than in the LV group [1.5 (0-3)] (p&#x2009;=&#x2009;0.038). Splanchnic nerve staining was observed in 100% of injections in both groups. No epidural, intrathecal, vascular, thoracic, or abdominal spread was detected in either group, and neither the femoral nerve nor the lumbar plexus was stained in any specimen. CT imaging showed successful target-plane deposition in all six injections and retroperitoneal spread exclusively in the HV group. CONCLUSIONS: A higher injectate volume (0.6 mL/kg) produced significantly broader spinal nerve and sympathetic trunk coverage than a lower volume (0.3 mL/kg) for the lateral interfascial QLB in dogs, while splanchnic nerve staining was complete at both volumes. Clinical studies are required to determine whether this volume-dependent difference in spinal nerve and sympathetic trunk coverage translate into improved perioperative analgesia in dogs undergoing abdominal surgery.",
+      "affiliations": [
+        "Department of Surgery, Anaesthesiology and Radiology, Faculty of Veterinary Medicine, Sohag University, Sohag, Egypt. Ahmed.hafiz@vet.sohag.edu.eg.",
+        "Department of Surgery, Anaesthesiology and Radiology, Faculty of Veterinary Medicine, Sohag University, Sohag, Egypt.",
+        "Department of Toxicology, Forensic Medicine and Veterinary Regulations, Faculty of Veterinary Medicine, Sohag University, Sohag, Egypt.",
+        "Facultad Ciencias de la Vida, Escuela de Medicina Veterinaria, Universidad Andres Bello, Santiago, Chile.",
+        "Department of Anesthesiology and Pain Management, Facultad de Ciencias Veterinarias, Universidad de Buenos Aires, Buenos Aires, Argentina."
+      ],
+      "keywords": [
+        "Quadratus lumborum block",
+        "Sympathetic trunk",
+        "Dog",
+        "Injectate volume",
+        "Interfascial plane block",
+        "Regional anaesthesia",
+        "Ultrasound guidance"
+      ],
+      "mesh": [],
+      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
@@ -924,6 +991,55 @@
       "keywords": [],
       "mesh": [],
       "category": "surgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43201146",
+      "title": "Investigation of CD25, CD30, and KIT expressions in feline cutaneous mast cell tumor.",
+      "authors": "Sirivisoot S, Kasantikul T, Rungsipipat A",
+      "journal": "Front Vet Sci",
+      "date": "2026 Dec 02",
+      "sortdate": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201146/",
+      "abstract": "Feline cutaneous mast cell tumors (FeMCTs) are classified into three histomorphological subtypes: well-differentiated, atypical, and pleomorphic. Common diagnostic methods, such as toluidine blue (TB) staining and CD117 (KIT) immunostaining, may fail to identify all FeMCTs, particularly the pleomorphic and atypical types. Additional markers are still needed for FeMCT diagnosis. CD25 and CD30, which are lymphocyte markers, are aberrantly expressed in human neoplastic mast cells and have been used as ancillary diagnostic markers. However, their expression in FeMCTs has not yet been reported. This study investigated the expression of CD25, CD30, and KIT using immunohistochemistry, in combination with TB staining, in 59 well-differentiated, 10 atypical, and 5 pleomorphic FeMCTs. Across histological subtypes, 45 of the 74 specimens (60.81%) showed moderate-to-strong membranous or cytoplasmic labeling for CD25, while 56 out of 74 (75.68%) demonstrated mild-to-moderate granular cytoplasmic labeling for CD30. Among the four staining methods, TB had the highest detection rate (67/74, 91%), which was significantly higher than CD25 (p&#x202f;&lt;&#x202f;0.001) and CD30 (p&#x202f;=&#x202f;0.002), but not significantly different from KIT (p&#x202f;=&#x202f;0.055). Although CD25 and CD30 alone were positive in some FeMCT cases, their combined use alongside TB staining and KIT immunostaining may increase the overall detection rate for an FeMCT diagnosis.",
+      "affiliations": [
+        "Center of Excellence for Companion Animal Cancer, Department of Veterinary Pathology, Faculty of Veterinary Science, Chulalongkorn University, Bangkok, Thailand.",
+        "Veterinary Diagnostic Laboratory, Michigan State University, Lansing, MI, United States."
+      ],
+      "keywords": [
+        "CD25",
+        "CD30",
+        "KIT",
+        "feline mast cell tumor",
+        "immunohistochemistry"
+      ],
+      "mesh": [],
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43201140",
+      "title": "Effect of renin-angiotensin-aldosterone system inhibition on serum erythropoietin in dogs with proteinuric chronic kidney disease.",
+      "authors": "Huang JHC, Lourenço BN, Wood M, Evans H, Martinez B, Coleman AE",
+      "journal": "Front Vet Sci",
+      "date": "2026 Dec 02",
+      "sortdate": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201140/",
+      "abstract": "INTRODUCTION: The renin-angiotensin-aldosterone system (RAAS) affects erythropoiesis through pathways dependent or independent of serum erythropoietin concentration. Inhibitors of this system are often prescribed to dogs with proteinuric chronic kidney disease (CKD). This retrospective study aimed at describing the effects of treatment with enalapril (0.5 mg/kg PO q12h) or telmisartan (1.0 mg/kg PO q24h) on serum erythropoietin concentrations in these dogs. METHODS: Serum erythropoietin concentration was measured in banked serum samples from a previous clinical trial, during which dogs with proteinuric CKD were randomized to receive enalapril or telmisartan and monitored for changes in hematocrit. Serum erythropoietin concentrations were measured by a commercial laboratory on samples obtained before and after 7 and 30 days of treatment. Hematocrit and serum erythropoietin concentrations (with or without adjustment for hematocrit) at follow-up were compared to pre-treatment baseline using a paired Wilcoxon test and linear mixed models, respectively. RESULTS: From the previous clinical trial, 33 dogs with proteinuric CKD had serum samples available and were included in this study. In dogs treated with telmisartan, serum erythropoietin concentrations were lower on treatment day 7 compared to baseline (percentage change with hematocrit adjustment, -32.9% [95% CI, -49.1% to -11.7%], p = 0.003; percentage change without hematocrit adjustment, -32.7% [95% CI, -48.7% to -11.7%], p = 0.003). Hematocrit was mildly decreased on day 30 compared to baseline (median change, -3.0%; p = 0.012). DISCUSSION: Overall, our data suggest that proteinuric dogs treated with telmisartan experience a transient decrease in serum erythropoietin and a subsequent, mild decrease in hematocrit. Causality, clinical significance, and longer-term temporal pattern of the observed changes cannot be determined in this retrospective study.",
+      "affiliations": [
+        "Department of Small Animal Medicine and Surgery, College of Veterinary Medicine, University of Georgia, Athens, GA, United States.",
+        "Department of Medical Sciences, School of Veterinary Medicine, University of Wisconsin-Madison, Madison, WI, United States.",
+        "NationWide Specialist Laboratories, Cambridge, United Kingdom."
+      ],
+      "keywords": [
+        "anemia",
+        "enalapril",
+        "erythropoiesis",
+        "hematocrit",
+        "telmisartan"
+      ],
+      "mesh": [],
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -3579,15 +3695,15 @@
       "mesh": [
         "Animals",
         "Dogs",
-        "Injections, Intramuscular",
-        "Injections, Subcutaneous",
-        "Analgesics, Opioid",
-        "Butorphanol",
-        "Methadone",
         "Female",
         "Male",
-        "Hypnotics and Sedatives",
         "Acupuncture Points",
+        "Analgesics, Opioid",
+        "Butorphanol",
+        "Hypnotics and Sedatives",
+        "Injections, Intramuscular",
+        "Injections, Subcutaneous",
+        "Methadone",
         "Procedural Sedation"
       ],
       "category": "anesthesia",
@@ -6213,18 +6329,15 @@
       "mesh": [
         "Animals",
         "Dogs",
-        "Dog Diseases",
-        "Dirofilariasis",
-        "Tricuspid Valve",
         "Anti-Bacterial Agents",
         "Dirofilaria immitis",
-        "Endocarditis",
-        "Streptococcal Infections",
-        "Male",
-        "Tricuspid Valve Insufficiency",
+        "Dirofilariasis",
+        "Dog Diseases",
         "Doxycycline",
         "Endocarditis, Bacterial",
-        "Female"
+        "Streptococcal Infections",
+        "Tricuspid Valve",
+        "Tricuspid Valve Insufficiency"
       ],
       "category": "cardiac",
       "summary_ko": ""
@@ -6243,12 +6356,10 @@
       "mesh": [
         "Animals",
         "Dogs",
-        "Osteomyelitis",
-        "Dog Diseases",
         "Anti-Bacterial Agents",
+        "Dog Diseases",
+        "Osteomyelitis",
         "Staphylococcal Infections",
-        "Male",
-        "Female",
         "Staphylococcus"
       ],
       "category": "imaging",
@@ -7024,15 +7135,15 @@
       "mesh": [
         "Animals",
         "Dogs",
-        "Osteoarthritis",
-        "Dog Diseases",
-        "Double-Blind Method",
         "Female",
+        "Male",
+        "Animal Feed",
         "Collagen",
         "Diet",
-        "Animal Feed",
-        "Male",
         "Dietary Supplements",
+        "Dog Diseases",
+        "Double-Blind Method",
+        "Osteoarthritis",
         "Protein Hydrolysates"
       ],
       "category": "anesthesia",
@@ -7493,7 +7604,17 @@
         "fear-free handling",
         "feline nutrition"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Animal Feed",
+        "Cat Diseases",
+        "Renal Insufficiency, Chronic",
+        "Phosphorus, Dietary",
+        "Phosphorus",
+        "Calcium",
+        "Calcium, Dietary"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -9744,18 +9865,18 @@
       ],
       "mesh": [
         "Animals",
-        "Medetomidine",
-        "Butorphanol",
         "Dogs",
-        "Hypnotics and Sedatives",
-        "Injections, Subcutaneous",
         "Female",
         "Male",
-        "Quinolizines",
+        "Analgesics, Opioid",
+        "Butorphanol",
         "Dose-Response Relationship, Drug",
-        "Procedural Sedation",
         "Heart Rate",
-        "Analgesics, Opioid"
+        "Hypnotics and Sedatives",
+        "Injections, Subcutaneous",
+        "Medetomidine",
+        "Procedural Sedation",
+        "Quinolizines"
       ],
       "category": "orthopedics",
       "summary_ko": ""
@@ -13810,11 +13931,11 @@
       "mesh": [
         "Animals",
         "Dogs",
-        "Hip Dysplasia, Canine",
-        "Retrospective Studies",
-        "Radiography",
         "Female",
-        "Male"
+        "Male",
+        "Hip Dysplasia, Canine",
+        "Radiography",
+        "Retrospective Studies"
       ],
       "category": "anatomy",
       "summary_ko": ""
@@ -18666,7 +18787,17 @@
       "abstract": "A substantial number of dogs develop diabetes mellitus (DM), a serious endocrine disorder that can lead to other physiologic complications. Although DM management can be complex, successful control that alleviates the patient's clinical signs and avoids hypoglycemia is achievable in most dogs. The 2026 AAHA Diabetes Management Guidelines for Dogs retain clinically relevant information from the 2018 AAHA Diabetes Management Guidelines and present new findings and expert opinions. Subjects such as pathophysiology, diagnosis, various insulin options for dogs, how to monitor dogs receiving insulin, diet and physical activity recommendations, advantages and disadvantages of at-home glucose monitoring devices, diagnosing and treating diabetic ketoacidosis, and client education are all discussed. The guidelines also cover how to identify patients who are at risk of developing DM and how to differentiate DM from transient or mild hyperglycemia.",
       "affiliations": [],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Dogs",
+        "Animals",
+        "Dog Diseases",
+        "Diabetes Mellitus",
+        "Insulin",
+        "Societies, Veterinary",
+        "Veterinary Medicine",
+        "United States",
+        "Hypoglycemic Agents"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -18681,7 +18812,21 @@
       "abstract": "A 2 yr old cat developed cutaneous lesions consistent with pemphigus foliaceus following treatment with amoxicillin-clavulanate and meloxicam for a bite wound. Histopathology revealed pustular and crusting acantholytic dermatitis, confirming the diagnosis of pemphigus foliaceus. Treatment with oral methylprednisolone resulted in complete clinical remission within 4 wk. One year after treatment withdrawal, similar lesions recurred, supporting the hypothesis of a drug-triggered disease. This case is among the few descriptions of drug-related pemphigus foliaceus in cats and the first to implicate amoxicillin-clavulanate or meloxicam.",
       "affiliations": [],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Meloxicam",
+        "Cat Diseases",
+        "Pemphigus",
+        "Thiazines",
+        "Thiazoles",
+        "Amoxicillin-Potassium Clavulanate Combination",
+        "Anti-Bacterial Agents",
+        "Anti-Inflammatory Agents, Non-Steroidal",
+        "Bites and Stings",
+        "Male",
+        "Female"
+      ],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -18696,7 +18841,16 @@
       "abstract": "Wild boar attacks on hunting dogs cause severe traumatic injuries that often require urgent veterinary intervention. This retrospective study describes injury patterns, clinical management, outcomes, and prognostic indicators in 237 client-owned hunting dogs injured by wild boars between September 2014 and June 2024. Data reviewed included signalment, injury characteristics, clinical presentation, treatment, complications, and outcomes. A modified severity scoring system was used to classify trauma severity, and statistical analyses were performed to identify associations with prognosis. The abdomen was the most commonly affected region (38.8%), with high rates of body cavity penetration and organ rupture. Increased time from injury to admission was significantly associated with greater trauma severity, and higher SS correlated with longer hospitalization. Surgical management was performed in 97% of cases, and postoperative complications occurred in 12.1%. Overall mortality was 8.1%, with significantly higher mortality in dogs with abdominal trauma and high SS (4-6). Most dogs with available follow-up (99%) recovered without long-term complications and returned to hunting activity. These findings highlight the serious nature of wild boar-related injuries and emphasize the importance of rapid assessment, timely intervention, and standardized severity scoring to support clinical decision-making.",
       "affiliations": [],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Retrospective Studies",
+        "Female",
+        "Male",
+        "Sus scrofa",
+        "Bites and Stings",
+        "Wounds and Injuries"
+      ],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -18711,7 +18865,19 @@
       "abstract": "Concurrent Fanconi syndrome and hepatopathy were identified in an 8 yr old male neutered miniature goldendoodle presenting for an acute onset of anorexia, vomiting, polyuria, and polydipsia. Leptospirosis was ruled out with acute and convalescent antibody titers, and hepatic copper concentration was within normal limits. Histopathology showed subacute to chronic hepatitis with infiltrates of lymphocytes, plasma cells, and macrophages. The dog was treated with immunosuppressive doses of prednisone and cyclosporine with good clinical and biochemical response leading to a presumptive diagnosis of immune-mediated chronic hepatitis. Urine metabolic screening showed progressive improvement and eventual resolution of Fanconi syndrome after the treatment was initiated. This is a report of acquired Fanconi syndrome and concurrent acute liver failure occurring independent of previously recognized causes of concurrent hepatic disease and Fanconi syndrome. Alternatives to copper-associated hepatitis should be considered in dogs presenting with concurrent hepatopathy and evidence of proximal renal tubular dysfunction.",
       "affiliations": [],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Male",
+        "Cyclosporine",
+        "Immunosuppressive Agents",
+        "Fanconi Syndrome",
+        "Liver Failure, Acute",
+        "Prednisone",
+        "Hepatitis, Chronic",
+        "Hepatitis, Animal"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -21003,17 +21169,17 @@
       "mesh": [
         "Animals",
         "Dogs",
-        "Contrast Media",
-        "Brain",
         "Female",
-        "Magnetic Resonance Imaging",
         "Male",
+        "Brain",
         "Cerebrovascular Circulation",
-        "Organometallic Compounds",
+        "Contrast Media",
+        "Gadolinium",
         "Injections",
+        "Magnetic Resonance Imaging",
+        "Organometallic Compounds",
         "Perfusion Magnetic Resonance Imaging",
-        "Prospective Studies",
-        "Gadolinium"
+        "Prospective Studies"
       ],
       "category": "neurosurgery",
       "summary_ko": ""
