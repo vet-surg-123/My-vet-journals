@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 05:56 UTC",
-  "total": 12516,
+  "updated": "2026-12-19 01:33 UTC",
+  "total": 12519,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,29 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43206630",
+      "title": "EXPRESS: Comparative analysis of three morphometric indices for radiographic tracheal diameter assessment in cats according to respiratory phase and anatomical region.",
+      "authors": "Şengöz Şirin Ö, Aydin T",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 17",
+      "sortdate": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206630/",
+      "abstract": "ObjectivesTo describe regional and respiratory phase-related variation in radiographic vertical tracheal diameter (VTD) in healthy cats, and to compare the thoracic inlet-tracheal index (Ti-TI), manubrium-tracheal index (M-TI) and proximal third rib-tracheal score (PR3-TS) for between-cat variability and intra-observer repeatability, and to assess the association between VTD and the reference measurement of each index.MethodsRight lateral thoracic radiographs were obtained prospectively at peak inspiration and peak expiration in 50 sedated, clinically healthy, normocephalic female cats. VTD was measured at the caudal cervical (Level A), thoracic inlet (Level B) and intrathoracic (Level C) trachea, and the three indices were calculated. Region and phase effects were tested with two-way repeated-measures ANOVA. Measurements were repeated by the same observer after 1 week, and repeatability was assessed with ICC(2,1) and Bland-Altman analysis.ResultsVTD differed among regions (P &lt;0.001) and was smallest at Level B (5.83 &#xb1; 0.78 mm). Respiratory phase had no main effect (P = 0.59), although a small region &#xd7; phase interaction was present (P = 0.018). Ti-TI had the lowest coefficient of variation (10.3-13.5%), and VTD correlated most closely with thoracic inlet distance (r = 0.38-0.64). Intra-observer ICCs were 0.92-0.97 for Ti-TI, 0.96-0.98 for M-TI and 0.87-0.93 for PR3-TS.Conclusions and relevanceThe thoracic inlet was the narrowest radiographic tracheal segment, and VTD did not differ significantly between respiratory phases in these sedated cats. Ti-TI and M-TI were highly repeatable within one observer; PR3-TS was less repeatable, and its reference measurement (proximal third rib width) was only weakly associated with VTD. These findings apply to healthy, female, normocephalic cats and require confirmation by multiple observers and in broader populations.",
+      "affiliations": [
+        "Department of Surgery, Faculty of Veterinary Medicine, Burdur Mehmet Akif Ersoy University, Burdur, T&#xfc;rkiye."
+      ],
+      "keywords": [
+        "Trachea",
+        "radiography",
+        "repeatability",
+        "respiratory phase",
+        "tracheal index"
+      ],
+      "mesh": [],
+      "category": "anatomy",
+      "summary_ko": ""
+    },
     {
       "id": "43192200",
       "title": "Landmark palpation-based lumbosacral epidural injection in the dog.",
@@ -304,7 +327,17 @@
         "Regional anaesthesia",
         "Ultrasound guidance"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Cadaver",
+        "Nerve Block",
+        "Ultrasonography, Interventional",
+        "Anesthetics, Local",
+        "Prospective Studies",
+        "Female",
+        "Abdominal Muscles"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -921,6 +954,33 @@
       "keywords": [],
       "mesh": [],
       "category": "surgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43207726",
+      "title": "Case Report: Schiff-Sherrington-like posture in a dog with central cord syndrome and multifocal intervertebral disc disease.",
+      "authors": "Park SW, Park SJ, Kim K, Cho YT, Baek SH, Ro WB, Lee CM",
+      "journal": "Front Vet Sci",
+      "date": "2026 Dec 03",
+      "sortdate": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207726/",
+      "abstract": "INTRODUCTION: The Schiff-Sherrington posture is classically associated with an acute, severe thoracolumbar (T3-L3) spinal cord lesion and is characterized by thoracic-limb extensor hypertonia despite preserved thoracic-limb postural reactions. In contrast, central cord syndrome (CCS) is characterized by paresis that is more severe in the thoracic limbs than in the pelvic limbs, or that involves only the thoracic limbs. This report describes a dog with multifocal intervertebral disc disease (IVDD) presenting with greater motor impairment of the thoracic limbs than of the pelvic limbs, consistent with CCS, together with marked thoracic-limb extensor hypertonia resembling a Schiff-Sherrington posture. CASE DESCRIPTION: A 10-year-old spayed female Miniature Pinscher presented with acute non-ambulatory tetraparesis following a fall. Neurological examination revealed marked thoracic-limb extensor hypertonia, and manual flexion of the thoracic limbs resulted in an immediate, forceful return to rigid extension. Despite the overall non-ambulatory tetraparetic status, no effective voluntary motor activity was observed in the thoracic limbs, whereas greater motor function was retained in the pelvic limbs. Paw placement was absent in both thoracic limbs and reduced to absent in the pelvic limbs, and a hopping response remained elicitable in the right pelvic limb. Segmental spinal reflexes were preserved. These findings indicated more severe paresis in the thoracic limbs than in the pelvic limbs, consistent with CCS. Magnetic resonance imaging identified multifocal cervical and thoracolumbar intervertebral disc extrusions and protrusions, with only mild cervical spinal cord compression despite the severity of the neurological deficits. The dog was managed conservatively and regained independent ambulation by day 9. CONCLUSIONS: This case highlights a potential diagnostic challenge in multifocal spinal disease, in which marked thoracic-limb extensor hypertonia resembling a Schiff-Sherrington posture may coexist with thoracic-limb-predominant paresis indicating cervical spinal cord involvement. Careful assessment of motor function, segmental spinal reflexes, and postural reactions, rather than limb posture alone, is important for accurate neuroanatomical localization in dogs with atypical or multifocal spinal cord disease.",
+      "affiliations": [
+        "SKY Animal Medical Center, Gwangju, Republic of Korea.",
+        "Department of Veterinary Medical Imaging, College of Veterinary Medicine, BK21 FOUR Project Team and Animal Medical Institute, Chonnam National University, Gwangju, Republic of Korea.",
+        "Department of Veterinary Internal Medicine, College of Veterinary Medicine, Jeju National University, Jeju, Republic of Korea.",
+        "Department of Veterinary Internal Medicine, College of Veterinary Medicine, BK21 FOUR Project Team and Animal Medical Institute, Chonnam National University, Gwangju, Republic of Korea."
+      ],
+      "keywords": [
+        "canine",
+        "clinico-radiological mismatch",
+        "extensor hypertonia",
+        "neurolocalization",
+        "somatotopic organization",
+        "spinal cord concussion"
+      ],
+      "mesh": [],
+      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
@@ -5748,6 +5808,44 @@
       "summary_ko": ""
     },
     {
+      "id": "43210927",
+      "title": "Frequency of the STAT5BN642H mutation in feline indolent T cell neoplasms.",
+      "authors": "Burnett R, Rout E, Contreras C, Bork SB, Schaffer P, Hughes K, Webb C, Avery AC",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210927/",
+      "abstract": "BACKGROUND: A mutation in the transcription factor STAT5B (STAT5BN642H) occurs in feline low-grade intestinal T-cell&#xa0;lymphoma (LGITL). This mutation is frequently seen in human T-cell lymphoma/leukemia and is an oncogenic driver mutation. HYPOTHESIS/OBJECTIVES: The goal of this study was to develop an assay for detection and determine the prevalence of STAT5BN642H in 2 feline indolent T-cell neoplasms-LGITL and T-cell leukemia. ANIMALS: Forty-one cats with LGITL and 34 cats without LGITL were used in this retrospective study. METHODS: Retrospective, case-control study of convenience sample of archived tissues. An LGITL case was determined by a definitive histology and a clonally rearranged T cell receptor gene. Control cats without LGITL were established by lack of histologic evidence of neoplasia and a polyclonal T cell receptor result. A droplet-digital PCR (ddPCR) assay was developed that allowed detection at a ratio of 1 mutant (MT) to 1960 wild-type (WT) alleles in intestinal biopsy tissue and 1 MT to 6666 WT alleles in the blood. RESULTS: Seventy-three percent and 50% of feline LGITL and T-cell leukemia, respectively, carried STAT5BN642H. The mutation was found in 0/31 control cat blood and 6% (2/34) of control cat intestine. In the blood, the fractional abundance of the mutation tentatively fits a model indicating heterozygosity or homozygosity. CONCLUSIONS AND CLINICAL IMPORTANCE: A high percentage of cats with indolent T-cell neoplasms carry the driver mutation STAT5BN642H. Droplet-digital PCR is a simple and sensitive method of detection and can be used to evaluate the role of the mutation in pathogenesis, diagnosis, and therapy. Older cats develop 2 common forms of cancer. Both forms are cancers of immune cells called T cells. One form, T-cell leukemia, is characterized by cancerous T cells in the blood and the other, T-cell lymphoma, is characterized by cancerous T cells in the intestine. The work here shows that most cats with either type of cancer have the same mutation in a gene that controls T-cell growth; the same mutation is also seen in many human T-cell cancers. A variety of drugs target the cellular processes affected by the mutation. The goal of this study was to develop a simple test to identify the mutation so that we can determine what cats, if any, might be helped by these drugs. The test might also help improve our ability to accurately diagnose these cancers.",
+      "affiliations": [
+        "Department of Microbiology, Immunology and Pathology.",
+        "Department of Clinical Sciences, College of Veterinary Medicine and Biomedical Sciences, Colorado State University, Fort Collins, Colorado, 80523, United States."
+      ],
+      "keywords": [
+        "CD4 T-cell",
+        "PCR for antigen receptor rearrangements (PARR)",
+        "STAT5B",
+        "feline small cell T-cell intestinal lymphoma (SCL)",
+        "flow cytometry",
+        "leukemia"
+      ],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "STAT5 Transcription Factor",
+        "Lymphoma, T-Cell",
+        "Retrospective Studies",
+        "Cat Diseases",
+        "Case-Control Studies",
+        "Mutation",
+        "Female",
+        "Male",
+        "Leukemia, T-Cell",
+        "Polymerase Chain Reaction"
+      ],
+      "category": "oncology",
+      "summary_ko": ""
+    },
+    {
       "id": "42929748",
       "title": "Imaging Features of Adrenal Glands Infiltration by Multicentric Lymphoma in Dogs and Cats.",
       "authors": "Negro L, Pey P, Specchi S, Penninck D, Diana A, Linta N, Nanni C, Baldinetti M, Morabito S",
@@ -6928,7 +7026,18 @@
         "minimally invasive osteosynthesis",
         "tarsal joint"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Hindlimb",
+        "Retrospective Studies",
+        "Female",
+        "External Fixators",
+        "Fractures, Bone",
+        "Male",
+        "Fracture Fixation",
+        "Treatment Outcome"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -10722,7 +10831,18 @@
         "speckle-tracking echocardiography",
         "subclinical heart disease"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Cardiomyopathy, Hypertrophic",
+        "Cat Diseases",
+        "Echocardiography",
+        "Female",
+        "Heart Atria",
+        "Male",
+        "Retrospective Studies",
+        "Atrial Function, Left"
+      ],
       "category": "cardiac",
       "summary_ko": ""
     },
