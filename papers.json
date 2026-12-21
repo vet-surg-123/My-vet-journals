@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 05:30 UTC",
+  "updated": "2026-12-21 01:30 UTC",
   "total": 12519,
   "categories": {
     "neurooncology": "신경종양",
@@ -1016,20 +1016,20 @@
       "date": "2026 Dec 02",
       "sortdate": "2026-12-02",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126440/",
-      "abstract": "Despite their worldwide popularity, fundamental anatomical research on cats remains limited. Using computed tomography (CT), this cadaveric study presents the first morphological and morphometric characterization of the feline spinal cord-meningeal complex from atlas (C1) to sacrum (Sc). Of 20 European Shorthair cats initially included, 16 constituted the main study population, while four cats with lumbosacral transitional vertebrae (LTV) were evaluated separately. In the main study population, spinal cord interpedicular and midsagittal diameters (ID, SD), cross-sectional areas (CSA), volumes (V), and surface areas (SA) were measured. The spinal cord-to-vertebral canal area ratio (SC/VC) was determined and compared with that of cats exhibiting LTV. Circularity of the spinal cord (CSC) was calculated to assess regional morphological variation. All measurements encompassed the spinal cord together with the surrounding dural sac. Sex-related differences and correlations with age, body weight, and crown-rump length were analyzed and compared with previous findings in dogs. Thoracic CSA, as well as total V and SA values were significantly greater in males (p &lt; 0.05), whereas SC/VC showed no significant sex-related differences at most vertebral levels. Moreover, correlations between SC/VC and age, body weight, and crown-rump length were largely statistically insignificant, indicating relative morphometric consistency across individual cats. SC/VC values were further comparable to those reported for small-breed dogs, suggesting an association with body dimensions rather than with species affiliation. CSC exhibited pronounced regional variation, largely paralleling previously described vertebral canal morphology. The study provides fundamental data for CT-based assessments and interspecies comparisons, highlighting the potential relevance of morphometric relationships between anatomical structures to spinal pathophysiology.",
+      "abstract": "Despite their worldwide popularity, fundamental anatomical research on cats remains limited. Using computed tomography (CT), this cadaveric study presents the first morphological and morphometric characterization of the feline spinal cord-meningeal complex from atlas (C1) to sacrum (Sc). Of 20 European Shorthair cats initially included, 16 constituted the main study population, while four cats with lumbosacral transitional vertebrae (LTV) were evaluated separately. In the main study population, spinal cord interpedicular and midsagittal diameters (ID, SD), cross-sectional areas (CSA), volumes (V), and surface areas (SA) were measured. The spinal cord-to-vertebral canal area ratio (SC/VC) was determined and compared with that of cats exhibiting LTV. Circularity of the spinal cord (CSC) was calculated to assess regional morphological variation. All measurements encompassed the spinal cord together with the surrounding dural sac. Sex-related differences and correlations with age, body weight, and crown-rump length were analyzed and compared with previous findings in dogs. Thoracic CSA, as well as total V and SA values were significantly greater in males (p&#x202f;&lt;&#x202f;0.05), whereas SC/VC showed no significant sex-related differences at most vertebral levels. Moreover, correlations between SC/VC and age, body weight, and crown-rump length were largely statistically insignificant, indicating relative morphometric consistency across individual cats. SC/VC values were further comparable to those reported for small-breed dogs, suggesting an association with body dimensions rather than with species affiliation. CSC exhibited pronounced regional variation, largely paralleling previously described vertebral canal morphology. The study provides fundamental data for CT-based assessments and interspecies comparisons, highlighting the potential relevance of morphometric relationships between anatomical structures to spinal pathophysiology.",
       "affiliations": [
-        "Leipzig University, Faculty of Veterinary Medicine, Institute of Veterinary Anatomy, Histology and Embryology, An den Tierkliniken 43, D-04103 Leipzig, Germany. Electronic address: jessica.richter@vetmed.uni-leipzig.de.",
-        "Small Animal Competence Center Central Germany (MKK Leipzig), Kelbestrasse 1, D-04316 Leipzig, Germany. Electronic address: shenja.loderstedt@mkk-leipzig.de.",
-        "Leipzig University, Faculty of Veterinary Medicine, Institute of Veterinary Anatomy, Histology and Embryology, An den Tierkliniken 43, D-04103 Leipzig, Germany. Electronic address: christoph.muelling@vetmed.uni-leipzig.de.",
-        "Leipzig University, Faculty of Veterinary Medicine, Institute of Veterinary Anatomy, Histology and Embryology, An den Tierkliniken 43, D-04103 Leipzig, Germany. Electronic address: nicole.roehrmann@vetmed.uni-leipzig.de."
+        "Leipzig University, Faculty of Veterinary Medicine, Institute of Veterinary Anatomy, Histology and Embryology, An den Tierkliniken 43, Leipzig D-04103, Germany. Electronic address: jessica.richter@vetmed.uni-leipzig.de.",
+        "Small Animal Competence Center Central Germany (MKK Leipzig), Kelbestrasse 1, Leipzig D-04316, Germany. Electronic address: shenja.loderstedt@mkk-leipzig.de.",
+        "Leipzig University, Faculty of Veterinary Medicine, Institute of Veterinary Anatomy, Histology and Embryology, An den Tierkliniken 43, Leipzig D-04103, Germany. Electronic address: christoph.muelling@vetmed.uni-leipzig.de.",
+        "Leipzig University, Faculty of Veterinary Medicine, Institute of Veterinary Anatomy, Histology and Embryology, An den Tierkliniken 43, Leipzig D-04103, Germany. Electronic address: nicole.roehrmann@vetmed.uni-leipzig.de."
       ],
       "keywords": [
-        "cat",
-        "circularity",
-        "computed tomography",
-        "morphometry",
-        "spinal cord",
-        "volumetry"
+        "Cat",
+        "Circularity",
+        "Computed tomography",
+        "Morphometry",
+        "Spinal cord",
+        "Volumetry"
       ],
       "mesh": [],
       "category": "neurosurgery",
