@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22 03:29 UTC",
-  "total": 12523,
+  "updated": "2026-12-22 07:00 UTC",
+  "total": 12524,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -44,27 +44,27 @@
     },
     {
       "id": "43218040",
-      "title": "Perioperative analgesia for elective ovariectomy and ovariohysterectomy in dogs: a systematic review and network meta-analysis.",
+      "title": "Perioperative analgesia for elective ovariectomy and ovariohysterectomy in dogs: A systematic review and network meta-analysis.",
       "authors": "Polat B, Çiplak AY, Arı S, Eltaş Ö, Okur DT, Yolcu K, Elban Ş, Çolak A",
       "journal": "Vet J",
       "date": "2026 Dec 20",
       "sortdate": "2026-12-20",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43218040/",
-      "abstract": "This review asked how far randomised trials can distinguish between classes of perioperative analgesia used in dogs undergoing elective ovariectomy or ovariohysterectomy. Three databases and Google Scholar were searched to August 2026 for trials in healthy bitches observed for at least six postoperative hours. Screening, extraction and risk-of-bias assessment were done in duplicate. A seven-node random-effects network meta-analysis was fitted with the proportion of animals receiving rescue analgesia as the primary outcome. Of 1222 records, 133 trials were included, but only 46 (1653 dogs) could inform a relative treatment effect. In the remainder, rescue analgesia was unreported, given to no animal or to every animal, or compared within one class. Compared with control arms that received no analgesic under test, odds of rescue analgesia were lower with non-steroidal anti-inflammatory or other non-opioid analgesics (odds ratio 0.15, 95% confidence interval 0.06 to 0.42) and locoregional block (0.14, 0.06 to 0.30). They were also lower with complementary interventions (0.10, 0.03 to 0.31) and adjuvant or opioid-free agents (0.13, 0.04 to 0.46). Intervals overlapped, every prediction interval included unity, no study was at low risk of bias and no comparison reached moderate or high confidence. The network compares the class under test, usually added to a common background, not complete protocols. It gives no basis for ranking classes or for substituting components within a multimodal protocol. Rescue analgesia alone is a fragile outcome. Future trials should report it with the time to first rescue and register their analysis plan.",
+      "abstract": "This review asked how far randomised trials can distinguish between classes of perioperative analgesia used in dogs undergoing elective ovariectomy or ovariohysterectomy. Three databases and Google Scholar were searched to August 2026 for trials in healthy bitches observed for at least six postoperative hours. Screening, extraction and risk-of-bias assessment were done in duplicate. A seven-node random-effects network meta-analysis was fitted with the proportion of animals receiving rescue analgesia as the primary outcome. Of 1222 records, 133 trials were included, but only 46 (1653 dogs) could inform a relative treatment effect. In the remainder, rescue analgesia was unreported, given to no animal or to every animal, or compared within one class. Compared with control arms that received no analgesic under test, odds of rescue analgesia were lower with non-steroidal anti-inflammatory or other non-opioid analgesics (odds ratio 0.15, 95% confidence interval 0.06-0.42) and locoregional block (0.14, 0.06-0.30). They were also lower with complementary interventions (0.10, 0.03-0.31) and adjuvant or opioid-free agents (0.13, 0.04-0.46). Intervals overlapped, every prediction interval included unity, no study was at low risk of bias and no comparison reached moderate or high confidence. The network compares the class under test, usually added to a common background, not complete protocols. It gives no basis for ranking classes or for substituting components within a multimodal protocol. Rescue analgesia alone is a fragile outcome. Future trials should report it with the time to first rescue and register their analysis plan.",
       "affiliations": [
-        "Department of Obstetrics and Gynaecology, Faculty of Veterinary Medicine, Atat&#xfc;rk University, 25240 Erzurum, T&#xfc;rkiye. Electronic address: bpolat@atauni.edu.tr.",
-        "Department of Obstetrics and Gynaecology, Faculty of Veterinary Medicine, Atat&#xfc;rk University, 25240 Erzurum, T&#xfc;rkiye.",
-        "Department of Animal Science and Animal Nutrition, Division of Veterinary Biometrics, Faculty of Veterinary Medicine, Atat&#xfc;rk University, 25240 Erzurum, T&#xfc;rkiye.",
+        "Department of Obstetrics and Gynaecology, Faculty of Veterinary Medicine, Atat&#xfc;rk University, Erzurum, 25240, T&#xfc;rkiye. Electronic address: bpolat@atauni.edu.tr.",
+        "Department of Obstetrics and Gynaecology, Faculty of Veterinary Medicine, Atat&#xfc;rk University, Erzurum, 25240, T&#xfc;rkiye.",
+        "Department of Animal Science and Animal Nutrition, Division of Veterinary Biometrics, Faculty of Veterinary Medicine, Atat&#xfc;rk University, Erzurum, 25240, T&#xfc;rkiye.",
         "Department of Animal Health, Cel&#xe2;l Oru&#xe7; School of Animal Production, A&#x11f;r&#x131; &#x130;brahim &#xc7;e&#xe7;en University, A&#x11f;r&#x131;, T&#xfc;rkiye."
       ],
       "keywords": [
-        "multimodal analgesia",
-        "nerve block",
-        "network meta-analysis",
-        "non-steroidal anti-inflammatory drug",
-        "opioid",
-        "postoperative pain",
-        "rescue analgesia"
+        "Multimodal analgesia",
+        "Nerve block",
+        "Network meta-analysis",
+        "Non-steroidal anti-inflammatory drug",
+        "Opioid",
+        "Postoperative pain",
+        "Rescue analgesia"
       ],
       "mesh": [],
       "category": "anesthesia",
@@ -2546,6 +2546,30 @@
       ],
       "mesh": [],
       "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43222930",
+      "title": "Acute hypotension following detorsion in a dog with mesenteric volvulus.",
+      "authors": "Kim D, Son J, An J, Nam S, Kang J, Koo Y, Jang M",
+      "journal": "Vet Anaesth Analg",
+      "date": "2026 Nov 20",
+      "sortdate": "2026-11-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222930/",
+      "abstract": "A 14-year-old, male, castrated Maltese dog was referred for suspected mesenteric volvulus and duodenal stricture with a 6-week history of waxing and waning vomiting. Abdominal ultrasonography revealed a focal duodenal stricture, and a previous computed tomography scan performed at the referring hospital identified a 'whirlpool' sign. Exploratory laparotomy was performed under general anaesthesia. Before surgical detorsion of the mesenteric volvulus involving the small intestine, the heart rate (HR) was 140-160 beats minute-1 and mean arterial blood pressure remained between 77 and 82 mmHg. Immediately after detorsion, mean arterial blood pressure progressively decreased from 70 to 25 mmHg, while HR remained between 125 and 145 beats minute-1 with a normal sinus rhythm. Hypotension persisted despite reduction of the end-tidal sevoflurane concentration and delivery of crystalloid and hypertonic saline boluses. Arterial blood pressure was subsequently restored after a nor-epinephrine infusion was begun and remained stable until the end of surgery. Recovery was uneventful, and the dog was discharged 4 days later. The mechanism of hypotension could not be determined definitively, but the timing of the event raised the possibility of a mesenteric traction syndrome-like vasodilatory response. This case suggests that abrupt, severe hypotension may occur immediately after surgical detorsion of mesenteric volvulus in anaesthetized dogs.",
+      "affiliations": [
+        "Department of Veterinary Clinical Sciences, College of Veterinary Medicine, Kyungpook National University, Daegu, Republic of Korea.",
+        "Department of Veterinary Clinical Sciences, College of Veterinary Medicine, Kyungpook National University, Daegu, Republic of Korea. Electronic address: jangmin@knu.ac.kr."
+      ],
+      "keywords": [
+        "canine",
+        "hypotension",
+        "mesenteric traction syndrome",
+        "mesenteric volvulus",
+        "reperfusion injury"
+      ],
+      "mesh": [],
+      "category": "anesthesia",
       "summary_ko": ""
     },
     {
