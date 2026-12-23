@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 02:47 UTC",
-  "total": 12529,
+  "updated": "2026-12-23 06:25 UTC",
+  "total": 12530,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -44,6 +44,24 @@
       "summary_ko": ""
     },
     {
+      "id": "43227986",
+      "title": "Comparison of Double-Loop Cerclage Wire Application Using a Double-Crank Wire Tightener versus a Single-Crank Wire Tightener.",
+      "authors": "Sliman MP, Rochat MC, Lescun TB, Moore GE",
+      "journal": "Vet Comp Orthop Traumatol",
+      "date": "2026 Dec 22",
+      "sortdate": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227986/",
+      "abstract": "OBJECTIVE: To compare the tension generated (N), peak load resisted (N), and number of cycles to failure of double-loop (DL) cerclage wire applied with a double-crank wire tightener (DCWT) to a single-crank wire tightener (SCWT). STUDY DESIGN: In vitro biomechanical study. SAMPLE POPULATION: Cerclage wire (1.0&#x2009;mm) applied by a small animal surgery resident or board-certified surgeon with a DCWT and a SCWT. METHODS: Tension generated (N) and peak load resisted (N) were determined for each wire. Samples were loaded cyclically to 80% of peak load. The number of cycles until loosening was recorded. RESULTS: A total of 112 samples were tested with 56 samples assessed for tension and acute load to failure and 56 samples for cyclic testing. The mean resting tension for wires applied by the SCWT and DCWT was 173.64&#x2009;&#xb1;&#x2009;66.28 and 146.76&#x2009;&#xb1;&#x2009;65.91 N, respectively (p&#x2009;=&#x2009;0.071). The mean acute load to failure for SCWT and DCWT wires was 728&#x2009;&#xb1;&#x2009;105.83 and 611.29&#x2009;&#xb1;&#x2009;48.54 N, respectively, and they differed significantly (p&#x2009;&lt;&#x2009;0.001). There was no significant difference in the number of cycles resisted between DL cerclage wire applied by the SCWT and the DCWT (p&#x2009;=&#x2009;0.332). CONCLUSION: Application of 18 G DL cerclage with the SCWT resulted in a higher mean acute load to failure than with the DCWT, but there was no difference in the number of cycles resisted. CLINICAL SIGNIFICANCE: DL cerclage wire can be applied with a SCWT by clinicians with varying clinical experience without decreasing the acute load to failure or the number of cycles resisted.",
+      "affiliations": [
+        "Purdue University College of Veterinary Medicine, Department of Veterinary Clinical Sciences, Indiana, United States, West Lafayette.",
+        "Purdue University College of Veterinary Medicine, Department of Veterinary Administration, Indiana, United States, West Lafayette."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "surgery",
+      "summary_ko": ""
+    },
+    {
       "id": "43224910",
       "title": "Retrospective study of dogs and cats with blue-green inclusions in peripheral leucocytes: 17 cats and 14 dogs (2021-2024).",
       "authors": "Bertin A, Speziale G, Kurtz M, Gaillard E, Lavoué R, Sayag D, Ludemann E, Bourges-Abella N, Trumel C, Granat F",
@@ -67,13 +85,13 @@
     },
     {
       "id": "43218041",
-      "title": "Bedinvetmab, an Anti-Nerve Growth Factor Monoclonal Antibody, Improves Pain Management and Urinary Parameters in Small-Breed Dogs with Concurrent Osteoarthritis and Urolithiasis: A Randomized Controlled Trial.",
-      "authors": "Kamil FI, Rujiranon P, Linh HD, Soontornvipart K",
+      "title": "Bedinvetmab, an anti-nerve growth factor monoclonal antibody, improves pain management and urinary parameters in small-breed dogs with concurrent osteoarthritis and urolithiasis: A randomized controlled trial.",
+      "authors": "Kamil FI, Rujiranon P, Hoang DL, Soontornvipart K",
       "journal": "Vet J",
       "date": "2026 Dec 20",
       "sortdate": "2026-12-20",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43218041/",
-      "abstract": "Osteoarthritis (OA) is a leading cause of chronic pain in dogs, and pain-related reductions in mobility and water intake have been proposed to increase the risk of urolithiasis. This randomized controlled trial evaluated the analgesic efficacy of bedinvetmab, an anti-nerve growth factor monoclonal antibody (anti-NGF mAb), in small-breed dogs with OA and a history of surgically removed cystic calculi, and investigated whether pain relief was accompanied by changes in urine specific gravity (USG) and urine pH. A total of 32 dogs were analyzed: 22 received bedinvetmab (0.5-1mg/kg subcutaneously on Days 0 and 30) and 10 served as untreated controls. On Days 0, 30, and 60, owners blinded to group allocation completed the Liverpool Osteoarthritis in Dogs (LOAD) and Canine Brief Pain Inventory (CBPI) questionnaires, and urinalysis was performed. Compared with controls, treated dogs had significantly lower LOAD scores and CBPI pain severity and pain interference scores on Days 30 and 60 (all P &lt; 0.001), and 20/22 treated dogs (91%) met the CBPI criteria for treatment success by Day 30. In treated dogs, USG decreased (mean, 1.029 to 1.022) and urine pH increased (mean, 6.1 to 6.7) over time, whereas neither changed in controls; between groups, USG differed only on Day 60 (P = 0.025), and urine pH did not differ at any time point. Bedinvetmab provided clinically relevant analgesia in small-breed dogs with OA and a history of urolithiasis and was associated with modestly more dilute urine. Whether this reduces urolithiasis recurrence requires further study.",
+      "abstract": "Osteoarthritis (OA) is a leading cause of chronic pain in dogs, and pain-related reductions in mobility and water intake have been proposed to increase the risk of urolithiasis. This randomized controlled trial evaluated the analgesic efficacy of bedinvetmab, an anti-nerve growth factor monoclonal antibody (anti-NGF mAb), in small-breed dogs with OA and a history of surgically removed cystic calculi, and investigated whether pain relief was accompanied by changes in urine specific gravity (USG) and urine pH. A total of 32 dogs were analyzed: 22 received bedinvetmab (0.5-1&#x202f;mg/kg subcutaneously on Days 0 and 30) and 10 served as untreated controls. On Days 0, 30, and 60, owners blinded to group allocation completed the Liverpool Osteoarthritis in Dogs (LOAD) and Canine Brief Pain Inventory (CBPI) questionnaires, and urinalysis was performed. Compared with controls, treated dogs had significantly lower LOAD scores and CBPI pain severity and pain interference scores on Days 30 and 60 (all P&#x202f;&lt;&#x202f;0.001), and 20/22 treated dogs (91%) met the CBPI criteria for treatment success by Day 30. In treated dogs, USG decreased (mean, 1.029 to 1.022) and urine pH increased (mean, 6.1 to 6.7) over time, whereas neither changed in controls; between groups, USG differed only on Day 60 (P&#x202f;=&#x202f;0.025), and urine pH did not differ at any time point. Bedinvetmab provided clinically relevant analgesia in small-breed dogs with OA and a history of urolithiasis and was associated with modestly more dilute urine. Whether this reduces urolithiasis recurrence requires further study.",
       "affiliations": [
         "International Program of Veterinary Science and Technology, Faculty of Veterinary Science, Chulalongkorn University, Henri-Dunant Road, Pathumwan, Bangkok 10330, Thailand; Department of Surgery, Faculty of Veterinary Science, Chulalongkorn University, Henri-Dunant Road, Pathumwan, Bangkok 10330, Thailand. Electronic address: ihsanulkamil00@gmail.com.",
         "Department of Surgery, Faculty of Veterinary Science, Chulalongkorn University, Henri-Dunant Road, Pathumwan, Bangkok 10330, Thailand. Electronic address: phatarasayaruj@gmail.com.",
@@ -127,10 +145,10 @@
       "date": "2026 Dec 20",
       "sortdate": "2026-12-20",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43218039/",
-      "abstract": "Although indices of left ventricular function have been reported to vary with body size in dogs, whether body size is also associated with intraventricular flow dynamics remains poorly understood. Vector flow mapping (VFM) enables noninvasive visualization and quantification of intraventricular blood flow dynamics, including energy loss (EL), vorticity, kinetic energy (KE), energetic performance index (EPI), and vortex area-to-left ventricular area ratio (VAR). This study investigated the relationship between left ventricular longitudinal diameter (LVL), used as a surrogate measure of body size, and VFM-derived parameters in Poodles, which encompass a wide range of body sizes within a single breed. Forty-five Poodles without apparent cardiovascular disease were included (body weight range, 1.62-28.92kg). LVL was strongly correlated with body weight (&#x3c1; = 0.93, P &lt; 0.001), confirming that it reflected body size. LVL was positively correlated with EPI (&#x3c1; = 0.63, P &lt; 0.001) and VAR (&#x3c1; = 0.40, P = 0.006) and negatively correlated with diastolic EL (&#x3c1; = -0.31, P = 0.038) and diastolic vorticity (&#x3c1; = -0.72, P &lt; 0.001). In multivariable analysis with LVL as the dependent variable, diastolic vorticity and EPI remained independently associated with LVL, whereas heart rate was not significantly associated. Smaller hearts were characterized by greater diastolic vorticity, a smaller VAR, and lower EPI. These findings suggest body size is associated with both intraventricular vortex characteristics and energetic performance in dogs.",
+      "abstract": "Although indices of left ventricular function have been reported to vary with body size in dogs, whether body size is also associated with intraventricular flow dynamics remains poorly understood. Vector flow mapping (VFM) enables noninvasive visualization and quantification of intraventricular blood flow dynamics, including energy loss (EL), vorticity, kinetic energy (KE), energetic performance index (EPI), and vortex area-to-left ventricular area ratio (VAR). This study investigated the relationship between left ventricular longitudinal diameter (LVL), used as a surrogate measure of body size, and VFM-derived parameters in Poodles, which encompass a wide range of body sizes within a single breed. Forty-five Poodles without apparent cardiovascular disease were included (body weight range, 1.62-28.92&#x202f;kg). LVL was strongly correlated with body weight (&#x3c1; = 0.93, P&#x202f;&lt;&#x202f;0.001), confirming that it reflected body size. LVL was positively correlated with EPI (&#x3c1; = 0.63, P&#x202f;&lt;&#x202f;0.001) and VAR (&#x3c1; = 0.40, P&#x202f;=&#x202f;0.006) and negatively correlated with diastolic EL (&#x3c1; = -0.31, P&#x202f;=&#x202f;0.038) and diastolic vorticity (&#x3c1; = -0.72, P&#x202f;&lt;&#x202f;0.001). In multivariable analysis with LVL as the dependent variable, diastolic vorticity and EPI remained independently associated with LVL, whereas heart rate was not significantly associated. Smaller hearts were characterized by greater diastolic vorticity, a smaller VAR, and lower EPI. These findings suggest body size is associated with both intraventricular vortex characteristics and energetic performance in dogs.",
       "affiliations": [
-        "Laboratory of Small Animal Surgery, School of Veterinary Medicine, Azabu University, 1-17-71 Fuchinobe, Chuo-ku, Sagamihara-shi, Kanagawa, 252-5201, Japan.",
-        "Laboratory of Small Animal Surgery, School of Veterinary Medicine, Azabu University, 1-17-71 Fuchinobe, Chuo-ku, Sagamihara-shi, Kanagawa, 252-5201, Japan. Electronic address: fujiiy@azabu-u.ac.jp."
+        "Laboratory of Small Animal Surgery, School of Veterinary Medicine, Azabu University, 1-17-71 Fuchinobe, Chuo-ku, Sagamihara-shi, Kanagawa 252-5201, Japan.",
+        "Laboratory of Small Animal Surgery, School of Veterinary Medicine, Azabu University, 1-17-71 Fuchinobe, Chuo-ku, Sagamihara-shi, Kanagawa 252-5201, Japan. Electronic address: fujiiy@azabu-u.ac.jp."
       ],
       "keywords": [
         "Body size",
@@ -386424,27 +386442,10 @@
       "date": "2018 May 24",
       "sortdate": "2018-05-24",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29797619/",
-      "abstract": "A 5-year-old spayed female English Bulldog was evaluated for acute anorexia, lethargy, respiratory distress, and syncope. Contrast-enhanced computed tomography revealed the vascular malformation of azygous continuation of the caudal vena cava with extensive thrombus formation and pulmonary arterial thromboembolic disease. The patient was hospitalized for supportive treatment and was prescribed long-term clopidogrel therapy. The patient survived to discharge and at last follow-up remained clinically stable. While this vascular malformation has been reported in canines, to the authors' knowledge, this is the first reported case of pulmonary thromboembolic disease in a canine concurrent with this condition.",
-      "affiliations": [
-        "Blue Pearl Veterinary Partners, Grand Rapids, MI, 49503.",
-        "Blue Pearl Veterinary Partners, Sandy Springs, GA, 30328."
-      ],
-      "keywords": [
-        "caudal vena cava",
-        "dog",
-        "thromboembolism"
-      ],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Female",
-        "Multimodal Imaging",
-        "Pulmonary Embolism",
-        "Thrombosis",
-        "Tomography, X-Ray Computed",
-        "Vena Cava, Inferior"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -386456,34 +386457,10 @@
       "date": "2018 May 24",
       "sortdate": "2018-05-24",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29797615/",
-      "abstract": "An adult cat was presented for acute history of vomiting and collapse. Radiographs showed the presence of air within small intestinal walls and arborizing gas patterns within the liver, compatible with pneumatosis intestinalis and presumed portal venous gas, respectively. An abdominal ultrasound the following day was suggestive of gas within the intestinal wall, however, gas within the hepatic vasculature, parenchyma, or biliary tree was not evident. Due to progressive clinical deterioration of the patient, the owners elected humane euthanasia. Necropsy revealed severe necrotizing hemorrhagic enterotyphlocolitis secondary to Clostridium difficile toxin.",
-      "affiliations": [
-        "Department of Radiology, Gulf Coast Veterinary Specialists, Houston, TX, 77027.",
-        "Department of Radiology, Synergy Veterinary Imaging Partners, Rockville, MD, 21029.",
-        "Section of Radiology, University of Pennsylvania, Philadelphia, PA, 19104.",
-        "Department of Radiology, IDEXX Telemedicine Consultants, Clackamas, OR, 97015.",
-        "Department of Clinical Sciences, Istituto Veterinario di Novara Strada Provinciale 9, Granozzo con Monticello, Italy.",
-        "Antech Diagnostics, Framingham, MA, 01702."
-      ],
-      "keywords": [
-        "feline",
-        "gastric pneumatosis",
-        "hepatic portal venous gas",
-        "mucosal necrosis",
-        "pneumatosis intestinalis"
-      ],
-      "mesh": [
-        "Animals",
-        "Cat Diseases",
-        "Cats",
-        "Enterocolitis",
-        "Female",
-        "Intestine, Small",
-        "Pneumatosis Cystoides Intestinalis",
-        "Portal Vein",
-        "Radiography",
-        "Ultrasonography"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -386523,24 +386500,11 @@
       "date": "2018 May 10",
       "sortdate": "2018-05-10",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29745421/",
-      "abstract": "A 7-year-old domestic shorthair cat was evaluated for progressive paraparesis, inability to jump, a paralysed tail and inability to void the bladder. Neurologic examination was consistent with a L4-S3 localisation. Survey radiographs of the lumbar vertebral column revealed L4-L7 vertebral body remodelling. A pre-contrast T1-weighted hyperintense, diffusely enhancing intradural lesion extending from L4 to S1 vertebral bodies was detected by MRI. Large, mesenchymal, round-to-polygonal cells arranged in nests or sheets were found on histologic examination at post mortem. These cells were characterised by abundant intracytoplasmic PAS-positive, diastase-resistant granules and positive immunoexpression of vimentin, S-100, neuron-specific enolase and desmin. This is the first report of a spinal granular cell tumour in a cat.",
-      "affiliations": [
-        "Department of Animal Medicine, Production and Health, University of Padova, 35020 Legnaro, Italy.",
-        "Neurology Unit, Portoni Rossi Veterinary Hospital, 40069 Zola Predosa, Italy.",
-        "Department of Veterinary Medicine, University of Perugia, 06126 Perugia, Italy."
-      ],
+      "abstract": "",
+      "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Cat Diseases",
-        "Cats",
-        "Granular Cell Tumor",
-        "Lumbar Vertebrae",
-        "Magnetic Resonance Imaging",
-        "Paraparesis",
-        "Radiography"
-      ],
-      "category": "neurosurgery",
+      "mesh": [],
+      "category": "oncology",
       "summary_ko": ""
     },
     {
@@ -386575,23 +386539,11 @@
       "date": "2018 Apr 30",
       "sortdate": "2018-04-30",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29708273/",
-      "abstract": "An entire, female, mixed-breed cat of unknown age was presented with a 6-week history of lethargy, anorexia and vomiting. There was an increase in the number of white blood cells in the blood, including neutrophils and eosinophils; moderate anaemia; ascites; and possible mesenteric peritonitis. Exploratory laparotomy revealed firm, multifocal small nodules in the mesentery. As the nodules were surgically unresectable, they were biopsied. Histologically, the nodules were composed of thin trabeculae of dense collagen fibres mixed with plump fibroblasts and numerous eosinophils, consistent with feline gastrointestinal eosinophilic sclerosing fibroplasia. Bacteria were not detected on histological examination of the nodules and cytology of the ascites. Remission of disease occurred following treatment with prednisolone and ciclosporin A for 22&#x2009;days and antibiotics for 40&#x2009;days. After remission, ciclosporin A was administered for 236&#x2009;days and then discontinued. Eosinophilia also resolved after treatment with ciclosporin A. The cat is still alive and in good condition on day 689. This report describes what may be an atypical case of feline gastrointestinal eosinophilic sclerosing fibroplasia, lacking involvement of the gastrointestinal tract, and was apparently cured by treatment that involved ciclosporin A.",
-      "affiliations": [
-        "Cooperative Department of Veterinary Medicine, Faculty of Agriculture, Tokyo University of Agriculture and Technology, Fuchu, Tokyo, 183-8509, Japan.",
-        "Laboratory of Veterinary Pathology, College of Bioresource Sciences, Nihon University, Fujisawa, Kanagawa, 252-0880, Japan."
-      ],
+      "abstract": "",
+      "affiliations": [],
       "keywords": [],
-      "mesh": [
-        "Animals",
-        "Biopsy",
-        "Cat Diseases",
-        "Cats",
-        "Eosinophilia",
-        "Female",
-        "Gastrointestinal Diseases",
-        "Mesentery"
-      ],
-      "category": "surgery",
+      "mesh": [],
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -386602,27 +386554,10 @@
       "date": "2018 Apr 16",
       "sortdate": "2018-04-16",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29663604/",
-      "abstract": "An 8-year-old Labrador Retriever was presented for inspiratory efforts with stertor. A rhinoscopy and a magnetic resonance imaging scan were performed and revealed a naso-pharyngeal mass. The mass was identified in the nasopharynx without meningeal extension. This mass was both T1- and T2-hyperintense, compared to normal brain parenchyma without significant postcontrast enhancement. The mass was surgically removed and the histologic diagnosis was a mesenchymal tumor. Immunohistochemistry with antibodies was conducted and consistent with an extracranial meningioma. To the authors' knowledge, this is the first case report documenting a primary extracranial nasopharyngeal meningioma in a dog.",
-      "affiliations": [
-        "CHV Fr&#xe9;gis, Arcueil, 94110, France.",
-        "LAPVSO, Toulouse, 31000, France."
-      ],
-      "keywords": [
-        "canine",
-        "magnetic resonance imaging",
-        "meningeal tumor"
-      ],
-      "mesh": [
-        "Animals",
-        "Dog Diseases",
-        "Dogs",
-        "Female",
-        "Immunohistochemistry",
-        "Magnetic Resonance Imaging",
-        "Meningeal Neoplasms",
-        "Meningioma",
-        "Nasopharyngeal Neoplasms"
-      ],
+      "abstract": "",
+      "affiliations": [],
+      "keywords": [],
+      "mesh": [],
       "category": "neurooncology",
       "summary_ko": ""
     },
