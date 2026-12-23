@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22 07:00 UTC",
-  "total": 12524,
+  "updated": "2026-12-23 02:47 UTC",
+  "total": 12529,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,55 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43225076",
+      "title": "EXPRESS: Multifocal millimetric ulcer-like gastric lesions in cats: a retrospective case series.",
+      "authors": "Pichard D, Liwszyc C, Le Dudal M, Freiche V",
+      "journal": "J Feline Med Surg",
+      "date": "2026 Dec 22",
+      "sortdate": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225076/",
+      "abstract": "CASE SERIES SUMMARY: Although gastric ulcers have already been described in cats, multifocal millimetric ulcer-like gastric lesions (MUG), defined as more than five multifocally distributed, well-demarcated, ulcer-like gastric mucosal defects measuring 1-3 mm, is still an unknown condition. The objectives of this case series were to describe signalment, clinical, imaging, endoscopic and histological features of feline MUG. Medical records of 23 cats with an endoscopic diagnosis of MUG between 2016 and 2024 were retrospectively reviewed. Chronic vomiting was reported in 20/23 cats (87%), weight loss in 9/23 (39%), hyporexia in 8/23 (35%) and chronic diarrhea in 7/23 (30%). None of the gastric mucosal lesions identified endoscopically were detected ultrasonographically. Acquired pyloric narrowing was identified endoscopically in 14/22 cats (64%). Gastric histopathology most commonly revealed fibrosis (19/22; 86%) and chronic gastritis (10/22; 45%). Follow-up was available for 14 cats, of which 13/14 (93%) showed complete or partial clinical improvement. Among eight cats with a confirmed date of death, the median interval from diagnosis to death was 371 days [43-603]. RELEVANCE AND NOVEL INFORMATION: This is the first clinical description of feline MUG as a distinct endoscopic lesion pattern characterized by multifocal, millimetric, ulcer-like gastric mucosal defects. These lesions were identified in cats with predominantly chronic gastrointestinal signs, particularly vomiting, and were frequently accompanied by gastric fibrosis and acquired pyloric narrowing. As clinicopathologic and ultrasonographic findings were nonspecific, careful gastroduodenoscopic examination using minimal insufflation and tangential illumination may be required for detection. Recognition of this pattern may help clinicians investigate cats with persistent vomiting despite inconclusive ultrasonographic findings.",
+      "affiliations": [
+        "Centre Hospitalier Universitaire V&#xe9;t&#xe9;rinaire d'Alfort (ChuvA-AC), Internal Medicine.",
+        "Biop&#xf4;le, Pathology Department, &#xc9;cole Nationale V&#xe9;t&#xe9;rinaire d'Alfort (EnvA), Maisons-Alfort, France.",
+        "Laboratory of Cellular and Molecular Mechanisms of Hematological Disorders and Therapeutical Implications, INSERM U1163, Imagine Institute, University of Paris, Paris, France."
+      ],
+      "keywords": [
+        "Endoscopy",
+        "Gastric",
+        "abdominal ultrasonography",
+        "acquired pyloric narrowing",
+        "histopathology",
+        "ulcer",
+        "ulceration"
+      ],
+      "mesh": [],
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43224910",
+      "title": "Retrospective study of dogs and cats with blue-green inclusions in peripheral leucocytes: 17 cats and 14 dogs (2021-2024).",
+      "authors": "Bertin A, Speziale G, Kurtz M, Gaillard E, Lavoué R, Sayag D, Ludemann E, Bourges-Abella N, Trumel C, Granat F",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 21",
+      "sortdate": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224910/",
+      "abstract": "OBJECTIVES: To describe feline and canine clinical cases with blue-green inclusions, similar to lipofuscin, in peripheral blood neutrophils and/or mononuclear phagocytes, estimate their detected frequency among complete blood counts and summarise concurrent clinicopathological findings, underlying diseases and outcomes. MATERIALS AND METHODS: Cases identified on blood smears between January 2021 and October 2024 were retrospectively reviewed. Cases were included only if the blue-green inclusions exhibited autofluorescence, consistent with their presumed lipofuscin-like nature. Clinical and laboratory data were collected, and leucocyte subtypes containing inclusions were identified and quantified. RESULTS: Seventeen cats and 14 dogs were included. Frequency of inclusions in neutrophils and mononuclear phagocytes varied from 0.5% to 4% and 1% to 11.1%, respectively, when present. Lethargy was the most common clinical sign at initial presentation in both species. Increased aminotransferase activities and hyperlactataemia were common among animals with available results; hyperbilirubinaemia was frequent in cats and increased alkaline phosphatase activity in dogs. Within 14&#x2009;days, 76% of cats and 57% of dogs died or were euthanased. Systemic inflammatory response syndrome was identified in 88% of cats and 56% of assessable dogs. CLINICAL SIGNIFICANCE: Blue-green inclusions in peripheral neutrophils and/or mononuclear phagocytes were mostly identified in critically ill dogs and cats. Affected animals frequently had abnormal hepatic biochemical variables and increased lactate concentrations, and most had a poor outcome. Although the small cohort size and the absence of inferential statistical testing limit statistical interpretation, these findings are consistent with previous reports in dogs and humans and suggest a similar clinical pattern across species.",
+      "affiliations": [
+        "D&#xe9;partement des Sciences Cliniques des Animaux de Compagnie et de Sport, ENVT, Univ Toulouse, Toulouse, France.",
+        "INTHERES, INRAE, ENVT, Univ Toulouse, Toulouse, France.",
+        "Service Clinique Urgences et Soins Intensifs, ENVT, Toulouse, France.",
+        "ONCOnseil - Unit&#xe9; d'Expertise en Oncologie V&#xe9;t&#xe9;rinaire, Toulouse, France.",
+        "ENVT, INSERM, CREFRE, Univ Toulouse, Toulouse, France.",
+        "ENVT, CNRS, INSERM, CRCT, Univ Toulouse, Toulouse, France."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "internal",
+      "summary_ko": ""
+    },
     {
       "id": "43218041",
       "title": "Bedinvetmab, an Anti-Nerve Growth Factor Monoclonal Antibody, Improves Pain Management and Urinary Parameters in Small-Breed Dogs with Concurrent Osteoarthritis and Urolithiasis: A Randomized Controlled Trial.",
@@ -993,6 +1042,53 @@
       ],
       "mesh": [],
       "category": "surgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43225630",
+      "title": "Case Report: Juvenile-onset copper-associated chronic hepatitis in a Bichon Frise with marked hepatic copper accumulation and long-term follow-up.",
+      "authors": "Yoo SH, Park J, Hong YJ",
+      "journal": "Front Vet Sci",
+      "date": "2026 Dec 07",
+      "sortdate": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225630/",
+      "abstract": "An 8-month-old neutered male Bichon Frise was evaluated for persistent hyporexia, reported weight loss, and biochemical evidence of hepatobiliary disease. Multiphase computed tomography did not identify a macroscopic portosystemic shunt. A liver biopsy showed mild chronic mixed hepatitis, pigment granulomas, and marked hepatocellular copper accumulation. Copper accumulation was graded as 5 by rhodanine staining, with a reported predominantly centrilobular distribution. The hepatic copper concentration was 3,130&#x202f;ppm/dry weight. Multifocal portal vascular abnormalities were also present; concurrent primary portal vein hypoplasia could not be excluded. Genetic testing for COMMD1, ATP7A, and ATP7B was reported as normal. D-penicillamine was initiated and increased to approximately 20&#x202f;mg/kg orally twice daily, alongside a hepatic diet and supportive treatment. Approximately 15&#x202f;months after diagnosis, hemoperitoneum developed with a right cranial abdominal mass-like lesion adjacent to the liver. A hematoma with hepatic rupture was suspected clinically, but low-cellularity cytology did not establish the cause. The dog recovered with conservative management. At the latest clinical examination, nearly 4&#x202f;years after presentation, the dog was clinically stable, with alanine aminotransferase (ALT) within its reported reference interval and persistent alkaline phosphatase (ALP) elevation. Repeat biopsy and copper quantification were declined by the owner, precluding confirmation of copper depletion or histologic resolution. This case illustrates the diagnostic value of histopathology and quantitative copper measurement in a juvenile dog with concurrent portal vascular abnormalities.",
+      "affiliations": [
+        "Western Animal Medical Center, Seoul, Republic of Korea."
+      ],
+      "keywords": [
+        "Bichon Frise",
+        "D-penicillamine",
+        "case report",
+        "copper-associated chronic hepatitis",
+        "hepatic copper"
+      ],
+      "mesh": [],
+      "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43225153",
+      "title": "Diosgenin attenuates pancreatic β-cell injury in streptozotocin-induced diabetes: involvement of Nrf2/Keap1/HO-1 signaling.",
+      "authors": "Albrakati A",
+      "journal": "Front Vet Sci",
+      "date": "2026 Dec 07",
+      "sortdate": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225153/",
+      "abstract": "BACKGROUND: Persistent oxidative stress contributes to pancreatic &#x3b2;-cell dysfunction in diabetes, and the involvement of Nrf2/Keap1/HO-1 signaling in diosgenin-mediated pancreatic protection remains incompletely defined. This study evaluated whether diosgenin attenuates streptozotocin-induced pancreatic injury in association with modulation of this pathway. METHODS: Forty male Sprague-Dawley rats (Rattus norvegicus) were assigned to five groups (n&#x202f;=&#x202f;8): control, diosgenin alone (80&#x202f;mg/kg), streptozotocin, streptozotocin plus diosgenin 40&#x202f;mg/kg, and streptozotocin plus diosgenin 80&#x202f;mg/kg. After 28&#x202f;days, glycemic indices, pancreatic oxidative-stress markers, inflammatory mediators, apoptosis-associated markers, &#x3b2;-cell-related genes, and Nrf2/Keap1/HO-1 pathway-associated measures were assessed. Histology, insulin immunohistochemistry, transmission electron microscopy, Pearson correlation analysis, and molecular docking were also performed. RESULTS: Streptozotocin significantly increased fasting glucose, MDA, TNF-&#x3b1;, IL-1&#x3b2;, nitrite, total caspase-3, Casp3, Bax, and Keap1, while significantly reducing serum insulin, GSH, SOD, CAT, Ins1, Pdx1, Slc2a2, Nfe2l2, Hmox1, HO-1 protein, and C-peptide. At 40&#x202f;mg/kg, diosgenin significantly improved fasting glucose, insulin, redox markers, TNF-&#x3b1;, nitrite, apoptosis-associated markers, &#x3b2;-cell-related genes, Nrf2/Keap1/HO-1 measures, and C-peptide. The 80&#x202f;mg/kg dose produced broader overall recovery. Histology and insulin immunohistochemistry showed better islet preservation and insulin staining, while ultrastructural examination demonstrated improved preservation of pancreatic acinar cells. Docking predicted favorable interactions with Keap1 and caspase-3. Pooled correlations further linked Nfe2l2 expression with HO-1 and C-peptide and related oxidative stress to apoptosis-associated changes, without establishing causality across treatment groups. CONCLUSION: Diosgenin mitigates streptozotocin-induced pancreatic injury and preserves &#x3b2;-cell-associated function, with a stronger overall response at 80&#x202f;mg/kg. These findings support an association with restoration of Nrf2/Keap1/HO-1-related signaling, although pathway-specific confirmation remains required.",
+      "affiliations": [
+        "Department of Anatomy, College of Medicine, Taif University, Taif, Saudi Arabia."
+      ],
+      "keywords": [
+        "Nrf2/Keap1/HO-1",
+        "apoptosis",
+        "diabetes mellitus",
+        "diosgenin",
+        "oxidative stress",
+        "streptozotocin"
+      ],
+      "mesh": [],
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -11668,6 +11764,43 @@
       "keywords": [],
       "mesh": [],
       "category": "anesthesia",
+      "summary_ko": ""
+    },
+    {
+      "id": "43224393",
+      "title": "A novel, minimally invasive diagnostic test for KIT exon 11 internal tandem duplications in canine cutaneous mast cell tumours II: proof-of-principle applications.",
+      "authors": "Hill LS, Evans JO, Tornillo G, Dobromylskyj M, Beck S, Edmunds GL, Smalley MJ",
+      "journal": "BMC Vet Res",
+      "date": "2026 Sep 26",
+      "sortdate": "2026-09-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224393/",
+      "abstract": "BACKGROUND: The clinical management of canine cutaneous mast cell tumour (cMCT) presents challenges. Treatment decisions are often informed by histopathological and molecular analysis of excisional biopsy samples, however, these may not always be available. Furthermore, current gold standard assays for the most informative of molecular biomarkers, KIT receptor tyrosine kinase exon 11 internal tandem duplications (ITDs), are not quantitative. Here, we have tested our new qPCR-based assay for KIT exon 11 ITDs, the minA assay, on a cohort of canine cMCT formalin-fixed paraffin-embedded (FFPE) tissue. We have also assessed its suitability for use with fine needle aspirates (FNAs) and 'liquid biopsy' (blood/plasma samples). RESULTS: DNA was extracted from nineteen archival FFPE samples. DNA extraction failed in one sample. Two additional samples consistently failed to give interpretable PCR results. Of the remaining sixteen, the minA assay correctly identified nine samples as wild type, seven with ITDs (confirmed by exon 11 sequencing; 100% sensitivity and specificity of interpretable samples). The ITD sequence could be diluted to 4% of the overall sample and still be detected in a quantitative manner, providing each reaction contained at least 5ng of sample DNA. The minA assay was tested in seven FNA cytology samples; in one of these (from a lymph node containing metastatic tumour cells) an ITD was detected. The minA assay was also able to detect the exon 11 ITD in cell-free DNA isolated from plasma of dogs with cMCTs (nine samples from eight animals). However, while some plasma samples gave a strong signal, other cases gave weak or equivocal signals, or, in one known ITD-positive case, no signal at all. CONCLUSIONS: The minA assay is a rapid, sensitive, specific, quantitative approach to determining KIT exon 11 status in canine cMCT. It is suitable for use in formalin-fixed material and fine needle aspirates, making it ideal for situations where excision biopsy of a mass is not possible. However, for liquid biopsy, better standardisation of sample collection and longitudinal studies are required to understand the clinical significance of detecting (or not detecting) an ITD. This assay represents a significant advance in the management of canine cMCT.",
+      "affiliations": [
+        "The European Cancer Stem Cell Research Institute, School of Biosciences, Cardiff University, Maindy Road, Cardiff, CF24 4HQ, UK.",
+        "The Veterinary Pathology Group, Unit 1b, Babbage Way, Science Park, Clyst Honiton, Exeter, EX5 2FN, UK.",
+        "Independent Anatomic Pathology, Ltd, c/o Moore Scarrott, Calyx House, South Road, Taunton, TA1 3DU, UK.",
+        "Department of Pathobiology, School of Veterinary Medicine, University of Pennsylvania, Philadelphia, PA, 19104, USA.",
+        "The European Cancer Stem Cell Research Institute, School of Biosciences, Cardiff University, Maindy Road, Cardiff, CF24 4HQ, UK. SmalleyMJ@cardiff.ac.uk."
+      ],
+      "keywords": [
+        "KIT",
+        "Canine mast cell tumour",
+        "circulating tumour DNA",
+        "exon 11 internal tandem duplication",
+        "fine needle aspirate"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Proto-Oncogene Proteins c-kit",
+        "Exons",
+        "Skin Neoplasms",
+        "Sensitivity and Specificity",
+        "Biopsy, Fine-Needle",
+        "Real-Time Polymerase Chain Reaction"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
