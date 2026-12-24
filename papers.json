@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 06:25 UTC",
-  "total": 12530,
+  "updated": "2026-12-24 02:55 UTC",
+  "total": 12532,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -11079,6 +11079,82 @@
         "Atrial Function, Left"
       ],
       "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43229178",
+      "title": "Effect of lidocaine pharmacopuncture and lidocaine constant rate infusion on perioperative analgesia and interleukin levels in dogs undergoing ovariohysterectomy.",
+      "authors": "Nicácio IPGA, Luna SPL, Gonsalves M, Peruchi LG, Nicácio GM, Zanelli GR, Armani DJC, Cassu RN",
+      "journal": "BMC Vet Res",
+      "date": "2026 Oct 02",
+      "sortdate": "2026-10-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229178/",
+      "abstract": "BACKGROUND: Administration of lidocaine at acupuncture points has been shown to reduce analgesic requirements and cytokine levels in human surgical patients. This study aimed to compare the effect of lidocaine pharmacopuncture and lidocaine constant rate infusion (CRI) on perioperative analgesia and serum interleukin levels in bitches undergoing ovariohysterectomy. Following methadone (0.3 mg/kg IM) administration, anesthesia was induced with propofol intravenously dosed to effect and maintained with isoflurane. After intubation, 27 dogs were randomly assigned (n = 9 per group) to receive lidocaine (1 mg/kg) at the Stomach 36 and Spleen 6 acupoints (LAP group), lidocaine CRI (2 mg/kg; 50 &#xb5;g/kg/min; LIV group), or saline CRI (2 mL/kg; 2 mL/kg/min; SAL group). Intraoperatively, cardiopulmonary variables, anesthetic and analgesic requirements were monitored. Fentanyl (2.5 &#xb5;g/kg) was given to control cardiovascular responses to surgical stimulation. Sedation and pain were assessed preoperatively and at predetermined time points up to 24 h post-extubation using sedation scoring and the short form of the Glasgow Composite Measure Pain Scale (CMPS-SF). Methadone (0.3 mg/kg, IM) was administered as rescue analgesia when the CMPS-SF score was &#x2265; 6/24 or &#x2265; 5/20 when mobility could not be assessed. Serum interleukin (IL-6 and IL-10) concentrations were measured preoperatively and 24 h post-surgery. Data were analyzed using Fisher's exact test, Wilcoxon and Friedman tests (p &lt; 0.05). RESULTS: Cardiopulmonary variables, isoflurane requirements, interleukin levels, pain, and sedation scores did not differ among groups, while perioperative analgesic requirements were lower in the LAP than in SAL group (p = 0.049). Analgesic intervention was required in 1/9 dogs in the LAP group (fentanyl and methadone, n = 1), 5/9 in the LIV group (fentanyl and methadone, n = 3; methadone, n = 2), and 6/9 in the SAL group (fentanyl, n = 3; fentanyl and methadone, n = 1; methadone, n = 2). Compared with baseline, IL-6 decreased postoperatively only in the LAP group (p = 0.031). CONCLUSIONS: Lidocaine pharmacopuncture resulted in lower analgesic requirements than other treatments, with a significant difference only compared with saline CRI, and was associated with lower IL-6 levels 24 h after surgery than preoperative values.",
+      "affiliations": [
+        "Department of Veterinary Surgery and Anesthesiology, Faculty of Veterinary Medicine, University of Western S&#xe3;o Paulo (UNOESTE), Presidente Prudente, SP, 19067- 175, Brazil.",
+        "Department of Veterinary Surgery and Animal Reproduction, School of Veterinary Medicine and Animals Science, S&#xe3;o Paulo State University (UNESP), Botucatu, SP, 18618-681, Brazil.",
+        "Postgraduate Program in Anesthesiology, Sao Paulo State University (UNESP), Medical School, Botucatu, Brazil.",
+        "Department of Veterinary Surgery and Animal Reproduction, School of Veterinary Medicine and Animals Science, S&#xe3;o Paulo State University (UNESP), Botucatu, SP, 18618-681, Brazil. renata.navarro@unesp.br.",
+        "Postgraduate Program in Anesthesiology, Sao Paulo State University (UNESP), Medical School, Botucatu, Brazil. renata.navarro@unesp.br."
+      ],
+      "keywords": [
+        "Acupuncture",
+        "Interleukin",
+        "Local Anesthetic",
+        "Pain; Pyometra"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Hysterectomy",
+        "Female",
+        "Ovariectomy",
+        "Lidocaine",
+        "Postoperative Pain",
+        "Anesthetics, Local",
+        "Interleukins",
+        "Acupuncture Analgesia",
+        "Analgesia"
+      ],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43229171",
+      "title": "Association between decreased secretory leukocyte protease inhibitors expression and multifocal lesions.",
+      "authors": "Iwasaki H, Tanaka T, Tomihari M, Hasegawa T",
+      "journal": "BMC Vet Res",
+      "date": "2026 Oct 02",
+      "sortdate": "2026-10-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229171/",
+      "abstract": "BACKGROUND: Downregulation of secretory leukocyte protease inhibitors (SLPI) in human hepatocellular carcinoma (HCC) is associated with poor prognosis. We previously reported the upregulation of SLPI in canine HCC, which showed strong enhancement on arterial-phase computed tomography (CT). However, the relationship between the enhancement pattern of canine HCC on arterial-phase CT and prognosis remains unclear. Canine hepatocellular adenoma (HCA) displays enhancement patterns similar to those of HCC on arterial-phase CT. We hypothesized that SLPI expression is associated with arterial-phase enhancement, presence of multiple hepatic lesions, and prognosis. Dogs with HCC (n&#x2009;=&#x2009;9) and HCA (n&#x2009;=&#x2009;4) were selected for the study. Resected HCC was classified as either enhancement or non-enhancement, and the number of hepatic lesions in HCC and HCA was classified as solitary or multiple on CT. The prognosis was evaluated over a 15-month postoperative follow-up period. Real-time quantitative polymerase chain reaction and enzyme-linked immunosorbent assay for SLPI were performed on resected tumors and adjacent normal liver tissues. RESULTS: Dogs were classified as having enhancement HCC (n&#x2009;=&#x2009;3), non-enhancement HCC (n&#x2009;=&#x2009;6), or enhancement HCA (n&#x2009;=&#x2009;4). SLPI mRNA differed significantly among enhancement HCC, non-enhancement HCC, and HCA (p&#x2009;=&#x2009;0.02, &#x3b5;&#xb2; = 0.58). Tumor/normal SLPI protein ratios showed no significant differences among the three groups (p&#x2009;=&#x2009;0.73, &#x3b5;&#xb2; = 0). In two non-enhancement HCC and two HCA cases, SLPI showed discrepancies between mRNA and protein expression levels. In HCC, multiple lesions significantly occurred in low SLPI ratio cases (p&#x2009;=&#x2009;0.048, &#x3a6;&#x2009;=&#x2009;0.8). SLPI expression showed no significant association with recurrence or metastasis in either tumor type. CONCLUSIONS: Decreased SLPI expression may be associated with multifocal hepatic lesions or masses.",
+      "affiliations": [
+        "Laboratory of Veterinary Advanced Diagnosis and Treatment, School of Veterinary Science, Osaka Metropolitan University, Osaka, Japan.",
+        "Laboratory of Veterinary Advanced Diagnosis and Treatment, School of Veterinary Science, Osaka Metropolitan University, Osaka, Japan. toshiyukitanaka001@gmail.com."
+      ],
+      "keywords": [
+        "Dog",
+        "HCA",
+        "HCC",
+        "Liver"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Secretory Leukocyte Peptidase Inhibitor",
+        "Dog Diseases",
+        "Liver Neoplasms",
+        "Carcinoma, Hepatocellular",
+        "Male",
+        "Female",
+        "Tomography, X-Ray Computed",
+        "RNA, Messenger",
+        "Prognosis",
+        "Adenoma, Liver Cell",
+        "Gene Expression Regulation, Neoplastic",
+        "Liver"
+      ],
+      "category": "imaging",
       "summary_ko": ""
     },
     {
@@ -386442,10 +386518,27 @@
       "date": "2018 May 24",
       "sortdate": "2018-05-24",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29797619/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
+      "abstract": "A 5-year-old spayed female English Bulldog was evaluated for acute anorexia, lethargy, respiratory distress, and syncope. Contrast-enhanced computed tomography revealed the vascular malformation of azygous continuation of the caudal vena cava with extensive thrombus formation and pulmonary arterial thromboembolic disease. The patient was hospitalized for supportive treatment and was prescribed long-term clopidogrel therapy. The patient survived to discharge and at last follow-up remained clinically stable. While this vascular malformation has been reported in canines, to the authors' knowledge, this is the first reported case of pulmonary thromboembolic disease in a canine concurrent with this condition.",
+      "affiliations": [
+        "Blue Pearl Veterinary Partners, Grand Rapids, MI, 49503.",
+        "Blue Pearl Veterinary Partners, Sandy Springs, GA, 30328."
+      ],
+      "keywords": [
+        "caudal vena cava",
+        "dog",
+        "thromboembolism"
+      ],
+      "mesh": [
+        "Animals",
+        "Dog Diseases",
+        "Dogs",
+        "Female",
+        "Multimodal Imaging",
+        "Pulmonary Embolism",
+        "Thrombosis",
+        "Tomography, X-Ray Computed",
+        "Vena Cava, Inferior"
+      ],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -386457,10 +386550,34 @@
       "date": "2018 May 24",
       "sortdate": "2018-05-24",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29797615/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
+      "abstract": "An adult cat was presented for acute history of vomiting and collapse. Radiographs showed the presence of air within small intestinal walls and arborizing gas patterns within the liver, compatible with pneumatosis intestinalis and presumed portal venous gas, respectively. An abdominal ultrasound the following day was suggestive of gas within the intestinal wall, however, gas within the hepatic vasculature, parenchyma, or biliary tree was not evident. Due to progressive clinical deterioration of the patient, the owners elected humane euthanasia. Necropsy revealed severe necrotizing hemorrhagic enterotyphlocolitis secondary to Clostridium difficile toxin.",
+      "affiliations": [
+        "Department of Radiology, Gulf Coast Veterinary Specialists, Houston, TX, 77027.",
+        "Department of Radiology, Synergy Veterinary Imaging Partners, Rockville, MD, 21029.",
+        "Section of Radiology, University of Pennsylvania, Philadelphia, PA, 19104.",
+        "Department of Radiology, IDEXX Telemedicine Consultants, Clackamas, OR, 97015.",
+        "Department of Clinical Sciences, Istituto Veterinario di Novara Strada Provinciale 9, Granozzo con Monticello, Italy.",
+        "Antech Diagnostics, Framingham, MA, 01702."
+      ],
+      "keywords": [
+        "feline",
+        "gastric pneumatosis",
+        "hepatic portal venous gas",
+        "mucosal necrosis",
+        "pneumatosis intestinalis"
+      ],
+      "mesh": [
+        "Animals",
+        "Cat Diseases",
+        "Cats",
+        "Enterocolitis",
+        "Female",
+        "Intestine, Small",
+        "Pneumatosis Cystoides Intestinalis",
+        "Portal Vein",
+        "Radiography",
+        "Ultrasonography"
+      ],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -386500,11 +386617,24 @@
       "date": "2018 May 10",
       "sortdate": "2018-05-10",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29745421/",
-      "abstract": "",
-      "affiliations": [],
+      "abstract": "A 7-year-old domestic shorthair cat was evaluated for progressive paraparesis, inability to jump, a paralysed tail and inability to void the bladder. Neurologic examination was consistent with a L4-S3 localisation. Survey radiographs of the lumbar vertebral column revealed L4-L7 vertebral body remodelling. A pre-contrast T1-weighted hyperintense, diffusely enhancing intradural lesion extending from L4 to S1 vertebral bodies was detected by MRI. Large, mesenchymal, round-to-polygonal cells arranged in nests or sheets were found on histologic examination at post mortem. These cells were characterised by abundant intracytoplasmic PAS-positive, diastase-resistant granules and positive immunoexpression of vimentin, S-100, neuron-specific enolase and desmin. This is the first report of a spinal granular cell tumour in a cat.",
+      "affiliations": [
+        "Department of Animal Medicine, Production and Health, University of Padova, 35020 Legnaro, Italy.",
+        "Neurology Unit, Portoni Rossi Veterinary Hospital, 40069 Zola Predosa, Italy.",
+        "Department of Veterinary Medicine, University of Perugia, 06126 Perugia, Italy."
+      ],
       "keywords": [],
-      "mesh": [],
-      "category": "oncology",
+      "mesh": [
+        "Animals",
+        "Cat Diseases",
+        "Cats",
+        "Granular Cell Tumor",
+        "Lumbar Vertebrae",
+        "Magnetic Resonance Imaging",
+        "Paraparesis",
+        "Radiography"
+      ],
+      "category": "neurosurgery",
       "summary_ko": ""
     },
     {
@@ -386539,11 +386669,23 @@
       "date": "2018 Apr 30",
       "sortdate": "2018-04-30",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29708273/",
-      "abstract": "",
-      "affiliations": [],
+      "abstract": "An entire, female, mixed-breed cat of unknown age was presented with a 6-week history of lethargy, anorexia and vomiting. There was an increase in the number of white blood cells in the blood, including neutrophils and eosinophils; moderate anaemia; ascites; and possible mesenteric peritonitis. Exploratory laparotomy revealed firm, multifocal small nodules in the mesentery. As the nodules were surgically unresectable, they were biopsied. Histologically, the nodules were composed of thin trabeculae of dense collagen fibres mixed with plump fibroblasts and numerous eosinophils, consistent with feline gastrointestinal eosinophilic sclerosing fibroplasia. Bacteria were not detected on histological examination of the nodules and cytology of the ascites. Remission of disease occurred following treatment with prednisolone and ciclosporin A for 22&#x2009;days and antibiotics for 40&#x2009;days. After remission, ciclosporin A was administered for 236&#x2009;days and then discontinued. Eosinophilia also resolved after treatment with ciclosporin A. The cat is still alive and in good condition on day 689. This report describes what may be an atypical case of feline gastrointestinal eosinophilic sclerosing fibroplasia, lacking involvement of the gastrointestinal tract, and was apparently cured by treatment that involved ciclosporin A.",
+      "affiliations": [
+        "Cooperative Department of Veterinary Medicine, Faculty of Agriculture, Tokyo University of Agriculture and Technology, Fuchu, Tokyo, 183-8509, Japan.",
+        "Laboratory of Veterinary Pathology, College of Bioresource Sciences, Nihon University, Fujisawa, Kanagawa, 252-0880, Japan."
+      ],
       "keywords": [],
-      "mesh": [],
-      "category": "internal",
+      "mesh": [
+        "Animals",
+        "Biopsy",
+        "Cat Diseases",
+        "Cats",
+        "Eosinophilia",
+        "Female",
+        "Gastrointestinal Diseases",
+        "Mesentery"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -386554,10 +386696,27 @@
       "date": "2018 Apr 16",
       "sortdate": "2018-04-16",
       "url": "https://pubmed.ncbi.nlm.nih.gov/29663604/",
-      "abstract": "",
-      "affiliations": [],
-      "keywords": [],
-      "mesh": [],
+      "abstract": "An 8-year-old Labrador Retriever was presented for inspiratory efforts with stertor. A rhinoscopy and a magnetic resonance imaging scan were performed and revealed a naso-pharyngeal mass. The mass was identified in the nasopharynx without meningeal extension. This mass was both T1- and T2-hyperintense, compared to normal brain parenchyma without significant postcontrast enhancement. The mass was surgically removed and the histologic diagnosis was a mesenchymal tumor. Immunohistochemistry with antibodies was conducted and consistent with an extracranial meningioma. To the authors' knowledge, this is the first case report documenting a primary extracranial nasopharyngeal meningioma in a dog.",
+      "affiliations": [
+        "CHV Fr&#xe9;gis, Arcueil, 94110, France.",
+        "LAPVSO, Toulouse, 31000, France."
+      ],
+      "keywords": [
+        "canine",
+        "magnetic resonance imaging",
+        "meningeal tumor"
+      ],
+      "mesh": [
+        "Animals",
+        "Dog Diseases",
+        "Dogs",
+        "Female",
+        "Immunohistochemistry",
+        "Magnetic Resonance Imaging",
+        "Meningeal Neoplasms",
+        "Meningioma",
+        "Nasopharyngeal Neoplasms"
+      ],
       "category": "neurooncology",
       "summary_ko": ""
     },
