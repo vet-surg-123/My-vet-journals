@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24 02:55 UTC",
-  "total": 12532,
+  "updated": "2026-12-24 06:32 UTC",
+  "total": 12534,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,37 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43234083",
+      "title": "Optimal timing of contrast-enhanced image acquisition for lung subtraction CT in dogs: Evaluation with a fixed contrast injection duration.",
+      "authors": "Yamazaki K, Taniguchi A, Nagakawa M, Teraoka K, Ito C, Tashiro K, Kushida K, Lee K, Hoshino Y, Sassa-O'Brien Y",
+      "journal": "Vet J",
+      "date": "2026 Dec 23",
+      "sortdate": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234083/",
+      "abstract": "Lung subtraction computed tomography (LSCT) assesses pulmonary perfusion by quantifying iodine distribution in the lung parenchyma based on differences in CT values between contrast-enhanced and non-contrast-enhanced images. This study aimed to determine the optimal contrast-enhanced image acquisition window for LSCT in dogs receiving contrast medium over 30s and to identify an indicator of acquisition within this window. Cine CT was performed in five Beagles during a 30-s intravenous injection of nonionic iodinated contrast medium. LSCT images were generated from contrast-enhanced images acquired at peak pulmonary trunk enhancement, peak aortic enhancement, and 4.5s after peak aortic enhancement. LSCT CT values, the percentage of lung area with CT values of 0-20 HU, and the pulmonary trunk-to-aortic CT value ratio (Pa/Ao ratio) were compared among time points. Neither LSCT CT values nor the percentage of lung area with CT values of 0-20 HU differed significantly between the pulmonary trunk and aortic peaks. At 4.5s after the aortic peak, LSCT CT values were significantly lower, and the percentage of lung area with CT values of 0-20 HU was significantly higher than at the aortic peak. The Pa/Ao ratio exceeded 1.0 in all dogs at both enhancement peaks but was &lt;1.0 in all dogs 4.5s after the aortic peak. With a 30-s contrast medium injection, contrast-enhanced images acquired between the pulmonary trunk and aortic enhancement peaks appear suitable for LSCT generation. A Pa/Ao ratio &gt;1.0 might serve as an indicator of acquisition within this window.",
+      "affiliations": [
+        "Cooperative Division of Veterinary Sciences, Tokyo University of Agriculture and Technology, Fuchu, Tokyo, Japan.",
+        "Cooperative Department of Veterinary Medicine, Tokyo University of Agriculture and Technology, Fuchu, Tokyo, Japan.",
+        "Cooperative Division of Veterinary Sciences, Tokyo University of Agriculture and Technology, Fuchu, Tokyo, Japan; Animal Medical Center, Tokyo University of Agriculture and Technology, Fuchu, Tokyo, Japan.",
+        "Department of Emerging Infectious Diseases, Infectious Research, Graduate School of Biomedical Sciences, Nagasaki University.",
+        "Koganei Animal Medical Emergency Center, Tokyo University of Agriculture and Technology, Koganei, Tokyo, Japan.",
+        "Department of Veterinary Medical Imaging, College of Veterinary Medicine, Kyungpook National University, Daegu 41566, Republic of Korea.",
+        "Cooperative Division of Veterinary Sciences, Iwate University, Morioka, Iwate, Japan.",
+        "Cooperative Division of Veterinary Sciences, Tokyo University of Agriculture and Technology, Fuchu, Tokyo, Japan; Cooperative Department of Veterinary Medicine, Tokyo University of Agriculture and Technology, Fuchu, Tokyo, Japan.",
+        "Cooperative Division of Veterinary Sciences, Tokyo University of Agriculture and Technology, Fuchu, Tokyo, Japan; Cooperative Department of Veterinary Medicine, Tokyo University of Agriculture and Technology, Fuchu, Tokyo, Japan. Electronic address: miori@cc.tuat.ac.jp."
+      ],
+      "keywords": [
+        "computed tomography",
+        "dog",
+        "fixed injection duration",
+        "lung subtraction computed tomography",
+        "pulmonary perfusion"
+      ],
+      "mesh": [],
+      "category": "imaging",
+      "summary_ko": ""
+    },
     {
       "id": "43225076",
       "title": "EXPRESS: Multifocal millimetric ulcer-like gastric lesions in cats: a retrospective case series.",
@@ -1684,6 +1715,33 @@
       ],
       "mesh": [],
       "category": "anatomy",
+      "summary_ko": ""
+    },
+    {
+      "id": "43233633",
+      "title": "Subcutaneous and intramuscular ketamine-medetomidine anaesthesia in cats.",
+      "authors": "Jannasch M, Kadwa AR, Naude C, Blignaut C, Steyn B, Zeiler GE",
+      "journal": "Vet Anaesth Analg",
+      "date": "2026 Nov 30",
+      "sortdate": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233633/",
+      "abstract": "OBJECTIVE: The primary objective was to compare characteristics of intramuscular (IM) and subcutaneous (SC) ketamine-medetomidine injection in cats. A secondary objective was to determine if mechanical threshold (MT) testing could be used as an adjunctive tool to aid with anaesthetic depth monitoring. STUDY DESIGN: Prospective randomised crossover trial. ANIMALS: A total of 55 clinically healthy, neutered male and female shelter cats, weighing 3.5 &#xb1; 0.7 kg (mean &#xb1; standard deviation). METHODS: Cats were injected once IM and once SC, in random order, with ketamine 10 mg kg-1 and medetomidine 0.08 mg kg-1, 4 weeks apart. Before injection, a demeanour score was assigned, and preanaesthetic MTs were obtained. A reaction-to-injection score was assigned, and time to loss of limb withdrawal was recorded. Arterial blood gas analyses were performed after 30 minutes. MTs and vital variables were recorded every 10 minutes from injection until 60 minutes post-injection, when atipamezole (0.2 mg kg-1) IM and meloxicam (0.2 mg kg-1) SC were administered. Time to loss of limb withdrawal and arterial blood gas variables were compared using paired t-tests. MTs and vital variables were compared using general linear mixed models. RESULTS: Time to loss of limb withdrawal was 4.2 &#xb1; 1.9 minutes for IM and 6.2 &#xb1; 2.9 minutes for SC (p &lt; 0.001). Preanaesthetic MT forces were 5.8 &#xb1; 3 N. From 10 to 60 minutes after injection, an MT of 20 N for 45 seconds without limb withdrawal occurred for both injection routes. Vital variables were within expected ranges, and mean arterial blood gas variables were not significantly different between treatment groups. CONCLUSIONS AND CLINICAL RELEVANCE: SC injection of ketamine-medetomidine provides a clinically comparable time to loss of limb withdrawal to that with the same dose administered IM. MTs can be used as an objective tool to simulate a noxious mechanical stimulus to aid in anaesthetic depth monitoring.",
+      "affiliations": [
+        "Department of Companion Animal Clinical Studies, Faculty of Veterinary Science, University of Pretoria, Onderstepoort, South Africa; Anaesthesia and Critical Care Services, Valley Farm Animal Hospital, Gauteng, South Africa. Electronic address: magda.jannasch@gmail.com.",
+        "Department of Companion Animal Clinical Studies, Faculty of Veterinary Science, University of Pretoria, Onderstepoort, South Africa.",
+        "Anaesthesia and Critical Care Services, Valley Farm Animal Hospital, Gauteng, South Africa.",
+        "Department of Companion Animal Clinical Studies, Faculty of Veterinary Science, University of Pretoria, Onderstepoort, South Africa; Anaesthesia and Critical Care Services, Valley Farm Animal Hospital, Gauteng, South Africa."
+      ],
+      "keywords": [
+        "anaesthesia",
+        "cats",
+        "intramuscular",
+        "ketamine",
+        "medetomidine",
+        "subcutaneous"
+      ],
+      "mesh": [],
+      "category": "anesthesia",
       "summary_ko": ""
     },
     {
