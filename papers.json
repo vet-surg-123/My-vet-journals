@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24 06:32 UTC",
-  "total": 12534,
+  "updated": "2026-12-25 02:46 UTC",
+  "total": 12539,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -45,6 +45,45 @@
       ],
       "mesh": [],
       "category": "imaging",
+      "summary_ko": ""
+    },
+    {
+      "id": "43235855",
+      "title": "Feline scapular fractures: classification, management and long-term outcomes in 23 cats (2010-2024).",
+      "authors": "Anderson O, Frykfors von Hekkel A, Meeson R",
+      "journal": "J Small Anim Pract",
+      "date": "2026 Dec 23",
+      "sortdate": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235855/",
+      "abstract": "OBJECTIVES: Report the classification, concurrent injuries, treatment and outcome of feline scapular fractures. METHODS: Retrospective descriptive study of feline scapular fractures presented to a single referral hospital. Data obtained included clinical examination, imaging findings, concurrent injuries, scapular fracture classification and treatment. Fractures were classified using a previously established system: stable extra-articular, unstable extra-articular and intra-articular (IA). Long-term owner follow-up incorporating the Feline Musculoskeletal Pain Index - short form. RESULTS: A total of 23 cats (25 fractures) were included. Vehicular trauma was the predominant cause (11/23 cats). Concurrent injuries occurred in 22/23 cats, most commonly thoracic (14/23). Fractures were classified as stable extra-articular (12/25), unstable extra-articular (11/25) and intra-articular (2/25). All unstable extra-articular fractures were comminuted and displaced. Seventeen fractures were managed conservatively (8/12 stable extra-articular, 8/11 unstable extra-articular, 1/2 intra-articular) and three surgically (1/12 stable extra-articular, 1/11 unstable extra-articular, 1/2 intra-articular). Four cats (five fractures) died prior to fracture treatment. Long-term follow-up was available for 12/19 cats that survived to discharge. Most conservatively managed cats (8/10) returned to normal activity following injury. This included five SEA, three UEA and one chronic IA fracture(s). Concurrent spinal injury was responsible for the remaining two conservatively managed cats (2 UEA) not returning to normal activity. Owner-reported functional ability was normal based on Feline Musculoskeletal Pain Index - short form scores. CLINICAL SIGNIFICANCE: Cats are predominantly affected by extra-articular scapular fractures, generally sustained following vehicular trauma. Careful examination is essential due to the likelihood of concurrent injuries. Despite having unstable extra-articular fractures, some cats in this series were successfully managed conservatively.",
+      "affiliations": [
+        "Department of Clinical Science and Services, Queen Mother Hospital for Animals, Royal Veterinary College, London, UK."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43235779",
+      "title": "Ionised and total magnesium concentrations in healthy senior cats and cats with chronic kidney disease.",
+      "authors": "Tang PK, Kugendradas S, Lötter N, Chang YM, Elliott J",
+      "journal": "Vet Rec",
+      "date": "2026 Dec 23",
+      "sortdate": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235779/",
+      "abstract": "BACKGROUND: Disturbances in magnesium homeostasis are associated with increased mortality in cats with chronic kidney disease (CKD) and are currently assessed using total magnesium (tMg). This study aimed to establish a reference interval for whole-blood ionised magnesium (iMg) in healthy senior cats and to evaluate magnesium derangements in cats with azotaemic CKD. METHODS: This was a prospective cross-sectional study. The reference interval for iMg was established from a cohort of healthy senior cats (n = 103). The magnesium status of cats with azotaemic CKD (n = 61) was classified using iMg and tMg, with agreement assessed using weighted Cohen's kappa. RESULTS: The iMg reference interval in healthy cats was 0.48-0.75&#xa0;mmol/L. Magnesium derangements were identified in 13.1% of cats with azotaemic CKD. iMg and tMg showed a moderate positive correlation (rs = 0.62; p&#xa0;&lt;&#xa0;0.001), but only fair agreement (weighted &#x3ba; = 0.26; p = 0.032). Among cats with ionised hypomagnesaemia, 85.7% had tMg within the reference interval, while 50% of cats with ionised hypermagnesaemia had tMg within the reference interval. LIMITATIONS: Neither tMg nor iMg accurately reflects total body magnesium status. The clinical value of measuring iMg in cats remains to be determined. CONCLUSION: tMg may not reliably identify iMg abnormalities in cats with CKD, as most cats with ionised hypo- or hypermagnesaemia had tMg concentrations within the reference interval.",
+      "affiliations": [
+        "Department of Comparative Biomedical Sciences, Royal Veterinary College, London, UK."
+      ],
+      "keywords": [
+        "blood gas analysis",
+        "feline",
+        "ionised magnesium",
+        "reference interval"
+      ],
+      "mesh": [],
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -909,6 +948,33 @@
       ],
       "mesh": [],
       "category": "surgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43236268",
+      "title": "From human reproductive liquid biopsy to veterinary precision diagnostics: emerging molecular biomarkers, translational barriers, and clinical opportunities in dogs and cats.",
+      "authors": "Roșca P, Hrițcu TD, Nechifor F, Burtan LC, Hrițcu LD, Ivănescu L, Boghian V, Beșchea Chiriac SI, Spătaru MC",
+      "journal": "Front Vet Sci",
+      "date": "2026 Dec 09",
+      "sortdate": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236268/",
+      "abstract": "Reproductive liquid biopsy is an emerging approach for investigating molecular signals associated with fertility, gamete competence, and reproductive tissue communication. This narrative review examines human reproductive applications of cell-free DNA, cell-free RNA, microRNAs, extracellular vesicles, proteins, and integrated molecular profiling, and critically evaluates their potential translation to dogs and cats. The review distinguishes clinically established veterinary endocrine tests from experimental molecular discoveries and compares evidence from canine, feline, human, and other mammalian models. Particular attention is given to reproductive fluid sampling, infertility assessment, pregnancy monitoring, extracellular vesicle characterization, and the methodological limitations affecting cross-species interpretation. Although promising experimental findings support biological relevance, species-specific diagnostic accuracy and prospective clinical utility remain insufficiently established for most molecular liquid biopsy applications in companion animals. Standardized preanalytical procedures, clearly defined clinical endpoints, independent validation cohorts, and interpretable multi-omics models will be required before non-invasive reproductive molecular testing can enter routine veterinary practice.",
+      "affiliations": [
+        "Department of Clinics, Faculty of Veterinary Medicine, University of Life Sciences (IULS), Ia&#x219;i, Romania.",
+        "Department of Public Health, Faculty of Veterinary Medicine, University of Life Sciences (IULS), Ia&#x219;i, Romania."
+      ],
+      "keywords": [
+        "canine reproduction",
+        "cell-free nucleic acids",
+        "extracellular vesicles",
+        "feline reproduction",
+        "liquid biopsy",
+        "microRNA",
+        "multi-omics",
+        "reproductive biomarkers"
+      ],
+      "mesh": [],
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -6136,6 +6202,87 @@
         "Polymerase Chain Reaction"
       ],
       "category": "oncology",
+      "summary_ko": ""
+    },
+    {
+      "id": "43237433",
+      "title": "Giant aneurysm of the left atrium and appendage in a cat with a hypertrophic cardiomyopathy phenotype.",
+      "authors": "Goodrich S, Sarcinella F, Dean J, Tursi M",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237433/",
+      "abstract": "Distinguishing between a left atrial aneurysm and a left atrial appendage aneurysm might be challenging when both structures are extensively dilated. This condition has not been described in cats. This case report describes the clinical, echocardiographic, and necropsy findings in a young cat presenting with pleural effusion and subsequent sudden death, diagnosed with hypertrophic cardiomyopathy, mitral valve apparatus abnormalities, and a giant aneurysm of the left atrium and appendage.",
+      "affiliations": [
+        "Department of Cardiology, Willows Veterinary Centre &amp; Referral Service (part of Linnaeus Veterinary Limited, which is part of Mars Veterinary Health), Solihull B90 4NH, United Kingdom.",
+        "Sarah Smith Cardiology, Derby DE65 6JG, United Kingdom.",
+        "Department of Internal Medicine, Willows Veterinary Centre &amp; Referral Service (part of Linnaeus Veterinary Limited, which is part of Mars Veterinary Health), Solihull B90 4NH, United Kingdom.",
+        "Department of Veterinary Science, University of Turin, 10095 Turin, Italy."
+      ],
+      "keywords": [
+        "auricular aneurysm",
+        "congenital cardiac disease",
+        "congestive heart failure",
+        "myocardial disease",
+        "sudden cardiac death",
+        "thromboembolic disease"
+      ],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Cat Diseases",
+        "Cardiomyopathy, Hypertrophic",
+        "Heart Aneurysm",
+        "Atrial Appendage",
+        "Heart Atria",
+        "Echocardiography",
+        "Fatal Outcome",
+        "Male",
+        "Female"
+      ],
+      "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43237432",
+      "title": "Expanding the genetic and clinical spectrum of mucopolysaccharidosis type I in dogs by identification of three novel pathogenic IDUA variants.",
+      "authors": "Yu Y, Werner P, Berger-Robinson K, Bogle RG, Benetato M, Reinstein S, McCarty M, Niggel JK, Murgiano L, Assenmacher CA",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237432/",
+      "abstract": "BACKGROUND: Mucopolysaccharidoses are a group of inherited lysosomal storage diseases. Mucopolysaccharidosis type I (MPS I) has been reported in dogs, but the clinical and genetic spectrum of MPS I in dogs remains unclear, with only a few pathogenic variants reported. OBJECTIVE: Identify disease-associated variants in dogs with MPS I and characterize the associated clinical, biochemical, and genetic findings to expand current understanding of the genetic and phenotypic variability in dogs with MPS I. ANIMALS: Five client-owned dogs diagnosed with MPS I across three ancestry backgrounds. METHODS: Clinical and biochemical findings were described, with radiographic and histopathologic data included when available. A candidate gene approach using PCR followed by sequencing was used to identify disease-associated variants. RESULTS: Corneal clouding and joint laxity were noted in all five dogs. Additional findings, including facial abnormalities, stunted growth, heart murmurs, cytoplasmic abnormalities of leukocytes, and morphologic vertebral abnormalities were recorded in some cases. Three novel homozygous variants in the IDUA gene were identified and considered pathogenic: a single nucleotide deletion (c.164del; p.(Leu55ArgfsTer52)) in two American Pit Bull Terrier dogs, a nonsense single nucleotide variant (c.892G&#xa0;&gt;&#xa0;T; p.(Glu298Ter)) in two mixed breed dogs resembling American Pit Bull Terriers, and an 8-bp deletion (c.21_28del; p.(Pro9GlyfsTer50)) in a mixed breed dog with strong Siberian Husky ancestry. CONCLUSIONS AND CLINICAL IMPORTANCE: We identified three novel pathogenic IDUA variants and described the associated clinical phenotypes in dogs with MPS I, thereby expanding the recognized genetic and clinical spectrum of this disorder.",
+      "affiliations": [
+        "Department of Clinical Sciences and Advanced Medicine, School of Veterinary Medicine, University of Pennsylvania, Philadelphia, PA, United States.",
+        "PennGen Laboratories, School of Veterinary Medicine, University of Pennsylvania, Philadelphia, PA, United States.",
+        "Genetic Diagnostic Laboratory, Department of Genetics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA &#xa0;United States.",
+        "Harleysville Veterinary Hospital, Harleysville, PA, United States.",
+        "New York City, NY, United States.",
+        "Vet Vision Center, Lambertville, NJ, United States.",
+        "Sylvia M. Van Sloun Laboratory for Canine Genomic Analysis, School of Veterinary Medicine, University of Pennsylvania, Philadelphia, PA, United States.",
+        "Comparative Pathology Core, Department of Pathobiology, School of Veterinary Medicine, University of Pennsylvania, Philadelphia, PA, United States.",
+        "Biochemical Genetics Laboratory, Duke University Health System, Durham, NC, United States.",
+        "Division of Medical Genetics, Department of Pediatrics, Duke University Medical Center, Durham, NC, United States."
+      ],
+      "keywords": [
+        "IDUA",
+        "MPS",
+        "canine",
+        "genotype&#x2013;phenotype correlation",
+        "glycosaminoglycan",
+        "lysosomal storage disease",
+        "rare disease"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Mucopolysaccharidosis I",
+        "Female",
+        "Male",
+        "Iduronidase"
+      ],
+      "category": "imaging",
       "summary_ko": ""
     },
     {
@@ -11371,7 +11518,18 @@
         "University of Mar&#xed;lia (Unimar), Mar&#xed;lia, Brazil."
       ],
       "keywords": [],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Renal Insufficiency, Chronic",
+        "Acidosis",
+        "Dog Diseases",
+        "Female",
+        "Hypertension",
+        "Male",
+        "Carbon Dioxide",
+        "Creatinine"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
