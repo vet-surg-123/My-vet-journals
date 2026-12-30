@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 03:00 UTC",
+  "updated": "2026-12-30 07:01 UTC",
   "total": 12568,
   "categories": {
     "neurooncology": "신경종양",
@@ -1521,7 +1521,18 @@
         "total intravenous anesthesia",
         "triglycerides"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Propofol",
+        "Male",
+        "Cats",
+        "Hypertriglyceridemia",
+        "Triglycerides",
+        "Anesthetics, Intravenous",
+        "Orchiectomy",
+        "Infusions, Intravenous",
+        "Cat Diseases"
+      ],
       "category": "anesthesia",
       "summary_ko": ""
     },
@@ -5406,7 +5417,19 @@
         "pharmacokinetics",
         "vatinoxan"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Medetomidine",
+        "Dogs",
+        "Hypnotics and Sedatives",
+        "Administration, Oral",
+        "Female",
+        "Male",
+        "Injections, Intramuscular",
+        "Quinolizines",
+        "Half-Life",
+        "Area Under Curve"
+      ],
       "category": "anesthesia",
       "summary_ko": ""
     },
@@ -9859,7 +9882,18 @@
         "fully threaded headless cannulated screw",
         "maximum failure load"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Printing, Three-Dimensional",
+        "Femoral Neck Fractures",
+        "Bone Screws",
+        "Biomechanical Phenomena",
+        "Bone Nails",
+        "Fracture Fixation, Internal",
+        "Models, Anatomic",
+        "Femur Neck"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -10101,7 +10135,15 @@
         "cerclage fixation",
         "tibial fracture"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Biomechanical Phenomena",
+        "Bone Wires",
+        "Tibial Fractures",
+        "Fracture Fixation, Internal",
+        "Printing, Three-Dimensional"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -11437,7 +11479,17 @@
         "colonoscopy",
         "preparation"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Colonoscopy",
+        "Retrospective Studies",
+        "Cathartics",
+        "Female",
+        "Male",
+        "Polyethylene Glycols",
+        "Dog Diseases"
+      ],
       "category": "internal",
       "summary_ko": ""
     },
@@ -11462,7 +11514,18 @@
         "dysphagia",
         "regurgitation"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Dog Diseases",
+        "Male",
+        "Female",
+        "Recurrence",
+        "Esophageal Achalasia",
+        "Retrospective Studies",
+        "Postoperative Complications",
+        "Incidence"
+      ],
       "category": "surgery",
       "summary_ko": ""
     },
@@ -11487,7 +11550,20 @@
         "mesenchymal stromal cell",
         "placenta"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Female",
+        "Extracellular Vesicles",
+        "Mesenchymal Stem Cells",
+        "Cytokines",
+        "Pregnancy",
+        "Cats",
+        "Placenta",
+        "Mitochondria",
+        "MicroRNAs",
+        "Cells, Cultured",
+        "Cell Survival"
+      ],
       "category": "oncology",
       "summary_ko": ""
     },
@@ -12229,7 +12305,20 @@
         "dog",
         "pheochromocytoma"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Pheochromocytoma",
+        "Dog Diseases",
+        "Tomography, X-Ray Computed",
+        "Female",
+        "Adrenal Gland Neoplasms",
+        "Adrenal Cortex Neoplasms",
+        "Male",
+        "Diagnosis, Differential",
+        "Sensitivity and Specificity",
+        "Retrospective Studies"
+      ],
       "category": "imaging",
       "summary_ko": ""
     },
@@ -13069,7 +13158,20 @@
         "hypoxia",
         "tissue oximetry"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Oximetry",
+        "Kidney",
+        "Hypoxia",
+        "Oxygen",
+        "Hyperoxia",
+        "Brain",
+        "Female",
+        "Male",
+        "Oxygen Saturation",
+        "Feasibility Studies"
+      ],
       "category": "anesthesia",
       "summary_ko": ""
     },
@@ -14612,7 +14714,14 @@
         "spine",
         "stability"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Biomechanical Phenomena",
+        "Lumbar Vertebrae",
+        "Laminectomy",
+        "Cadaver"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
@@ -15249,7 +15358,22 @@
         "modified tibial plateau-leveling osteotomy",
         "small-breed dog"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Osteotomy",
+        "Bone Plates",
+        "Female",
+        "Tibia",
+        "Anterior Cruciate Ligament Injuries",
+        "Retrospective Studies",
+        "Stifle",
+        "Male",
+        "Patellar Dislocation",
+        "Dog Diseases",
+        "Anterior Cruciate Ligament",
+        "Treatment Outcome"
+      ],
       "category": "orthopedics",
       "summary_ko": ""
     },
@@ -15276,7 +15400,19 @@
         "hippocampal sclerosis",
         "temporal lobe"
       ],
-      "mesh": [],
+      "mesh": [
+        "Animals",
+        "Cats",
+        "Dentate Gyrus",
+        "Epilepsy, Temporal Lobe",
+        "Neurons",
+        "Cat Diseases",
+        "Male",
+        "Female",
+        "Axons",
+        "Mossy Fibers, Hippocampal",
+        "Seizures"
+      ],
       "category": "neurosurgery",
       "summary_ko": ""
     },
