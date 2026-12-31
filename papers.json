@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30 07:01 UTC",
-  "total": 12568,
+  "updated": "2026-12-31 02:57 UTC",
+  "total": 12570,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -790,6 +790,31 @@
         "Abdominal Muscles"
       ],
       "category": "neurosurgery",
+      "summary_ko": ""
+    },
+    {
+      "id": "43256221",
+      "title": "Short-term clinical and biochemical response to twice-daily premixed insulin (30% regular and 70% NPH) in newly diagnosed diabetic dogs monitored using flash glucose monitoring: a pilot study.",
+      "authors": "Galdhar CN, Dadheech M, Kawade J, Gaikwad R, Dadke AR, Gawandi S, Ingole S, Kadam D",
+      "journal": "Front Vet Sci",
+      "date": "2026 Dec 15",
+      "sortdate": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256221/",
+      "abstract": "INTRODUCTION: Canine diabetes mellitus is a common endocrine disorder requiring lifelong insulin therapy and regular glycemic monitoring. This pilot study evaluated the short-term clinical response to twice-daily premixed insulin (30% regular insulin and 70% NPH) in newly diagnosed diabetic dogs using flash glucose monitoring (FGM). METHODS: Eight newly diagnosed diabetic dogs received premixed insulin subcutaneously at an initial dose of 0.5 IU/kg twice daily. Flash glucose monitoring was performed over 14 days to assess glycemic response. Serum fructosamine, insulin, thyroid hormones (TT3, TT4, and fT4), and cortisol concentrations were measured. Clinical signs, body weight, and metabolic parameters were evaluated before and after treatment. RESULTS: All eight dogs showed clinical improvement, including reduced polyuria and polydipsia, improved appetite and activity, and better body condition. Mean body weight increased by 7.37%. Mean blood glucose decreased from 464.80 &#xb1; 134.71 mg/dL to 193.40 &#xb1; 14.35 mg/dL, although the difference was not statistically significant (p = 0.1068). Serum fructosamine decreased significantly from 542.00 &#xb1; 73.61 to 360.80 &#xb1; 39.76 &#x3bc;mol/L (p = 0.0311). Serum insulin increased significantly from 2.75 &#xb1; 1.26 to 4.30 &#xb1; 1.45 ng/mL (p = 0.0250), although interpretation was limited by exogenous insulin administration. Changes in thyroid hormones and cortisol were not statistically significant. DISCUSSION: Twice-daily premixed insulin was associated with improved clinical signs and fructosamine concentrations during the 14-day observation period. However, the small sample size, absence of a control group, and short follow-up limit conclusions regarding treatment efficacy and safety. Larger controlled studies are warranted to establish its clinical utility.",
+      "affiliations": [
+        "Department of Veterinary Clinical Medicine, Mumbai Veterinary College, (Maharashtra Animal and Fishery Sciences University, Nagpur), Parel, Mumbai, India.",
+        "Radiation Medicine Center, Bhabha Atomic Research Center, Parel, Mumbai, India."
+      ],
+      "keywords": [
+        "canine diabetes mellitus",
+        "continuous glucose monitoring",
+        "flash glucose monitoring",
+        "glycaemic control",
+        "insulin response",
+        "premixed insulin therapy (regular + NPH)"
+      ],
+      "mesh": [],
+      "category": "internal",
       "summary_ko": ""
     },
     {
@@ -6879,13 +6904,13 @@
         "Animals",
         "Dogs",
         "Female",
-        "Dog Diseases",
-        "Parvoviridae Infections",
-        "Parvovirus, Canine",
         "Male",
+        "C-Reactive Protein",
+        "Dog Diseases",
         "Double-Blind Method",
         "Endotoxins",
-        "C-Reactive Protein",
+        "Parvoviridae Infections",
+        "Parvovirus, Canine",
         "Prospective Studies"
       ],
       "category": "oncology",
@@ -6972,6 +6997,42 @@
         "Heart Diseases"
       ],
       "category": "cardiac",
+      "summary_ko": ""
+    },
+    {
+      "id": "43257719",
+      "title": "Clinical outcomes of holmium laser ablation for diagnostic biopsy and therapeutic management of lower urinary tract tumors in 31 dogs.",
+      "authors": "Go H, Kim J, Ahn S, Jang J, Kim J, Oh Y",
+      "journal": "J Vet Intern Med",
+      "date": "2026 Nov 02",
+      "sortdate": "2026-11-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257719/",
+      "abstract": "BACKGROUND: Holmium laser ablation is widely used in humans for the treatment of bladder tumors, but its application in veterinary medicine, particularly for lower urinary tract tumors in dogs, remains limited. HYPOTHESIS/OBJECTIVES: Retrospectively evaluate clinical outcomes in dogs with lower urinary tract masses treated using holmium laser ablation. ANIMALS: Thirty-one dogs with lower urinary tract masses treated between July 2020 and March 2025. METHODS: Medical records were reviewed for signalment, histopathologic diagnosis, clinical response, complications, progression-free interval, and overall survival. Sixteen dogs had benign lesions and 15 had malignant tumors, all confirmed as urothelial carcinoma. After excluding 4 asymptomatic dogs with benign lesions, 27 dogs were included in the clinical improvement analysis. RESULTS: Median body weight was 4.4&#xa0;kg (range, 1.7-19.5), and 23/31 (74.2%) dogs were female. Clinical improvement occurred in 25/27 (92.6%) dogs, with no significant difference between benign and malignant groups (P&#xa0;=&#xa0;.48). No major procedure-related complications were observed. In dogs with malignant tumors, median progression-free interval for holmium laser without long-term adjunctive therapy, holmium laser with long-term adjunctive piroxicam, and holmium laser with chemotherapeutic agents was 127, 104, and 106&#xa0;days, respectively, with no significant difference among groups (P&#xa0;=&#xa0;.86). Median overall survival differed significantly and was 146, 104, and 330&#xa0;days, respectively (P&#xa0;&lt;&#xa0;.0001). CONCLUSIONS AND CLINICAL IMPORTANCE: Holmium laser ablation may be a minimally invasive diagnostic and therapeutic option for dogs with lower urinary tract masses, providing relief of clinical signs and a potential alternative to laparotomy or urethral stenting.",
+      "affiliations": [
+        "Department of Veterinary Internal Medicine, College of Veterinary Medicine and Institute for Veterinary Biomedical Science, Kyungpook National University, Daegu, Republic of Korea.",
+        "VIP Animal Medical Center, Seoul, Republic of Korea.",
+        "Research Institute of Radiological &amp; Medical Sciences, Korea Institute of Radiological &amp; Medical Sciences, Seoul, Republic of Korea."
+      ],
+      "keywords": [
+        "bladder tumor",
+        "holmium laser ablation",
+        "urinary obstruction",
+        "urothelial carcinoma"
+      ],
+      "mesh": [
+        "Animals",
+        "Dogs",
+        "Female",
+        "Dog Diseases",
+        "Lasers, Solid-State",
+        "Retrospective Studies",
+        "Male",
+        "Treatment Outcome",
+        "Urologic Neoplasms",
+        "Biopsy",
+        "Laser Therapy"
+      ],
+      "category": "surgery",
       "summary_ko": ""
     },
     {
@@ -12063,15 +12124,15 @@
       "mesh": [
         "Animals",
         "Dogs",
-        "Hysterectomy",
         "Female",
-        "Ovariectomy",
-        "Lidocaine",
-        "Postoperative Pain",
-        "Anesthetics, Local",
-        "Interleukins",
         "Acupuncture Analgesia",
-        "Analgesia"
+        "Analgesia",
+        "Anesthetics, Local",
+        "Hysterectomy",
+        "Interleukins",
+        "Lidocaine",
+        "Ovariectomy",
+        "Postoperative Pain"
       ],
       "category": "cardiac",
       "summary_ko": ""
