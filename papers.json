@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01 07:25 UTC",
-  "total": 12601,
+  "updated": "2027-01-02 02:53 UTC",
+  "total": 12604,
   "categories": {
     "neurooncology": "신경종양",
     "neurosurgery": "신경외과",
@@ -16,6 +16,23 @@
     "oncology": "종양"
   },
   "papers": [
+    {
+      "id": "43237389",
+      "title": "Interpreting venous partial pressure of carbon dioxide in dogs with chronic kidney disease.",
+      "authors": "Perini-Perera S",
+      "journal": "Vet Rec",
+      "date": "2027 Jan 02",
+      "sortdate": "2027-01-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237389/",
+      "abstract": "",
+      "affiliations": [
+        "Unidad de Cl&#xed;nica de Peque&#xf1;os Animales, Departamento de Cl&#xed;nicas y Hospital Veterinario, Facultad de Veterinaria, Universidad de la Rep&#xfa;blica, Montevideo, Uruguay."
+      ],
+      "keywords": [],
+      "mesh": [],
+      "category": "internal",
+      "summary_ko": ""
+    },
     {
       "id": "43231595",
       "title": "Diagnosis and Management of Primary Femoral Hemangiosarcoma in a Cat.",
@@ -1412,6 +1429,59 @@
       ],
       "mesh": [],
       "category": "anatomy",
+      "summary_ko": ""
+    },
+    {
+      "id": "43264133",
+      "title": "Ex vivo biomechanical evaluation of fascia lata autografts with suspensory fixation for canine cranial cruciate ligament reconstruction.",
+      "authors": "Yang SP, Lin CC, Wang SW, Tsai YS, Wu CH",
+      "journal": "Front Vet Sci",
+      "date": "2026 Dec 17",
+      "sortdate": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264133/",
+      "abstract": "INTRODUCTION: Cranial cruciate ligament deficiency (CCLD) causes multiplanar instability of the canine stifle, whereas commonly used functional stabilization procedures do not consistently restore native joint kinematics. In this study, the anatomic intracapsular reconstruction (ICR) technique was biomechanically evaluated using a folded fascia lata autograft and suspensory cortical fixation. METHODS: Twelve cadaveric pelvic limbs from nine skeletally mature dogs were sequentially tested with the cranial cruciate ligament (CCL) intact, after CCL transection, and after ICR using a custom ex vivo simulator that reproduced five discrete instants across the stance phase under physiologic limb alignment and vertical ground reaction forces. Femorotibial motion was quantified using marker-based motion capture and six-degree-of-freedom kinematic analysis. RESULTS: CCLD increased stifle flexion and tibial internal rotation and produced multidirectional translational deviations at selected stance-phase instants. Following ICR, stifle flexion and axial rotation generally approached intact values, and no significant differences in translational components were detected relative to the intact condition. However, greater external tibial rotation was observed at stance onset. DISCUSSION: These findings indicate that anatomic ICR with a folded fascia lata autograft and suspensory fixation improves immediate kinematic stability under simulated quasi-static stance-phase loading. Further studies are required to determine whether these improvements translate into durable joint stability and clinical benefit.",
+      "affiliations": [
+        "Institute of Veterinary Clinical Science, National Taiwan University, Taipei, Taiwan.",
+        "Department of Electrical Engineering, Fu Jen Catholic University, New Taipei, Taiwan.",
+        "Department of Surgery, National Taiwan University Veterinary Hospital, National Taiwan University, Taipei, Taiwan."
+      ],
+      "keywords": [
+        "canine stifle",
+        "cranial cruciate ligament",
+        "fascia lata",
+        "intracapsular reconstruction",
+        "kinematics",
+        "suspensory fixation"
+      ],
+      "mesh": [],
+      "category": "orthopedics",
+      "summary_ko": ""
+    },
+    {
+      "id": "43264019",
+      "title": "Effect of hypercortisolism on bone mineral density and metabolism in dogs assessed by quantitative computed tomography and circulating microribonucleic acids.",
+      "authors": "Da Silva AJ, Hoey S, Browne JA, Mooney CT",
+      "journal": "Front Vet Sci",
+      "date": "2026 Dec 17",
+      "sortdate": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264019/",
+      "abstract": "INTRODUCTION: Naturally occurring hypercortisolism (NOH) is a relatively common endocrine disorder in dogs. Its effects on bone mineral density (BMD) and bone metabolism remain poorly defined but appear to differ from those reported in people. The objectives of this study were to evaluate BMD in dogs with NOH using quantitative computed tomography (QCT) and to investigate the impact of hypercortisolism on circulating microribonucleic acids (miRNAs) involved in bone metabolism. METHODS: This observational study included 18 dogs with NOH (Group 1), 18 dogs with adrenal masses not associated with hypercortisolism (Group 2), and 18 dogs with non-adrenal illness (Group 3) for the evaluation of trabecular BMD by QCT. In addition, circulating miRNAs were measured in eight dogs with NOH (five of which were also included in Group 1) and eight healthy control dogs. Volumetric BMD of the lumbar vertebrae was assessed using a standardized QCT protocol. Circulating miRNAs were quantified from plasma samples using quantitative reverse-transcription polymerase chain reaction (RT-qPCR). RESULTS: Group 1 dogs had significantly lower trabecular BMD compared with Group 3 at the level of the 2nd lumbar vertebra (L2), but not significantly different when compared with Group 2. Bone mineral density at the level of L3 did not differ among groups. When dogs with NOH (Group 1) were stratified by etiology, those with functional adrenal tumors (FAT) had significantly lower BMD at L2 compared with dogs with pituitary-dependent hypercortisolism (PDH) and Group 3 (but not Group 2), and significantly lower BMD at L3 compared with both Group 2 and Group 3 (but not PDH), which likely explain the overall differences identified between Group 1 and other groups. In contrast, BMD in dogs with PDH did not differ from Group 2 and Group 3 at either site. Only miR-122-5p was significantly overexpressed in dogs with NOH compared with healthy controls, and both miR-122-5p and miR-375-3p were overexpressed in dogs with PDH compared to healthy controls. DISCUSSION: Such findings indicate a decrease in BMD in dogs with FAT but not in dogs with PDH, and a minimal effect of hypercortisolism on circulating miRNAs associated with bone metabolism. Further studies are warranted to better understand the different effect of PDH and FAT on bone metabolism in dogs.",
+      "affiliations": [
+        "Small Animal Clinical Studies, University College Dublin, Belfield, Dublin, Ireland.",
+        "Equine Clinical Studies, Diagnostic Imaging and Anaesthesia, University College Dublin, Belfield, Ireland.",
+        "School of Agriculture and Food Science, University College Dublin, Belfield, Dublin, Ireland."
+      ],
+      "keywords": [
+        "Cushing&#x2019;s syndrome",
+        "adrenal tumor",
+        "bone",
+        "miR-122",
+        "miR-375",
+        "miRNA",
+        "pituitary-dependent hypercortisolism"
+      ],
+      "mesh": [],
+      "category": "imaging",
       "summary_ko": ""
     },
     {
